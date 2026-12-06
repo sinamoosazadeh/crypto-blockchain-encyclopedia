@@ -1,6 +1,6 @@
 # Master Taxonomy — Version 0.2
 
-This is the top-level classification. Granular child topics and stable IDs are defined in [TOPIC_CATALOGUE.md](../../01-architecture/TOPIC_CATALOGUE.md); category boundaries are controlled by [DOMAIN_BOUNDARIES.md](../../01-architecture/DOMAIN_BOUNDARIES.md); the high-level dependency view is [DEPENDENCY_MAP.mmd](../../01-architecture/DEPENDENCY_MAP.mmd). This map is not a claim that the topics have been researched. M1 continues with topic-level prerequisite edges and chapter-level acceptance criteria.
+This is the top-level classification. Granular child topics and stable IDs are defined in [TOPIC_CATALOGUE.md](../01-architecture/TOPIC_CATALOGUE.md); category boundaries are controlled by [DOMAIN_BOUNDARIES.md](../01-architecture/DOMAIN_BOUNDARIES.md); the high-level dependency view is [DEPENDENCY_MAP.mmd](../01-architecture/DEPENDENCY_MAP.mmd). This map is not a claim that the topics have been researched. M1 continues with topic-level prerequisite edges and chapter-level acceptance criteria.
 
 ## A. Money, value, and payment foundations
 - A01 Money: functions, forms, monetary aggregates, commodity money, fiat, credit
