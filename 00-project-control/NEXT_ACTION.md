@@ -1,50 +1,56 @@
-# Next Action — M1-TAX-01
+# Next Action — M1-TAX-02
 
 **Milestone:** M1 — Dependency-aware taxonomy  
-**Work package:** M1-TAX-01 — Topic decomposition and prerequisite model  
+**Work package:** M1-TAX-02 — Topic-level prerequisites and dependency audit  
 **Status:** `IN_PROGRESS`
 
 ## Objective
 
-Expand the current volume-level taxonomy into stable, granular topic IDs and a prerequisite-aware research map. This is an architecture task, not a long-form chapter-writing task.
+Turn the high-level domain dependency graph into an explainable, topic-level prerequisite model for the 230 catalogue units.
 
 ## Required work
 
-1. Define a canonical ID namespace for domains, concepts, chapters and subtopics.
-2. Decompose the master taxonomy into topic-level units with distinct boundaries.
-3. Identify shared prerequisites (mathematics, cryptography, networking, economics, systems concepts).
-4. Define dependency edges for topics that require prior knowledge.
-5. Distinguish conceptual dependency from chronological teaching order.
-6. Record cycles or mutual dependencies rather than silently forcing a false linear order.
-7. Separate concepts with commonly confused meanings: blockchain vs protocol, L1 vs L2 vs sidechain, coin vs token, exchange vs transfer vs swap, bridge vs atomic swap, custody vs wallet software, cryptographic key agreement vs digital signature.
-8. Place SegWit, Taproot, Schnorr, Tapscript and Lightning correctly in Bitcoin's architecture.
-9. Define source strategies and acceptance tests for each domain.
-10. Update COVERAGE_MATRIX.csv with stable IDs, prerequisites and status.
-11. Produce Mermaid source for a high-level dependency graph.
-12. Run identifier, CSV, link and graph sanity checks.
-13. Record outcomes in an M1 taxonomy QA report.
+1. Read the 230 topic records and the prerequisite baseline currently recorded in COVERAGE_MATRIX.csv.
+2. For every topic, determine whether it has required prerequisites, recommended context, or no prerequisite.
+3. Use dependency types consistently:
+   - `MATHEMATICAL`
+   - `CRYPTOGRAPHIC`
+   - `CONCEPTUAL`
+   - `NETWORK_PROTOCOL`
+   - `CONSENSUS_STATE`
+   - `IMPLEMENTATION`
+   - `ECONOMIC`
+   - `HISTORICAL_CONTEXT`
+   - `OPTIONAL_CONTEXT`
+4. Explain each dependency in one precise sentence; do not add edges merely because subjects are related.
+5. Distinguish direct prerequisites from transitive prerequisites.
+6. Detect missing topic IDs, self-edges, duplicate edges and cycles.
+7. Do not force a DAG where a genuine mutual dependency exists; document such cycles and choose an appropriate joint-learning cluster.
+8. Create `01-architecture/TOPIC_DEPENDENCIES.csv`.
+9. Create `01-architecture/DEPENDENCY_AUDIT.md` with counts, checks, unresolved edges and cluster notes.
+10. Update DEPENDENCY_MAP.mmd where the topic-level model can be represented clearly without making the graph unreadable.
+11. Update COVERAGE_MATRIX.csv to use the refined direct prerequisites and keep the column schema consistent.
+12. Update WORK_STATE, this file and CHANGELOG.
+13. Re-fetch committed files and run identifier, CSV, reference and graph checks.
 
-## Deliverables
+## Required deliverable schema
 
-- `01-architecture/TOPIC_CATALOGUE.md`
-- `01-architecture/DEPENDENCY_MAP.mmd`
-- `01-architecture/DOMAIN_BOUNDARIES.md`
-- Updated `00-project-control/MASTER_TAXONOMY.md`
-- Updated `00-project-control/COVERAGE_MATRIX.csv`
-- Updated `00-project-control/WORK_STATE.md`
-- Updated `00-project-control/NEXT_ACTION.md`
-- M1 taxonomy QA report
+`topic_id,prerequisite_topic_id,dependency_type,necessity,rationale`
+
+- `necessity` must be `REQUIRED` or `RECOMMENDED`.
+- A topic with no dependencies is represented in the coverage matrix, not by a fake self-edge.
+- Every ID must exist in TOPIC_CATALOGUE.
+- No duplicate (topic_id, prerequisite_topic_id) pair is allowed.
 
 ## Done criteria
 
-- Topic IDs are unique and consistently formatted.
-- Each top-level domain has a clear purpose and boundary.
-- Prerequisites are explicit for advanced concepts.
-- All initially requested topics are represented.
-- Common category errors are explicitly guarded against.
-- No chapter is falsely marked complete.
-- A new session can continue from the next exact task using repository records alone.
+- All 230 topics have been considered, including explicit no-prerequisite cases.
+- Every edge has a dependency type, necessity and rationale.
+- No unknown, self or duplicate edge remains.
+- Cycles are either resolved or transparently documented.
+- The model supports a sensible learning sequence.
+- QA report committed and M1-TAX-02 reviewed.
 
-## After completion
+## After M1
 
-Advance to M2 foundation research design. Begin with historical and conceptual prerequisites, then mathematics/cryptography and distributed systems. Do not start deep Bitcoin security conclusions until its cryptographic, transaction and consensus prerequisites have been explained.
+Proceed to M2 foundation research design, including a source-backed writing plan for money/payment history, cryptographic history, mathematics, cryptographic primitives and distributed systems.
