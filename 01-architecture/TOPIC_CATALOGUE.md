@@ -330,7 +330,54 @@
 - **K02.003** Stablecoin, securities, commodities and consumer-protection frameworks.
 - **K02.004** Legal uncertainty, effective dates and jurisdictional conflicts.
 
-## 14. Cross-cutting analysis tags
+
+## 14. Domain A05 — Economic foundations
+
+- **A05.001** Supply, demand, scarcity, opportunity cost and elasticity.
+- **A05.002** Game theory, strategic interaction and equilibrium concepts.
+- **A05.003** Mechanism design, incentive compatibility and principal-agent problems.
+- **A05.004** Auction theory, fee auctions and resource allocation.
+- **A05.005** Externalities, network effects, public goods and collective action.
+- **A05.006** Economic models, assumptions, sensitivity analysis and simulation.
+
+## 15. Domain L — General computer science and systems foundations
+
+### L01 Computer science, programming and algorithms
+- **L01.001** Binary representation, bits/bytes, numeric formats, character encoding and endianness.
+- **L01.002** Data structures: arrays, maps, sets, linked structures, trees, heaps and graphs.
+- **L01.003** Programming fundamentals, type systems, memory, references and error handling.
+- **L01.004** Serialization, canonical encoding, parsing and data interchange formats.
+- **L01.005** Algorithms, complexity, asymptotic analysis and practical performance.
+- **L01.006** Software engineering, version control, testing, debugging and build/release systems.
+- **L01.007** Concurrency, parallelism, race conditions and synchronization primitives.
+
+### L02 Computer architecture, operating systems and data systems
+- **L02.001** CPU, instruction execution, memory hierarchy, storage and I/O.
+- **L02.002** Operating-system processes, threads, scheduling, virtual memory and permissions.
+- **L02.003** Databases, transactions, indexes, ACID and query/storage models.
+- **L02.004** Replicated databases, distributed storage and consistency trade-offs.
+- **L02.005** Hardware security, secure elements, trusted execution and side-channel concepts.
+- **L02.006** Virtualization, sandboxing, interpreters and virtual-machine architecture.
+- **L02.007** Server, cloud and infrastructure operations: availability, backup, observability and deployment.
+
+### L03 Security engineering foundations
+- **L03.001** Security objectives: confidentiality, integrity, availability, authenticity and authorization.
+- **L03.002** Assets, actors, trust boundaries, attack surfaces and threat-model construction.
+- **L03.003** Secure development lifecycle, secure coding and software supply-chain controls.
+- **L03.004** General key-management lifecycle, access control, rotation, backup and destruction.
+- **L03.005** Vulnerability discovery, severity, disclosure, patching and incident response lifecycle.
+
+## 16. Domain M — Research methods and empirical reasoning
+
+- **M01.001** Scientific method, hypothesis formation, falsifiability and operational definitions.
+- **M01.002** Descriptive statistics, distributions, sampling and inferential reasoning.
+- **M01.003** Experimental design, controls, confounding, bias and causal inference.
+- **M01.004** Reproducible computing, data provenance, versioning and research artefacts.
+- **M01.005** Literature search, systematic review, peer review and evidence appraisal.
+- **M01.006** Uncertainty, measurement error, risk models and sensitivity analysis.
+
+## 17. Cross-cutting analysis tags
+
 
 Each topic should be tagged as applicable:
 - `HISTORY`, `MATH`, `CRYPTO`, `NETWORK`, `DATA_MODEL`, `CONSENSUS`, `EXECUTION`, `PAYMENT`, `CUSTODY`, `ECONOMICS`, `GOVERNANCE`, `PRIVACY`, `SECURITY`, `QUANTUM`, `AI`, `REGULATION`, `IMPLEMENTATION`, `INTEROPERABILITY`.
