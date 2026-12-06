@@ -113,3 +113,17 @@ Decisions are immutable historical records. A superseding decision should be add
 - **Decision:** Mark a topic DRAFTED only when the chapter provides meaningful coverage of its defined scope; a passing mention does not qualify.
 - **Rationale:** Prevent inflated completeness metrics.
 - **Consequence:** Partial contextual mentions such as A04.008 in the history chapter remain NOT_STARTED until a dedicated early-Bitcoin-history treatment exists.
+
+## DEC-0020 — Toy cryptographic examples are educational and never operational parameters
+- **Status:** Accepted
+- **Date:** 2026-12-06
+- **Decision:** Small RSA and elliptic-curve examples may be used to teach arithmetic but must be explicitly labeled insecure and unsuitable for deployment.
+- **Rationale:** Small parameter examples aid comprehension but can be dangerously misread as recommended cryptographic settings.
+- **Consequence:** Every toy example must state its non-secure status and be checked independently.
+
+## DEC-0021 — Mathematical chapter distinguishes theorem, assumption and security proof
+- **Status:** Accepted
+- **Date:** 2026-12-06
+- **Decision:** Mathematical theorems, computational hardness assumptions, cryptographic constructions and formal security reductions must be described as separate claim types.
+- **Rationale:** A theorem about modular arithmetic does not itself prove a cryptographic implementation secure.
+- **Consequence:** Claims and chapters must identify which level of reasoning supports each conclusion.
