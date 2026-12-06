@@ -1,0 +1,47 @@
+flowchart TB
+  subgraph Foundations["Cryptographic and systems foundations"]
+    SIG["Digital signatures<br/>Public/private key pairs"]
+    HASH["Cryptographic hashes<br/>Commitments and timestamps"]
+    P2P["Peer-to-peer networking<br/>Replicated state and message ordering"]
+    PRIV["Blind signatures<br/>Privacy-preserving authorization"]
+  end
+
+  subgraph PrivacyCash["Issuer-based privacy-preserving electronic cash"]
+    CHAUM["Chaumian eCash<br/>Blind withdrawal + signed coin"]
+    DIGI["DigiCash implementations<br/>Bank/issuer + client wallet"]
+    DOUBLE["Online serial-number checking<br/>Central issuer prevents double spend"]
+    CHAUM --> DIGI
+    DIGI --> DOUBLE
+  end
+
+  subgraph PowCash["Proof-of-work and digital scarcity proposals"]
+    HASHCASH["Hashcash<br/>Anti-spam / anti-DoS proof of work"]
+    BMONEY["b-money<br/>Replicated accounts or server set"]
+    BITGOLD["Bit Gold<br/>PoW + timestamp service + title registry"]
+    RPOW["RPOW<br/>Reusable PoW via trusted hardware"]
+    HASHCASH --> BMONEY
+    HASHCASH --> BITGOLD
+    HASHCASH --> RPOW
+  end
+
+  subgraph Bitcoin["Bitcoin integration"]
+    WHITE["Bitcoin Whitepaper<br/>P2P electronic cash design"]
+    GENESIS["Bitcoin Mainnet<br/>Genesis block and production network"]
+    WHITE --> GENESIS
+  end
+
+  PRIV --> CHAUM
+  SIG --> CHAUM
+  SIG --> BMONEY
+  SIG --> BITGOLD
+  HASH --> HASHCASH
+  HASH --> BITGOLD
+  P2P --> BMONEY
+  P2P --> WHITE
+  HASHCASH --> WHITE
+  BMONEY -. "conceptual predecessor / cited in Whitepaper" .-> WHITE
+  SIG --> WHITE
+  HASH --> WHITE
+
+  note["Interpretation rule:<br/>Edges show shared mechanisms or documented conceptual relationships.<br/>They do not automatically prove direct copying, influence or deployed compatibility."]
+  WHITE --- note
