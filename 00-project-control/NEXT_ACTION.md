@@ -1,60 +1,55 @@
-# Next Action — M2-FOUND-01
+# Next Action — M2-FOUND-02
 
 **Milestone:** M2 — Foundations, history and core primitives  
-**Work package:** M2-FOUND-01 — Money, monetary forms, payment systems, clearing and settlement  
+**Work package:** M2-FOUND-02 — History of cryptography, electronic cash and pre-Bitcoin digital money  
 **Status:** `IN_PROGRESS`
 
 ## Objective
 
-Produce the first fully developed, source-backed foundation chapter. It must teach money and payment-system concepts from first principles without assuming prior economics or banking knowledge.
+Produce a source-backed history chapter that explains the evolution from classical cryptology to modern public-key cryptography, privacy-preserving electronic cash, proof-of-work systems and Bitcoin. The chapter must avoid a false linear "Bitcoin was invented from nothing" story and must distinguish conceptual predecessors from deployed systems.
 
 ## Primary deliverable
 
-`02-foundations/01_MONEY_PAYMENT_AND_SETTLEMENT_FA.md`
+`02-foundations/02_HISTORY_OF_CRYPTOGRAPHY_AND_DIGITAL_CASH_FA.md`
 
 ## Required scope
 
-1. Definition, functions and properties of money; distinguish the common three-function model from the four-function IMF statistical/manual formulation.
-2. Commodity money, representative money, fiat money, credit money, central-bank liabilities and commercial-bank deposits.
-3. Money stock, monetary aggregates, liquidity and purchasing power; state that definitions differ across jurisdictions and statistical manuals.
-4. Payment instruments, payment systems and transfer instructions.
-5. Authorization, authentication, clearing, settlement, reconciliation and finality.
-6. Gross/net settlement; RTGS, deferred net settlement and hybrid/queued liquidity-saving mechanisms.
-7. Settlement asset and the difference between commercial-bank money and central-bank money.
-8. Counterparty, principal, liquidity, operational, legal and settlement risks.
-9. Worked examples: a bank-to-bank T2 payment, a card payment lifecycle, and a simplified net settlement batch.
-10. Compare conventional account-based payment infrastructure with Bitcoin's UTXO and validation/settlement model only to the extent needed to establish foundational boundaries.
-11. Explain what blockchain/crypto does and does not replace in payment, clearing, custody and settlement.
-12. Include diagrams, a precise glossary, misconceptions, open questions and further reading.
+1. Classical cryptology: substitution/transposition, frequency analysis, polyalphabetic ciphers, rotor systems and the evolution toward mechanized cryptanalysis.
+2. Mathematical foundations of modern cryptology, including Shannon's 1949 information-theoretic treatment and the historical development of secrecy-system analysis.
+3. Public-key cryptography: GCHQ's historically earlier classified work, Diffie–Hellman 1976, RSA 1977/1978 and why public-key encryption, key agreement and digital signatures are distinct.
+4. Chaumian blind signatures (1982) and the privacy goals/trust assumptions of electronic cash.
+5. DigiCash/eCash: company history, bank-issued digital coins, blinded withdrawal, serial numbers, double-spend checking, user wallet/software and commercial trials; clearly attribute company-reported claims.
+6. Hashcash: anti-abuse proof-of-work motivation, cost functions, verification, timestamping and difference from cryptocurrency consensus.
+7. b-money (1998): proposal, distributed accounting, pseudonymity, proof-of-work-related ideas and limitations; do not imply production deployment.
+8. Bit Gold (2005): scarce costly bits, proof-of-work chains and trusted timestamping; note archival provenance and proposal status.
+9. RPOW (2004): reusable proof-of-work, trusted server/coprocessor assumptions and why this is not decentralized consensus.
+10. Bitcoin Whitepaper (2008): original announcement date, double-spending problem, signatures, timestamping, proof of work, longest-work chain, incentives and limitations.
+11. Historical taxonomy: idea, paper/proposal, prototype, pilot, commercial product, deployed service, decentralized protocol and active production network.
+12. Compare the predecessors using a matrix: issuer/trust anchor, ledger model, double-spend defense, privacy, transferability, deployment status, dependence on trusted hardware/servers and failure model.
+13. Include a chronology diagram, a concept-lineage diagram, a precise glossary, misconceptions and open historical questions.
 
 ## Evidence requirements
 
-- Use the IMF Monetary and Financial Statistics Manual / Compilation Guide for the four function framing and monetary aggregate concepts.
-- Use BIS CPMI glossary definitions for payment, clearing, settlement, settlement asset, final settlement, central-bank money, commercial-bank money, gross settlement and net settlement.
-- Use BIS Principles for Financial Market Infrastructures (PFMI), especially Principle 9, for the preference and risk considerations around central-bank money.
-- Use the ECB's official T2 material as a current operational example, recording publication/access date.
-- Use primary Bitcoin Developer Guide/specification references for the comparative section.
-- Every material claim must carry source IDs and a precise locator in the chapter.
+- Primary papers: Shannon 1949, Diffie–Hellman 1976, RSA 1977 technical memo/1978 publication, Chaum 1982.
+- Original author/proposal records: Hashcash, b-money, Bit Gold, RPOW and Bitcoin's mailing-list announcement.
+- DigiCash company press release may be used for company-reported product and pilot details, but attribute claims and do not treat them as independent security evaluation or proof of wide adoption.
+- Distinguish public historical documentation from later retrospective accounts.
+- Record original publication date separately from archive/crawl date.
+- Every material claim needs a source ID and precise locator.
 
 ## Registries and QA
 
-- Add or update source records in SOURCE_REGISTER.md.
-- Add material claims in CLAIMS_REGISTER.md.
-- Map chapter topic IDs in COVERAGE_MATRIX.csv, including the relevant A01/A02 subtopics.
-- Mark only as DRAFTED or SOURCE_REVIEWED after actual checks; do not mark COMPLETE without independent technical/editorial review.
-- Create `02-foundations/M2-FOUND-01_QA.md`.
-- Verify internal links, citation IDs, CSV shape, source locators, arithmetic in worked examples and diagram consistency.
+- Add source records for Shannon, RSA and the GCHQ historical record.
+- Add claims in CLAIMS_REGISTER.md for historical dates, system designs and deployment status.
+- Map covered history topics in COVERAGE_MATRIX.csv (A04.001–A04.010 and relevant B topics).
+- Create:
+  - `02-foundations/02_HISTORY_OF_CRYPTOGRAPHY_AND_DIGITAL_CASH_FA.md`
+  - `02-foundations/diagrams/CRYPTOGRAPHY_AND_ECASH_TIMELINE.mmd`
+  - `02-foundations/diagrams/DIGITAL_CASH_LINEAGE.mmd`
+  - `02-foundations/M2-FOUND-02_QA.md`
+- Check source IDs, chronology consistency, deployment-status labels, links, diagram structure and comparison-matrix consistency.
+- Do not mark historical topics COMPLETE without independent historical/technical review.
 
-## Done criteria
+## Next work package after M2-FOUND-02
 
-- The chapter is committed and all mandatory sections exist.
-- Important terms are distinguished and accurately used.
-- The worked settlement examples balance and show where legal/technical finality arises.
-- Source and claim registers link to the chapter's material claims.
-- Coverage statuses and chapter paths are accurate.
-- QA report records passed tests and residual limitations.
-- Work-state and next-action checkpoint are updated.
-
-## Following work package
-
-After M2-FOUND-01, proceed to **M2-FOUND-02 — History of cryptography, electronic cash and pre-Bitcoin digital-money systems**, including Chaumian e-cash/DigiCash, Hashcash, b-money, Bit Gold and RPOW. Keep proposal, prototype, trial, commercial deployment and decentralized network categories distinct.
+M2-FOUND-03 — Computer-science foundations for cryptographic and distributed protocols.
