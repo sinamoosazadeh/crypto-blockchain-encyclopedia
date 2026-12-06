@@ -91,6 +91,10 @@
 - [ماتریس پوشش](00-project-control/COVERAGE_MATRIX.csv)
 - [الگوی فصل](00-project-control/CHAPTER_TEMPLATE.md)
 - [کیفیت و انتشار](00-project-control/QUALITY_AND_RELEASE.md)
+- [گزارش ممیزی راه‌اندازی](00-project-control/BOOTSTRAP_QA.md)
+- [رجیستر منابع](00-project-control/SOURCE_REGISTER.md)
+- [رجیستر ادعاها](00-project-control/CLAIMS_REGISTER.md)
+- [تاریخچهٔ تغییرات](00-project-control/CHANGELOG.md)
 
 ## زبان و استاندارد نگارش
 
