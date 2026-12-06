@@ -2,6 +2,14 @@
 
 All material project changes are recorded here. Dates use ISO 8601 calendar dates.
 
+## 2026-12-06 — Expanded foundations and external reader baseline
+
+- Expanded the catalogue from 261 to 269 topics with elementary algebra, linear algebra/complex numbers, proof methods, calculus, information theory, command-line literacy, technical reading and quantum-mechanics foundations.
+- Refined basic money-topic prerequisites and the Taproot/quantum path.
+- Updated the matrix to 269 topic rows and the typed dependency register to 455 edges.
+- The current model has 261 mapped topics and eight entries with no direct in-catalogue prerequisite.
+- Added EXTERNAL_PREREQUISITES.md to state the minimal reader baseline and clarify what the encyclopedia teaches.
+
 ## 2026-12-06 — M1-TAX-02 initial dependency model committed
 
 - Added missing prerequisites for economics, computer science, operating systems, databases, security engineering and research methods.
