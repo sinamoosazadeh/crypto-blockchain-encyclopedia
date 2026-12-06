@@ -630,3 +630,51 @@ Identifiers are never reused. If a source is superseded, retain its record and u
 - **Topics:** A02.004, A02.006, C01.005, H02.006
 - **Locator:** Executive summary on interlinking payment systems, shortening payment chains and reducing reliance on correspondent intermediaries
 - **Limitations:** Framework-level analysis; actual interlinking arrangements have distinct technical, legal and settlement designs.
+
+
+#### SRC-MONEY-0014 — IMF Monetary Policy and Central Banking
+- **Title:** Monetary Policy and Central Banking
+- **Organization:** International Monetary Fund
+- **URL:** https://www.imf.org/en/About/Factsheets/Sheets/2023/Monetary-policy-and-central-banking
+- **Type / grade:** Official policy explainer / E3
+- **Published:** 2023; last updated 2025-04
+- **Accessed:** 2026-12-06
+- **Status:** Official explainer, updated April 2025
+- **Topics:** A01.004, A01.006, A05.006
+- **Locator:** Price stability, monetary-policy instruments, open-market operations and transmission to interest rates/economic activity
+- **Limitations:** High-level overview; central-bank operational frameworks differ and should be sourced to each central bank.
+
+#### SRC-MONEY-0015 — ECB Open Market Operations
+- **Title:** Open market operations
+- **Organization:** European Central Bank / Eurosystem
+- **URL:** https://www.ecb.europa.eu/mopo/implement/omo/html/index.en.html
+- **Type / grade:** Official monetary-policy operations documentation / E3
+- **Accessed:** 2026-12-06
+- **Status:** Living official documentation
+- **Topics:** A01.004, A01.003, A02.003
+- **Locator:** OMO functions: signaling monetary-policy stance, liquidity management and steering short-term interest rates; MRO, LTRO and fine-tuning operations
+- **Limitations:** Describes the Eurosystem operational framework; do not generalize its exact instruments or procedures to all central banks.
+
+#### SRC-MONEY-0016 — Supervisory guidance for managing risks associated with FX settlement transactions
+- **Title:** Supervisory guidance for managing risks associated with the settlement of foreign exchange transactions
+- **Organization:** Basel Committee on Banking Supervision / BIS
+- **URL:** https://www.bis.org/publications/201302-guidelines-supervisory-guidance-managing-risks-associated-settlement-foreign-exchange-transactions
+- **Type / grade:** Supervisory guidance / E1-E3
+- **Published:** 2013-02
+- **Accessed:** 2026-12-06
+- **Status:** Published guidance
+- **Topics:** A02.005, A02.006, A01.005
+- **Locator:** Principal, replacement-cost and liquidity risks; recommendation to use PvP settlement where practicable
+- **Limitations:** Guidance is focused on banks' FX settlement risks; application depends on product, counterparties and settlement arrangement.
+
+#### SRC-MONEY-0017 — FX settlement risk and the 2025 BIS Triennial Survey
+- **Title:** Uncovering FX settlement risk: new measures from the 2025 BIS Triennial Survey
+- **Organization:** Bank for International Settlements
+- **URL:** https://www.bis.org/publications/qr-202606/uncovering-fx-settlement-risk-new-measures-2025-bis-triennial-survey
+- **Type / grade:** Official statistical/analytical article / E3
+- **Published:** 2026-06
+- **Accessed:** 2026-12-06
+- **Status:** Published; based on April 2025 Triennial Survey and updated methodology
+- **Topics:** A02.005, A02.006, A05.006
+- **Locator:** Payment-versus-payment, pre-settlement netting and gross bilateral settlement categories; principal-risk explanation
+- **Limitations:** Survey-based aggregate estimates; do not generalize exact percentages to every currency pair, institution or transaction type.
