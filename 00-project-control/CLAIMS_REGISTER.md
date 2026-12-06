@@ -123,3 +123,54 @@ related_topics:
 - **Last checked:** 2026-12-06
 - **Limitations:** A programme's goals and published progress are not proof that all end-user cost/speed/access targets have been achieved.
 - **Related topics:** A02.004, A02.006, K02.002
+
+
+### CLM-MONEY-0010
+- **Claim:** IMF's monetary and financial statistics framework distinguishes monetary base/reserve money, broad money, liquidity, credit and debt; the exact boundaries of monetary aggregates depend on the statistical framework and national compilation.
+- **Type:** statistical framework
+- **Scope:** IMF monetary and financial statistics guidance.
+- **Status:** supported
+- **Sources:** SRC-MONEY-0005
+- **Last checked:** 2026-12-06
+- **Limitations:** Do not transfer a country's M1/M2 definitions to another country without checking the national methodology.
+- **Related topics:** A01.003, A01.004
+
+### CLM-MONEY-0011
+- **Claim:** The ECB describes Eurosystem open-market operations as tools for signaling the policy stance, managing banking-system liquidity and steering short-term interest rates.
+- **Type:** institutional policy description
+- **Scope:** Eurosystem operational framework as described by ECB at access date.
+- **Status:** supported
+- **Sources:** SRC-MONEY-0015, SRC-MONEY-0014
+- **Last checked:** 2026-12-06
+- **Limitations:** Other central banks may use different operating frameworks and instruments.
+- **Related topics:** A01.004, A05.006
+
+### CLM-MONEY-0012
+- **Claim:** In foreign-exchange settlement, principal risk can arise when one party's currency payment becomes final before the counterparty's corresponding currency payment is received.
+- **Type:** financial risk definition
+- **Scope:** Deliverable FX transactions with two settlement payment flows.
+- **Status:** supported
+- **Sources:** SRC-MONEY-0016, SRC-MONEY-0017
+- **Last checked:** 2026-12-06
+- **Limitations:** Risk exposure depends on the settlement arrangement, unilateral cancellation deadlines, product, currency and counterparty.
+- **Related topics:** A02.005, A02.006
+
+### CLM-MONEY-0013
+- **Claim:** A PvP arrangement conditions final transfer in one currency on final transfer in the other currency, reducing the principal risk of asymmetric FX settlement; it does not eliminate all liquidity or replacement-cost risk.
+- **Type:** settlement mechanism
+- **Scope:** PvP arrangements as described in BIS FX settlement guidance.
+- **Status:** supported
+- **Sources:** SRC-MONEY-0016, SRC-MONEY-0017
+- **Last checked:** 2026-12-06
+- **Limitations:** PvP does not guarantee that settlement conditions will be met or that a participant receives needed liquidity at the required time.
+- **Related topics:** A02.005, A02.006
+
+### CLM-MONEY-0014
+- **Claim:** ISO 20022 standardizes structured financial messaging data; its adoption alone does not determine the settlement asset, create payment finality or guarantee that payment outcomes become faster.
+- **Type:** standard classification
+- **Scope:** ISO 20022 use in financial messaging and cross-border payments.
+- **Status:** supported
+- **Sources:** SRC-MONEY-0012, SRC-MONEY-0009
+- **Last checked:** 2026-12-06
+- **Limitations:** Benefits depend on harmonized data requirements and implementation across participants and infrastructures.
+- **Related topics:** A02.001, A02.004, A02.006
