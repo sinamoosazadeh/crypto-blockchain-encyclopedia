@@ -139,7 +139,8 @@ Identifiers are never reused. If a source is superseded, retain its record and u
 - **Title:** b-money
 - **Author:** Wei Dai
 - **Date:** 1998-11
-- **URL:** https://nakamotoinstitute.org/library/b-money/
+- **URL:** https://www.weidai.com/bmoney.txt  
+**Archival mirror:** https://nakamotoinstitute.org/library/b-money/
 - **Type / grade:** Original proposal / E1-E3
 - **Accessed:** 2026-12-06
 - **Status:** Historical primary proposal
@@ -151,8 +152,9 @@ Identifiers are never reused. If a source is superseded, retain its record and u
 - **Title:** Bit Gold
 - **Author:** Nick Szabo
 - **Date:** 2005-12-29
-- **URL:** https://nakamotoinstitute.org/ (archived author text may be linked from the library)
-- **Alternative archived copy:** https://cdn.openverse.network/english/Openverse%20Whitepaper/Bitgold_whitepaper_en_2.1.5.pdf
+- **Original author page:** https://unenumerated.blogspot.com/2005/12/bit-gold.html  
+**Web-archived capture:** https://web.archive.org/web/20060329122942/http://unenumerated.blogspot.com/2005/12/bit-gold.html  
+**Curated mirror:** https://nakamotoinstitute.org/bit-gold/
 - **Type / grade:** Original proposal / E1-E3
 - **Accessed:** 2026-12-06
 - **Status:** Historical primary proposal; archive provenance must be noted
