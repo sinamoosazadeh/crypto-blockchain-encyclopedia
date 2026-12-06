@@ -100,6 +100,8 @@
 
 - [M2 Foundations index](02-foundations/README.md)
 - [M2-FOUND-01 QA report](02-foundations/M2-FOUND-01_QA.md)
+- [M2-FOUND-02 — History of cryptography and digital cash](02-foundations/02_HISTORY_OF_CRYPTOGRAPHY_AND_DIGITAL_CASH_FA.md)
+- [M2-FOUND-02 QA report](02-foundations/M2-FOUND-02_QA.md)
 
 - [M2-FOUND-01 — Money, payment and settlement](02-foundations/01_MONEY_PAYMENT_AND_SETTLEMENT_FA.md) (DRAFTED)
 
