@@ -102,4 +102,4 @@ As of the initial repository bootstrap:
 - M0, M1-TAX-01 and M1-TAX-02 initial architecture/model are complete. The current catalogue has 261 topics across 40 parent/domain groups and 439 initial typed prerequisite edges. M1 overall remains in progress; the immediate next work package is M1-TAX-03, as recorded in NEXT_ACTION.md.
 - No other repository is authorized for inspection.
 
-**Next exact step:** read `00-project-control/NEXT_ACTION.md` and proceed from its current instruction.
+**Next exact step:** read `00-project-control/NEXT_ACTION.md` and proceed with M2-FOUND-01. Do not restart completed taxonomy work unless a concrete defect is found.
