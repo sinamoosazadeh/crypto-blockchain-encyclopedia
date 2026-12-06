@@ -58,6 +58,10 @@
 - **B01.003** Graphs, trees, directed acyclic graphs and graph properties.
 - **B01.004** Combinatorics and counting arguments.
 - **B01.005** Asymptotic notation, complexity and computational feasibility.
+- **B01.006** Arithmetic and elementary algebra: fractions, ratios, exponents, logarithms, equations and functions.
+- **B01.007** Vectors, matrices, complex numbers, vector spaces and linear transformations.
+- **B01.008** Proof methods, induction, contradiction, invariants and mathematical rigor.
+- **B01.009** Calculus, derivatives, optimization and continuous mathematical models.
 
 ### B02 Number theory and algebra
 - **B02.001** Integers, divisibility, primes and factorization.
@@ -73,6 +77,7 @@
 - **B03.003** Physical entropy sources and entropy conditioning.
 - **B03.004** Pseudorandom generators and cryptographically secure randomness.
 - **B03.005** Random-number failures, bias, reuse and seed compromise.
+- **B03.006** Information theory: entropy, conditional entropy, mutual information and coding concepts.
 
 ### B04 Symmetric cryptography and hashing
 - **B04.001** Security goals: confidentiality, integrity, authenticity and non-repudiation limits.
@@ -311,6 +316,7 @@
 - **J02.006** Hybrid cryptography, crypto-agility and migration planning.
 - **J02.007** Bitcoin key exposure by script/output type and lifecycle.
 - **J02.008** PQ migration proposals, governance and backwards compatibility.
+- **J02.009** Quantum-mechanics foundations: state vectors, superposition, measurement, amplitudes, unitary evolution and entanglement.
 
 ### J03 AI and automated security
 - **J03.001** AI-assisted vulnerability discovery and code review.
@@ -350,6 +356,7 @@
 - **L01.005** Algorithms, complexity, asymptotic analysis and practical performance.
 - **L01.006** Software engineering, version control, testing, debugging and build/release systems.
 - **L01.007** Concurrency, parallelism, race conditions and synchronization primitives.
+- **L01.008** Command-line literacy, shell workflows, file systems, package tools and developer tooling.
 
 ### L02 Computer architecture, operating systems and data systems
 - **L02.001** CPU, instruction execution, memory hierarchy, storage and I/O.
@@ -375,6 +382,7 @@
 - **M01.004** Reproducible computing, data provenance, versioning and research artefacts.
 - **M01.005** Literature search, systematic review, peer review and evidence appraisal.
 - **M01.006** Uncertainty, measurement error, risk models and sensitivity analysis.
+- **M01.007** Technical reading and scholarly communication: specifications, standards, papers, citations and source criticism.
 
 ## 17. Cross-cutting analysis tags
 
