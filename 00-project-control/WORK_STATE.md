@@ -6,6 +6,7 @@
 **M0 status:** `COMPLETE`  
 **M1-TAX-01 status:** `COMPLETE`  
 **M1-TAX-02 status:** `COMPLETE` (initial model; subject-matter review pending)  
+**M1-TAX-03 status:** `IN_PROGRESS`  
 **M1 overall status:** `IN_PROGRESS`  
 **Last validated:** 2026-12-06  
 **Language:** Persian (fa-IR), canonical English terminology retained
@@ -16,7 +17,8 @@
 - Canonical branch: `main`
 - Initial README commit: `077605dc1fb2f0482ffa135880e6004aafd87b0d`
 - Write access is verified by successful file creation and updates.
-- This repository is the only authorized GitHub scope. Do not inspect any other repository.
+- This repository is the only authorized GitHub scope.
+- No other repository has been inspected or used for this project.
 
 ## 2. Completed milestones and work packages
 
@@ -27,55 +29,44 @@
 
 ### M1-TAX-01 — Initial topic decomposition and architecture: COMPLETE
 - Catalogue, domain guardrails, learning sequence and high-level dependency graph committed.
-- Stable ID policy and 230-topic initial matrix created.
-- Initial QA recorded in `01-architecture/M1-TAX-01_QA.md`.
+- Stable ID policy and first 230-topic matrix created.
+- Historical snapshot QA recorded in `01-architecture/M1-TAX-01_QA.md`.
 
-### M1-TAX-02 — Initial topic-level prerequisite model: COMPLETE WITH LIMITATIONS
-- Added foundational domains for economic theory, computer science, operating systems/databases, security engineering and research methodology.
-- Catalogue expanded to **261 unique topic IDs across 40 parent/domain groups**.
-- Coverage matrix expanded to 261 rows with direct prerequisites and prerequisite-model status.
-- Added `TOPIC_DEPENDENCIES.csv`: 439 typed edges, each with necessity and rationale.
-- Added `TOPIC_PREREQUISITE_REVIEW.csv`: one record for every topic.
-- Added dependency-type policy and dependency audit.
-- Detailed model checks: zero orphan IDs, self-edges or duplicate pairs; zero cycles in current edge set.
-- High-level graph: 35 nodes, 73 edges; zero undeclared endpoints and zero cycles.
-- Full results and caveats: `01-architecture/DEPENDENCY_AUDIT.md`.
+### M1-TAX-02 — Initial topic-level prerequisite model: COMPLETE WITH DOCUMENTED LIMITATIONS
+- Added economic, computer-science, operating-system/database, security-engineering and research-method foundations.
+- Added further arithmetic/algebra, linear algebra, proof methods, calculus, information theory, command-line literacy, technical-reading and quantum-mechanics foundations.
+- Current catalogue: **269 unique topic IDs across 40 parent/domain groups**.
+- Coverage matrix: 269 topic rows; nine-column schema.
+- `TOPIC_DEPENDENCIES.csv`: **455 typed edges**, with necessity and rationale.
+- `TOPIC_PREREQUISITE_REVIEW.csv`: one assessment record per topic.
+- Current initial model: 261 topics with direct edges; eight with no direct prerequisite inside the catalogue.
+- Structural checks: zero orphan IDs, self-edges, duplicate pairs or cycles in the detailed model.
+- High-level graph: 35 nodes, 73 edges; no undeclared endpoints or cycle.
+- Full report: `01-architecture/DEPENDENCY_AUDIT.md`.
+
+### M1-TAX-03 — External prerequisites and conceptual verification: IN_PROGRESS
+- Added `01-architecture/EXTERNAL_PREREQUISITES.md` to make reader assumptions explicit.
+- This document states that prior crypto, blockchain, programming, advanced mathematics, economics, AI or quantum expertise is not assumed; relevant foundations are included in the curriculum.
+- Critical prerequisite paths and the eight no-direct-prerequisite topics still require conceptual review.
 
 ## 3. Important limitations
 
-- The 439 edges are an initial pedagogical model, not independently expert-reviewed.
-- Fourteen topics have no direct prerequisite inside the current catalogue; external general literacy may still apply.
-- Some prerequisite rationales are generated from typed topic relationships and must be refined against actual chapter content.
-- Primary sources are not yet collected individually for all topics.
+- The 455 edges are an initial pedagogical model, not independently expert-reviewed.
+- The eight no-direct-prerequisite entries are not an assertion that all readers need no background; general literacy and ordinary device use remain baseline assumptions.
+- Some prerequisite rationales are concise initial explanations and must be refined against actual chapter content.
+- Primary sources are not yet collected individually for all 269 topics.
 - No long-form research chapter has been drafted or reviewed.
 - Mermaid source has structural checks but no independent renderer result.
-- Website and CI automation are not yet implemented.
+- Website and CI automation are not implemented.
 - Final content licence remains undecided.
 
-## 4. Current work package — M1-TAX-03
-
-**External prerequisite register and conceptual verification of the dependency model.**
-
-Required:
-- Identify foundational knowledge outside the current topic catalogue.
-- Validate important dependency paths and remove over-broad or circular conceptual assumptions.
-- Distinguish strict prerequisites from recommended context.
-- Ensure the original user-requested concepts are explicitly mapped.
-- Add an external-prerequisite register and review record.
-- Update topic dependencies and coverage rows where justified.
-- Run QA again and document unresolved questions.
-
-## 5. Research content status
-
-All 261 entries are taxonomy/architecture records only. Research status remains NOT_STARTED for long-form chapters unless a chapter is explicitly created and separately reviewed. Do not infer that a dependency edge means the topic has been researched.
-
-## 6. Exact continuation point
+## 4. Exact continuation point
 
 Read `SESSION_RESUME.md`, then `WORK_STATE.md` and `NEXT_ACTION.md`.
 
-Continue with **M1-TAX-03 — External prerequisites and conceptual dependency review**. Do not restart M0 or repeat M1-TAX-01/02 unless a verifiable defect is found.
+Continue **M1-TAX-03 — External prerequisite and conceptual dependency review**. Do not restart M0 or repeat completed M1-TAX-01/02 tasks unless a verifiable defect is found.
 
-## 7. Checkpoint update contract
+## 5. Checkpoint update contract
 
 After each coherent work package:
 1. Commit topic or source changes.
