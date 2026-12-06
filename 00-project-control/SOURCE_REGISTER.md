@@ -1058,3 +1058,171 @@ This index prevents multiple URLs or catalog records for one historical document
 | SRC-CRYPTO-0013 | SRC-CRYPTO-0001 | Same Diffie–Hellman paper; 0013 provides the publisher/society bibliographic record and DOI, 0001 is an author-hosted copy. Use 0013 as canonical citation; 0001 is an alternate access copy. |
 
 Do not sum canonical and alternate records as independent sources in source counts or claim-evidence diversity calculations. A mirror may still be useful for access, but it does not create independent corroboration.
+
+
+## M2-FOUND-03 — Computer-science foundations sources
+
+#### SRC-CS-0001 — UTF-8, a transformation format of ISO 10646
+- **Title:** UTF-8, a transformation format of ISO 10646
+- **Organization:** IETF
+- **Identifier:** RFC 3629
+- **URL:** https://www.rfc-editor.org/rfc/rfc3629
+- **Published:** 2003-11
+- **Type / grade:** Standards-track RFC / E1
+- **Accessed:** 2026-12-06
+- **Status:** Published RFC; UTF-8 standard encoding reference
+- **Topics:** L01.001, L01.004
+- **Locator:** Abstract; encoding form; well-formed UTF-8 byte sequences and restrictions
+- **Limitations:** UTF-8 specifies encoding of Unicode scalar values, not application-level normalization or canonicalization.
+
+#### SRC-CS-0002 — The Base16, Base32, and Base64 Data Encodings
+- **Title:** The Base16, Base32, and Base64 Data Encodings
+- **Organization:** IETF
+- **Identifier:** RFC 4648
+- **URL:** https://www.rfc-editor.org/rfc/rfc4648
+- **Published:** 2006-10
+- **Type / grade:** Standards-track RFC / E1
+- **Accessed:** 2026-12-06
+- **Status:** Published RFC
+- **Topics:** L01.001, L01.004
+- **Locator:** Sections 3–8 on encoding requirements, Base16, Base32 and Base64
+- **Limitations:** Base encodings are representation/transport encodings, not encryption or integrity protection.
+
+#### SRC-CS-0003 — The JavaScript Object Notation (JSON) Data Interchange Format
+- **Title:** The JavaScript Object Notation (JSON) Data Interchange Format
+- **Organization:** IETF
+- **Identifier:** RFC 8259
+- **URL:** https://www.rfc-editor.org/rfc/rfc8259
+- **Published:** 2017-12
+- **Type / grade:** Standards-track RFC / E1
+- **Accessed:** 2026-12-06
+- **Status:** Published RFC
+- **Topics:** L01.004
+- **Locator:** JSON grammar, values, objects, arrays, numbers, strings and interoperability considerations
+- **Limitations:** JSON syntax alone does not define a canonical byte representation suitable for cryptographic signing; application profiles must specify canonicalization or deterministic serialization.
+
+#### SRC-CS-0004 — Concise Binary Object Representation (CBOR)
+- **Title:** Concise Binary Object Representation (CBOR)
+- **Organization:** IETF
+- **Identifier:** RFC 8949
+- **URL:** https://www.rfc-editor.org/rfc/rfc8949
+- **Published:** 2020-12
+- **Type / grade:** Standards-track RFC / E1
+- **Accessed:** 2026-12-06
+- **Status:** Published RFC
+- **Topics:** L01.001, L01.004
+- **Locator:** Data model, major types, encoding rules, deterministic encoding considerations and extensibility
+- **Limitations:** Deterministic encoding requirements must be applied according to the chosen profile; do not assume any arbitrary CBOR encoder produces identical bytes.
+
+#### SRC-CS-0005 — Open Data Structures
+- **Title:** Open Data Structures: An Introduction
+- **Author:** Pat Morin
+- **URL:** https://opendatastructures.org/
+- **Type / grade:** Open academic textbook / E2-E3
+- **Accessed:** 2026-12-06
+- **Status:** Public textbook with downloadable editions and code
+- **Topics:** L01.002, L01.005
+- **Locator:** Chapters on arrays, linked lists, stacks, queues, hash tables, trees, heaps, graphs and algorithm analysis
+- **Limitations:** Use the edition specified in a chapter; implementations and complexity assumptions may differ from language/library-specific behavior.
+
+#### SRC-CS-0006 — Operating Systems: Three Easy Pieces
+- **Title:** Operating Systems: Three Easy Pieces
+- **Authors:** Remzi H. Arpaci-Dusseau and Andrea C. Arpaci-Dusseau
+- **URL:** https://pages.cs.wisc.edu/~remzi/OSTEP/
+- **Type / grade:** Open university textbook / E2-E3
+- **Accessed:** 2026-12-06
+- **Status:** Public online textbook
+- **Topics:** L02.001, L02.002, L02.007, L01.007
+- **Locator:** Introductory chapters; processes, scheduling, virtual memory, concurrency and persistence/file systems
+- **Limitations:** Textbook model is pedagogical; operating-system details must be checked against the actual platform and version when discussing specific implementations.
+
+#### SRC-CS-0007 — Introduction to Algorithms (MIT 6.006)
+- **Title:** Introduction to Algorithms
+- **Organization:** MIT OpenCourseWare
+- **Course:** 6.006, Introduction to Algorithms
+- **URL:** https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/
+- **Type / grade:** University course materials / E3
+- **Accessed:** 2026-12-06
+- **Status:** Archived course edition
+- **Topics:** L01.002, L01.005
+- **Locator:** Lectures and problem sets on data structures, sorting, searching, hashing, graph algorithms and complexity
+- **Limitations:** Course edition is dated; foundational algorithmic concepts remain useful, but software/library-specific behavior should use current documentation.
+
+#### SRC-CS-0008 — PostgreSQL: Transactions
+- **Title:** Transactions
+- **Organization:** PostgreSQL Global Development Group
+- **URL:** https://www.postgresql.org/docs/current/tutorial-transactions.html
+- **Type / grade:** Official database documentation / E3
+- **Accessed:** 2026-12-06
+- **Status:** Living official documentation; versioned path available on site
+- **Topics:** L02.003, L02.004
+- **Locator:** Transaction blocks, commit and rollback semantics in PostgreSQL
+- **Limitations:** PostgreSQL is one relational database implementation; ACID and transaction concepts should be explained generally and implementation behavior qualified.
+
+#### SRC-CS-0009 — SQLite: Atomic Commit
+- **Title:** Atomic Commit in SQLite
+- **Organization:** SQLite Project
+- **URL:** https://www.sqlite.org/atomiccommit.html
+- **Type / grade:** Official implementation documentation / E3
+- **Accessed:** 2026-12-06
+- **Status:** Living technical documentation
+- **Topics:** L02.003, L02.004, L02.007
+- **Locator:** Atomic commit process, rollback journal, filesystem assumptions and failure scenarios
+- **Limitations:** Describes SQLite's design and assumptions; do not generalize its exact mechanism to all databases or filesystems.
+
+#### SRC-CS-0010 — Bitcoin Developer Reference: Transactions
+- **Title:** Transactions
+- **Organization:** Bitcoin.org developer documentation
+- **URL:** https://developer.bitcoin.org/reference/transactions.html
+- **Type / grade:** Official ecosystem technical reference / E3
+- **Accessed:** 2026-12-06
+- **Status:** Living developer reference; cross-check with Bitcoin Core implementation/specifications
+- **Topics:** E02.001, E02.003, L01.001, L01.004
+- **Locator:** Transaction fields, serialization, inputs/outputs, scripts, locktime and witness-related details
+- **Limitations:** Developer reference is explanatory; consensus-critical details should be checked against BIPs and tagged Bitcoin Core source.
+
+#### SRC-CS-0011 — BIP-144 Segregated Witness (Peer Services)
+- **Title:** Segregated Witness (Peer Services)
+- **Identifier:** BIP-144
+- **Authors:** Johnson Lau
+- **URL:** https://github.com/bitcoin/bips/blob/master/bip-0144.mediawiki
+- **Type / grade:** Primary protocol specification / E1
+- **Assigned:** 2015-12-21
+- **Accessed:** 2026-12-06
+- **Status:** Deployed specification; use repository revision for reproducible citation
+- **Topics:** E02.001, E05.002, L01.004
+- **Locator:** Witness transaction serialization and P2P message extension
+- **Limitations:** BIP-144 specifies peer-service/serialization changes; it is not the complete SegWit consensus specification.
+
+#### SRC-CS-0012 — Bitcoin Core serialization implementation
+- **Title:** Bitcoin Core serialization primitives
+- **Organization:** Bitcoin Core contributors
+- **URL:** https://github.com/bitcoin/bitcoin/tree/master/src/serialize.h
+- **Type / grade:** Primary implementation source / E1-E3
+- **Accessed:** 2026-12-06
+- **Status:** Living source file on a moving branch; use a release tag or commit permalink for reproducibility
+- **Topics:** L01.001, L01.004, E02.001
+- **Locator:** Serialization primitives, CompactSize/VarInt helpers and integer/byte serialization facilities (exact names vary by release)
+- **Limitations:** Implementation APIs evolve; cite a specific release/commit when discussing code line behavior.
+
+#### SRC-CS-0013 — Linux man-pages: fork(2)
+- **Title:** fork(2) — create a child process
+- **Organization:** Linux man-pages project
+- **URL:** https://man7.org/linux/man-pages/man2/fork.2.html
+- **Type / grade:** Operating-system API documentation / E3
+- **Accessed:** 2026-12-06
+- **Status:** Living documentation
+- **Topics:** L02.002
+- **Locator:** Process creation and copy-on-write semantics on Linux
+- **Limitations:** Linux-specific system call; process models differ across operating systems.
+
+#### SRC-CS-0014 — Linux man-pages: pthread_create(3)
+- **Title:** pthread_create(3) — create a new thread
+- **Organization:** Linux man-pages project
+- **URL:** https://man7.org/linux/man-pages/man3/pthread_create.3.html
+- **Type / grade:** Operating-system API documentation / E3
+- **Accessed:** 2026-12-06
+- **Status:** Living documentation
+- **Topics:** L01.007, L02.002
+- **Locator:** POSIX threads creation and start-routine semantics
+- **Limitations:** POSIX/Linux threading documentation; concurrency fundamentals must be separated from platform-specific APIs.
