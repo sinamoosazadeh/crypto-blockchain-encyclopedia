@@ -1,55 +1,63 @@
-# Next Action — M2-FOUND-02
+# Next Action — M2-FOUND-04
 
 **Milestone:** M2 — Foundations, history and core primitives  
-**Work package:** M2-FOUND-02 — History of cryptography, electronic cash and pre-Bitcoin digital money  
+**Work package:** M2-FOUND-04 — Mathematics, discrete structures, number theory and algebra for cryptography  
 **Status:** `IN_PROGRESS`
 
 ## Objective
 
-Produce a source-backed history chapter that explains the evolution from classical cryptology to modern public-key cryptography, privacy-preserving electronic cash, proof-of-work systems and Bitcoin. The chapter must avoid a false linear "Bitcoin was invented from nothing" story and must distinguish conceptual predecessors from deployed systems.
+Provide the mathematical foundation needed to understand cryptographic algorithms, finite groups, discrete logarithms, modular arithmetic, elliptic curves and later quantum-security analysis. The chapter must be understandable without assuming advanced mathematics and must show each important derivation step.
 
 ## Primary deliverable
 
-`02-foundations/02_HISTORY_OF_CRYPTOGRAPHY_AND_DIGITAL_CASH_FA.md`
+`02-foundations/04_MATHEMATICS_NUMBER_THEORY_AND_ALGEBRA_FA.md`
 
 ## Required scope
 
-1. Classical cryptology: substitution/transposition, frequency analysis, polyalphabetic ciphers, rotor systems and the evolution toward mechanized cryptanalysis.
-2. Mathematical foundations of modern cryptology, including Shannon's 1949 information-theoretic treatment and the historical development of secrecy-system analysis.
-3. Public-key cryptography: GCHQ's historically earlier classified work, Diffie–Hellman 1976, RSA 1977/1978 and why public-key encryption, key agreement and digital signatures are distinct.
-4. Chaumian blind signatures (1982) and the privacy goals/trust assumptions of electronic cash.
-5. DigiCash/eCash: company history, bank-issued digital coins, blinded withdrawal, serial numbers, double-spend checking, user wallet/software and commercial trials; clearly attribute company-reported claims.
-6. Hashcash: anti-abuse proof-of-work motivation, cost functions, verification, timestamping and difference from cryptocurrency consensus.
-7. b-money (1998): proposal, distributed accounting, pseudonymity, proof-of-work-related ideas and limitations; do not imply production deployment.
-8. Bit Gold (2005): scarce costly bits, proof-of-work chains and trusted timestamping; note archival provenance and proposal status.
-9. RPOW (2004): reusable proof-of-work, trusted server/coprocessor assumptions and why this is not decentralized consensus.
-10. Bitcoin Whitepaper (2008): original announcement date, double-spending problem, signatures, timestamping, proof of work, longest-work chain, incentives and limitations.
-11. Historical taxonomy: idea, paper/proposal, prototype, pilot, commercial product, deployed service, decentralized protocol and active production network.
-12. Compare the predecessors using a matrix: issuer/trust anchor, ledger model, double-spend defense, privacy, transferability, deployment status, dependence on trusted hardware/servers and failure model.
-13. Include a chronology diagram, a concept-lineage diagram, a precise glossary, misconceptions and open historical questions.
+1. Set theory, subsets, Cartesian products, relations, equivalence relations/classes and functions (injective, surjective, bijective).
+2. Propositional logic, predicates, quantifiers and basic mathematical notation.
+3. Proof methods: direct proof, contrapositive, contradiction, induction, invariants and counterexamples.
+4. Counting, permutations/combinations, pigeonhole principle and basic combinatorial reasoning.
+5. Integers, divisibility, prime numbers, factorization, gcd and the Euclidean algorithm.
+6. Modular arithmetic: residues, congruences, addition/multiplication, exponentiation, inverses and solving modular equations.
+7. Extended Euclidean algorithm and a fully worked modular inverse.
+8. Fermat's little theorem and Euler's theorem with exact conditions and examples; distinguish theorem statements from cryptographic security assumptions.
+9. Euler's totient function and the mathematical basis of RSA key construction; do not imply factorization hardness is a proof of RSA security in every scheme.
+10. Groups, operation closure, identity, inverse, associativity, cyclic groups, generators and order.
+11. Rings, fields and finite fields; distinguish arithmetic modulo a prime from arithmetic modulo a composite.
+12. Binary fields and the intuition behind GF(2^m), with polynomial representation at an introductory but exact level.
+13. Vectors, matrices, linear transformations and complex numbers as prerequisites for selected cryptographic/quantum topics.
+14. Elliptic-curve group intuition: curve equation, point-at-infinity identity, point addition/doubling, scalar multiplication and discrete logarithm.
+15. Worked connections: RSA, finite-field Diffie–Hellman, elliptic-curve Diffie–Hellman and signature verification concepts.
+16. Common misconceptions: modulo vs remainder in programming languages, prime vs coprime, field vs ring, point multiplication vs coordinate multiplication, and theorem vs hardness assumption.
 
 ## Evidence requirements
 
-- Primary papers: Shannon 1949, Diffie–Hellman 1976, RSA 1977 technical memo/1978 publication, Chaum 1982.
-- Original author/proposal records: Hashcash, b-money, Bit Gold, RPOW and Bitcoin's mailing-list announcement.
-- DigiCash company press release may be used for company-reported product and pilot details, but attribute claims and do not treat them as independent security evaluation or proof of wide adoption.
-- Distinguish public historical documentation from later retrospective accounts.
-- Record original publication date separately from archive/crawl date.
-- Every material claim needs a source ID and precise locator.
+- Prefer university mathematics materials, algebra/number-theory textbooks and original/standard cryptography documents.
+- For finite-field and elliptic-curve definitions, use standards such as NIST FIPS and SEC 1/SEC 2 where applicable.
+- For RSA, DH and elliptic-curve examples, cite the algorithm standards or original documents already indexed in the Source Register.
+- Record exact assumptions and domains for every theorem.
+- All numerical examples must be independently recalculated.
 
-## Registries and QA
+## Required deliverables
 
-- Add source records for Shannon, RSA and the GCHQ historical record.
-- Add claims in CLAIMS_REGISTER.md for historical dates, system designs and deployment status.
-- Map covered history topics in COVERAGE_MATRIX.csv (A04.001–A04.010 and relevant B topics).
-- Create:
-  - `02-foundations/02_HISTORY_OF_CRYPTOGRAPHY_AND_DIGITAL_CASH_FA.md`
-  - `02-foundations/diagrams/CRYPTOGRAPHY_AND_ECASH_TIMELINE.mmd`
-  - `02-foundations/diagrams/DIGITAL_CASH_LINEAGE.mmd`
-  - `02-foundations/M2-FOUND-02_QA.md`
-- Check source IDs, chronology consistency, deployment-status labels, links, diagram structure and comparison-matrix consistency.
-- Do not mark historical topics COMPLETE without independent historical/technical review.
+- `02-foundations/04_MATHEMATICS_NUMBER_THEORY_AND_ALGEBRA_FA.md`
+- `02-foundations/diagrams/MODULAR_ARITHMETIC_AND_GROUPS.mmd`
+- `02-foundations/diagrams/ELLIPTIC_CURVE_GROUP_OPERATION.mmd`
+- `02-foundations/M2-FOUND-04_QA.md`
+- Source and claim registry updates.
+- Coverage matrix updates for the relevant B01/B02 topic IDs.
 
-## Next work package after M2-FOUND-02
+## QA requirements
 
-M2-FOUND-03 — Computer-science foundations for cryptographic and distributed protocols.
+- Recalculate every modular arithmetic and inverse example.
+- Verify Euclidean/extended Euclidean algorithm outputs.
+- Check theorem hypotheses and edge cases.
+- Verify field/group axioms for each worked example.
+- Validate scalar-multiplication examples on a small curve by direct point addition.
+- Verify diagrams, internal links, source IDs, claim IDs and coverage paths.
+- Do not mark topics COMPLETE without independent mathematical/cryptographic review.
+
+## Following work package
+
+M2-FOUND-05 — Probability, entropy, randomness and key generation.
