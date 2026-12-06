@@ -2,83 +2,99 @@
 
 **Repository:** `sinamoosazadeh/crypto-blockchain-encyclopedia`  
 **Branch:** `main`  
-**Project status:** `M0 — FOUNDATION BOOTSTRAP`  
+**Current milestone:** `M1 — DEPENDENCY-AWARE TAXONOMY`  
+**M0 status:** `COMPLETE`  
 **Overall encyclopedia status:** `IN_PROGRESS`  
-**Last verified:** 2026-12-06  
-**Language:** Persian (fa-IR) with canonical English terminology
+**Last validated:** 2026-12-06  
+**Language:** Persian (fa-IR), canonical English terminology retained
 
 ## 1. Repository facts
 
 - Canonical repository: `https://github.com/sinamoosazadeh/crypto-blockchain-encyclopedia`
-- Branch: `main`
-- Repository was empty when first inspected in this project.
-- README.md was successfully committed as the first file.
-- This repository is the only authorized GitHub scope.
-- Do not list, search, inspect, compare, or edit any other repository.
+- Canonical branch: `main`
+- Initial repository was empty.
+- First README commit: `077605dc1fb2f0482ffa135880e6004aafd87b0d`
+- M0 bootstrap QA report commit: `2423c3c343016f3b20add674d54c1011f2e2340b`
+- Write access is verified by successful create/update operations.
+- This repository is the only authorized GitHub scope. Do not inspect any other repository.
 
-## 2. Durable commit anchor
+## 2. Completed milestone — M0
 
-Initial README commit:
-`077605dc1fb2f0482ffa135880e6004aafd87b0d`
+**M0 — Repository foundation and continuity system: COMPLETE.**
 
-Subsequent project-control files are being committed independently to `main`. At each new session, inspect the real latest HEAD of this repository and reconcile this checkpoint with it. Do not assume this file's own commit can contain its final commit hash; the commit hash is recorded in Git history and release/checkpoint notes where available.
+Committed control artefacts:
+- README.md
+- SESSION_RESUME.md
+- PROJECT_CHARTER.md
+- WORK_STATE.md
+- NEXT_ACTION.md
+- ROADMAP.md
+- MASTER_TAXONOMY.md
+- RESEARCH_METHODOLOGY.md
+- SOURCE_POLICY.md
+- DECISION_LOG.md
+- CHAPTER_TEMPLATE.md
+- QUALITY_AND_RELEASE.md
+- COVERAGE_MATRIX.csv
+- SOURCE_REGISTER.md
+- CLAIMS_REGISTER.md
+- CHANGELOG.md
+- BOOTSTRAP_QA.md
 
-## 3. Work completed
+QA evidence:
+- Exact repository and branch confirmed.
+- All expected project-control paths present.
+- All 19 local Markdown links extracted from README.md resolve.
+- Coverage matrix has 34 lines (header + 33 topic records), with seven fields in every row.
+- Recovery rules and repository isolation verified.
+- Detailed limits of this QA are recorded in BOOTSTRAP_QA.md.
 
-- [x] Confirmed the exact destination repository exists.
-- [x] Confirmed branch `main`.
-- [x] Confirmed write access after user approved GitHub authorization.
-- [x] Created and committed README.md.
-- [ ] Commit all project-control and session-recovery documents.
-- [ ] Validate Markdown links, CSV shape, file presence, and recovery consistency.
-- [ ] Complete M0 acceptance review.
-- [ ] Begin M1 taxonomy/dependency map and foundations design.
+## 3. Research content status
 
-## 4. Current milestone
+No long-form research chapter has been drafted or reviewed. The matrix contains initial topic records only. Do not mark any scientific topic as complete based on the bootstrap work.
 
-### M0 — Repository foundation and continuity system
+## 4. Current milestone — M1
 
-Purpose:
-- Establish stable scope and ownership constraints.
-- Define research methodology and source hierarchy.
-- Define chapter template and acceptance criteria.
-- Build the session-independent checkpoint/recovery protocol.
-- Ensure status is stored in the repository rather than chat.
+**M1 — Dependency-aware taxonomy, prerequisite graph and research architecture.**
 
-Exit conditions:
-- All M0 control documents exist and are mutually consistent.
-- NEXT_ACTION identifies one exact next work unit.
-- The repository boundary is explicit.
-- Recovery instructions are sufficient for a fresh model/session.
-- Structural validation has been performed and its result recorded.
+Objective:
+- Convert the broad top-level taxonomy into stable, uniquely identified topic units.
+- Define prerequisite edges and shared foundational concepts.
+- Separate concept families often confused with one another.
+- Define a coherent volume/chapter structure and avoid unnecessary repetition.
+- Create a dependency graph and refine the coverage matrix.
 
-## 5. Current research state
+M1 acceptance:
+- Topic IDs are stable and unique.
+- Each advanced topic has explicit prerequisites or a documented reason for having none.
+- Dependencies are checked for missing concepts and cycles.
+- Bitcoin, Ethereum and other chains are described as distinct architectures, not assumed to share identical layer models.
+- Transfer, exchange, swap, atomic swap, bridge, cross-chain and cross-layer operations are separately modeled.
+- SegWit, Taproot, Schnorr, Lightning, blockchain, custody and post-quantum cryptography are placed in their correct conceptual categories.
+- Every topic has an indicative primary-source strategy and completion criteria.
+- M1 QA report is committed.
 
-No research chapter has been started or marked complete. The first stage is architecture design, taxonomy, prerequisite mapping, and research-source discovery planning.
+## 5. Known limitations
 
-## 6. Known limitations and unresolved items
+- The project is early-stage; content volume remains small.
+- M1 taxonomy is not yet decomposed to the final chapter/subtopic granularity.
+- External source discovery and research chapters have not yet begun.
+- Website, CI automation and binary dataset storage are not implemented.
+- Final project licence is undecided.
+- Claims about completeness are not made.
 
-- The project is at bootstrap; there is no existing encyclopedia content in this repository.
-- The initial scope catalogue is intentionally broad and must be decomposed into a dependency-aware taxonomy.
-- No claims about exhaustive global coverage are made.
-- Website generation, automation, and external dataset hosting have not yet been implemented.
-- A final open-source licence has not yet been selected.
-- Time-sensitive source records must be refreshed when the corresponding research modules are written.
+## 6. Exact continuation point
 
-## 7. Next step
+Read `00-project-control/NEXT_ACTION.md`.
 
-Read `NEXT_ACTION.md`. The queued task is to complete the M0 review, then create the M1 master taxonomy and prerequisite/dependency map before drafting the foundational volumes.
+Immediate work package: **M1-TAX-01 — Decompose the master taxonomy into a dependency-aware topic catalogue**, then create a visual dependency map and update the coverage matrix.
 
-## 8. Update protocol
+## 7. Checkpoint update contract
 
-After each coherent milestone:
-1. Update the work completed checklist.
-2. Update the current milestone and exact next step.
-3. Update the coverage matrix.
-4. Add material decisions to DECISION_LOG.
-5. Add or update source records when factual research is performed.
-6. Run applicable checks.
-7. Commit the changes to `main`.
-8. Confirm the commit and inspect the final paths in this repository.
-
-Never update this file with an unverified claim.
+After every coherent M1 work package:
+1. Commit topic catalogue and diagrams.
+2. Update coverage statuses and prerequisites.
+3. Record taxonomy decisions.
+4. Update this file and NEXT_ACTION.
+5. Run link, identifier, CSV and graph consistency checks.
+6. Verify the resulting commit on `main`.
