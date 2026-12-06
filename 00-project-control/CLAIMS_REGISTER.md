@@ -399,3 +399,128 @@ related_topics:
 - **Locator:** Whitepaper references to Hashcash and b-money.
 - **Limitations:** A citation is evidence of reference, not a complete account of technical influence or implementation reuse.
 - **Related topics:** A04.005, A04.006, A04.007
+
+
+---
+
+## M2-FOUND-03 claims — Computer science foundations
+
+### CLM-CS-0001
+- **Claim:** In modern general-purpose computing, a byte is conventionally an 8-bit unit, while historical machine architectures have not always used an 8-bit byte.
+- **Type:** technical_convention
+- **Scope:** Contemporary computing and digital-data representation.
+- **Status:** qualified
+- **Sources:** SRC-CS-0005, SRC-CS-0007
+- **Last checked:** 2026-12-06
+- **Limitations:** Distinguish byte from the more abstract term octet when discussing historical or unusual architectures.
+- **Related topics:** L01.001
+
+### CLM-CS-0002
+- **Claim:** An unsigned n-bit integer can represent values from 0 through 2^n − 1 inclusive.
+- **Type:** mathematical_fact
+- **Scope:** Fixed-width unsigned binary integer representation.
+- **Status:** supported
+- **Sources:** SRC-CS-0005, SRC-CS-0007
+- **Last checked:** 2026-12-06
+- **Limitations:** Language types may use different widths and overflow semantics; the formula assumes an n-bit unsigned representation.
+- **Related topics:** L01.001, L01.003
+
+### CLM-CS-0003
+- **Claim:** An n-bit two's-complement signed integer has the range −2^(n−1) through 2^(n−1) − 1 inclusive.
+- **Type:** mathematical_fact
+- **Scope:** Fixed-width two's-complement representation.
+- **Status:** supported
+- **Sources:** SRC-CS-0005, SRC-CS-0007
+- **Last checked:** 2026-12-06
+- **Limitations:** The claim describes the two's-complement representation, not every possible historical signed-number format.
+- **Related topics:** L01.001, L01.003
+
+### CLM-CS-0004
+- **Claim:** Big-endian and little-endian define different byte orders for multi-byte values; the same numeric value can therefore have different serialized byte sequences under the two conventions.
+- **Type:** technical_fact
+- **Scope:** Multi-byte integer representation and serialization.
+- **Status:** supported
+- **Sources:** SRC-CS-0010, SRC-CS-0012
+- **Last checked:** 2026-12-06
+- **Limitations:** Endianness is a property of a specified representation/field; do not infer the order of every field from one CPU architecture.
+- **Related topics:** L01.001, L01.004
+
+### CLM-CS-0005
+- **Claim:** UTF-8 is a variable-length encoding of Unicode scalar values, using between one and four bytes per encoded scalar value.
+- **Type:** standard_fact
+- **Scope:** UTF-8 as specified in RFC 3629.
+- **Status:** supported
+- **Sources:** SRC-CS-0001
+- **Last checked:** 2026-12-06
+- **Limitations:** A user-perceived grapheme may contain multiple code points; byte length, code-point count and grapheme count are not interchangeable.
+- **Related topics:** L01.001, L01.004
+
+### CLM-CS-0006
+- **Claim:** JSON syntax does not, by itself, define a single canonical byte representation for semantically equivalent objects; a cryptographic signature workflow must define exact bytes or a canonicalization/deterministic serialization profile.
+- **Type:** standards_interpretation
+- **Scope:** JSON data interchange under RFC 8259 and cryptographic serialization.
+- **Status:** supported
+- **Sources:** SRC-CS-0003, SRC-CS-0004
+- **Last checked:** 2026-12-06
+- **Limitations:** A protocol may impose its own canonical JSON profile; this claim does not say JSON can never be used for signing.
+- **Related topics:** L01.004, B05.008
+
+### CLM-CS-0007
+- **Claim:** CBOR defines deterministic-encoding considerations, but applications must specify and follow the applicable deterministic profile to obtain reproducible byte sequences.
+- **Type:** standards_fact
+- **Scope:** CBOR as specified in RFC 8949.
+- **Status:** supported
+- **Sources:** SRC-CS-0004
+- **Last checked:** 2026-12-06
+- **Limitations:** Do not assume arbitrary CBOR encoders produce identical bytes without a specified profile and conformance.
+- **Related topics:** L01.004
+
+### CLM-CS-0008
+- **Claim:** Big-O notation describes asymptotic growth and does not, by itself, predict the exact runtime of an implementation on a particular machine.
+- **Type:** algorithmic_fact
+- **Scope:** Asymptotic algorithm analysis.
+- **Status:** supported
+- **Sources:** SRC-CS-0005, SRC-CS-0007
+- **Last checked:** 2026-12-06
+- **Limitations:** Practical performance also depends on constants, cache behavior, memory allocation, I/O, implementation and workload.
+- **Related topics:** L01.005
+
+### CLM-CS-0009
+- **Claim:** A Merkle proof can establish membership of a leaf relative to a given Merkle root under the specified tree-construction rules, but it does not by itself prove that the underlying transaction or block is valid under the full protocol.
+- **Type:** cryptographic_data_structure_fact
+- **Scope:** Merkle inclusion proofs and protocol validation.
+- **Status:** supported
+- **Sources:** SRC-CS-0010, SRC-CS-0011
+- **Last checked:** 2026-12-06
+- **Limitations:** Exact leaf encoding, branch order, odd-node handling and domain separation depend on the protocol's Merkle construction.
+- **Related topics:** L01.002, L01.004, D01.005
+
+### CLM-CS-0010
+- **Claim:** ACID properties describe transaction guarantees in a database system and are not equivalent to consensus finality in a distributed blockchain protocol.
+- **Type:** conceptual_distinction
+- **Scope:** Database transactions versus distributed consensus.
+- **Status:** supported
+- **Sources:** SRC-CS-0008, SRC-CS-0009
+- **Last checked:** 2026-12-06
+- **Limitations:** Some systems integrate database commit and replication protocols; their exact guarantees must be analyzed at the implementation and system level.
+- **Related topics:** L02.003, L02.004, D02.005
+
+### CLM-CS-0011
+- **Claim:** A process and a thread are distinct operating-system execution abstractions; multiple threads in one process commonly share the process address space, while separate processes have isolated virtual address spaces subject to the OS model.
+- **Type:** operating_system_fact
+- **Scope:** General process/thread model, with Linux/POSIX examples.
+- **Status:** supported
+- **Sources:** SRC-CS-0006, SRC-CS-0013, SRC-CS-0014
+- **Last checked:** 2026-12-06
+- **Limitations:** Exact process creation, memory-sharing and scheduling semantics vary by operating system and runtime.
+- **Related topics:** L01.007, L02.002
+
+### CLM-CS-0012
+- **Claim:** Bitcoin transaction structure is serialized into bytes according to protocol-defined field and witness rules; a transaction's internal object representation in a software client is distinct from its wire/storage serialization.
+- **Type:** protocol_implementation_fact
+- **Scope:** Bitcoin transaction formats and peer-service serialization.
+- **Status:** supported
+- **Sources:** SRC-CS-0010, SRC-CS-0011, SRC-CS-0012
+- **Last checked:** 2026-12-06
+- **Limitations:** The exact format depends on transaction version/serialization form; cite the relevant BIP and implementation version when discussing specific bytes.
+- **Related topics:** L01.004, E02.001, E05.002
