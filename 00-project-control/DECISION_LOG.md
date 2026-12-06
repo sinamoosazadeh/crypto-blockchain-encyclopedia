@@ -64,3 +64,24 @@ Decisions are immutable historical records. A superseding decision should be add
 - **Decision:** Store topic-level prerequisite edges with dependency type, necessity and rationale, while clearly marking the current model as initial and pending subject-matter verification.
 - **Rationale:** A structurally acyclic graph is useful for learning design but does not prove that each edge is pedagogically optimal or protocol-mandatory.
 - **Consequence:** Dependency audit results must separate structural validation from expert review.
+
+## DEC-0010 — Separate generic signature abstraction, signature families and KEM
+- **Status:** Accepted
+- **Date:** 2026-12-06
+- **Decision:** Model digital signatures, specific signature families (ECDSA/Schnorr/EdDSA) and key-encapsulation mechanisms as distinct topic units.
+- **Rationale:** These interfaces and security purposes are different. A KEM establishes shared secret material; it is not a transaction signature.
+- **Consequence:** The catalogue includes B05.003, B05.009 and B05.010; PQC analysis must not conflate ML-KEM with ML-DSA/SLH-DSA.
+
+## DEC-0011 — Avoid universal ECDH/ZK/TLS assumptions in interoperability and L2 models
+- **Status:** Accepted
+- **Date:** 2026-12-06
+- **Decision:** Treat ECDH, ZK proof systems and TLS as mechanism-specific rather than universal prerequisites for generic atomic swaps, bridges, light-client bridges, optimistic rollups or oracle designs.
+- **Rationale:** Different protocol families use different trust models, proofs and messaging stacks.
+- **Consequence:** Dependencies are typed by the actual mechanism; chapter-level designs must state their concrete trust assumptions.
+
+## DEC-0012 — M1 closure is architecture baseline, not research completion
+- **Status:** Accepted
+- **Date:** 2026-12-06
+- **Decision:** Close M1 as an initial dependency-aware architecture baseline and begin M2 source-backed chapter research.
+- **Rationale:** The structure is adequate to begin writing while remaining explicitly revisable as chapter research discovers missing prerequisites.
+- **Consequence:** No topic is considered researched merely because it is present in the taxonomy.
