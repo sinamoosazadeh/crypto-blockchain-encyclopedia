@@ -2,76 +2,102 @@
 
 **Repository:** `sinamoosazadeh/crypto-blockchain-encyclopedia`  
 **Branch:** `main`  
-**Current milestone:** `M1 — DEPENDENCY-AWARE TAXONOMY`  
+**Current milestone:** `M2 — FOUNDATIONS, HISTORY AND CORE PRIMITIVES`  
 **M0 status:** `COMPLETE`  
-**M1-TAX-01 status:** `COMPLETE`  
-**M1-TAX-02 status:** `COMPLETE` (initial model; subject-matter review pending)  
-**M1-TAX-03 status:** `IN_PROGRESS`  
-**M1 overall status:** `IN_PROGRESS`  
-**Last validated:** 2026-12-06  
-**Language:** Persian (fa-IR), canonical English terminology retained
+**M1 status:** `COMPLETE_AS_INITIAL_ARCHITECTURE_BASELINE`  
+**M2 status:** `IN_PROGRESS`  
+**Last updated:** 2026-12-06  
+**Primary language:** Persian (fa-IR), canonical English technical terminology retained
 
-## 1. Repository facts
+## 1. Repository facts and boundaries
 
 - Canonical repository: `https://github.com/sinamoosazadeh/crypto-blockchain-encyclopedia`
 - Canonical branch: `main`
-- Initial README commit: `077605dc1fb2f0482ffa135880e6004aafd87b0d`
-- Write access is verified by successful file creation and updates.
-- This repository is the only authorized GitHub scope.
-- No other repository has been inspected or used for this project.
+- GitHub read/write access has been tested by successful file creation and update operations.
+- This is the only authorized repository for this project.
+- Do not list, search, inspect, compare, clone or modify any other repository, even if it belongs to the same owner.
+- Git history and these control documents are the durable source of project state.
 
-## 2. Completed milestones and work packages
+## 2. Completed milestone baselines
 
 ### M0 — Repository foundation and continuity: COMPLETE
-- Project charter, README, recovery protocol and checkpoint model committed.
-- Source/claim policies, chapter template, QA policy and roadmap committed.
+- Project charter, recovery protocol, work-state model and roadmap committed.
+- Research methodology, source policy, chapter template, QA policy and registries committed.
 - Bootstrap QA recorded in `00-project-control/BOOTSTRAP_QA.md`.
 
-### M1-TAX-01 — Initial topic decomposition and architecture: COMPLETE
-- Catalogue, domain guardrails, learning sequence and high-level dependency graph committed.
-- Stable ID policy and first 230-topic matrix created.
-- Historical snapshot QA recorded in `01-architecture/M1-TAX-01_QA.md`.
+### M1 — Taxonomy and prerequisite architecture: COMPLETE AS AN INITIAL ARCHITECTURE BASELINE
+- Stable taxonomy contains **272 unique topic IDs in 40 parent/domain groups**.
+- Topic-level dependency register contains **492 typed edges** with necessity and rationale.
+- 272-row coverage matrix and 272-row prerequisite review register committed.
+- Eight intentional curriculum root topics documented.
+- External reader assumptions documented.
+- Original requirements mapped in a 21-row traceability matrix.
+- Critical dependency corrections documented in `01-architecture/M1-TAX-03_REVIEW.md`.
+- Structural model: no orphan IDs, self-edges, duplicate pairs or cycles; high-level graph has 35 nodes and 73 edges and is acyclic.
+- The model is a pedagogical architecture, not independent proof of runtime protocol dependency. Chapter-level subject-matter review remains mandatory.
 
-### M1-TAX-02 — Initial topic-level prerequisite model: COMPLETE WITH DOCUMENTED LIMITATIONS
-- Added economic, computer-science, operating-system/database, security-engineering and research-method foundations.
-- Added further arithmetic/algebra, linear algebra, proof methods, calculus, information theory, command-line literacy, technical-reading and quantum-mechanics foundations.
-- Current catalogue: **269 unique topic IDs across 40 parent/domain groups**.
-- Coverage matrix: 269 topic rows; nine-column schema.
-- `TOPIC_DEPENDENCIES.csv`: **455 typed edges**, with necessity and rationale.
-- `TOPIC_PREREQUISITE_REVIEW.csv`: one assessment record per topic.
-- Current initial model: 261 topics with direct edges; eight with no direct prerequisite inside the catalogue.
-- Structural checks: zero orphan IDs, self-edges, duplicate pairs or cycles in the detailed model.
-- High-level graph: 35 nodes, 73 edges; no undeclared endpoints or cycle.
-- Full report: `01-architecture/DEPENDENCY_AUDIT.md`.
+## 3. M2 — Foundations, history and core primitives: IN_PROGRESS
 
-### M1-TAX-03 — External prerequisites and conceptual verification: IN_PROGRESS
-- Added `01-architecture/EXTERNAL_PREREQUISITES.md` to make reader assumptions explicit.
-- Added `01-architecture/REQUEST_TRACEABILITY_MATRIX.csv` to map 21 original requirements/concept groups to catalogue IDs.
-- This document states that prior crypto, blockchain, programming, advanced mathematics, economics, AI or quantum expertise is not assumed; relevant foundations are included in the curriculum.
-- Critical prerequisite paths and the eight no-direct-prerequisite topics still require conceptual review.
+M2 begins source-backed research and actual long-form chapter writing. Each chapter must use the chapter template, precise source IDs, relevant claims, internal links and chapter QA.
 
-## 3. Important limitations
+### Current M2 work package
+**M2-FOUND-01 — Money, monetary forms, payment systems, clearing and settlement.**
 
-- The 455 edges are an initial pedagogical model, not independently expert-reviewed.
-- The eight no-direct-prerequisite entries are not an assertion that all readers need no background; general literacy and ordinary device use remain baseline assumptions.
-- Some prerequisite rationales are concise initial explanations and must be refined against actual chapter content.
-- Primary sources are not yet collected individually for all 269 topics.
-- No long-form research chapter has been drafted or reviewed.
-- Mermaid source has structural checks but no independent renderer result.
-- Website and CI automation are not implemented.
+Initial chapter:
+- `02-foundations/01_MONEY_PAYMENT_AND_SETTLEMENT_FA.md`
+
+Scope:
+- Functions and properties of money.
+- Commodity, representative, fiat, credit and bank-deposit money.
+- Central-bank money versus commercial-bank money.
+- Payment instruction, authorization, clearing, settlement, reconciliation and finality.
+- Gross/net and real-time/deferred settlement.
+- RTGS and the ECB T2 example.
+- Custody, settlement assets and counterparty/settlement risk.
+- How to compare traditional payment rails with crypto networks without category errors.
+
+## 4. Current topic/research status
+
+- Taxonomy entries remain architecture records until a chapter is committed.
+- No topic may be marked COMPLETE merely because it has a catalogue entry or dependency edge.
+- Chapters created in M2 will be marked DRAFTED or SOURCE_REVIEWED only after their actual content and citations are checked.
+- The initial Money/Payment chapter will map to the relevant A01 and A02 topic IDs. Exact mapping and status updates are part of the work package.
+
+## 5. Source and claim evidence
+
+- `00-project-control/SOURCE_REGISTER.md` is the canonical source catalogue.
+- `00-project-control/CLAIMS_REGISTER.md` stores material factual/security claims and evidence links.
+- Source records must include source ID, organization/author, canonical URL, source type, evidence grade, publication/revision date, access date, status, topic IDs, locator and limitations.
+- Current sources include BIS/CPMI, ECB, IMF, Bitcoin primary specifications, historical digital-cash papers, IETF RFCs and NIST cryptographic standards.
+- Living repositories and rolling documents must be checked for status at the time of writing and pinned to a commit/tag for reproducible publication where practical.
+
+## 6. Important limitations
+
+- The 272-topic catalogue is a strong initial scope architecture, not a proof of exhaustive coverage of every existing protocol, token or jurisdiction.
+- The 492 dependency edges are internally reviewed but not independently expert-reviewed.
+- The M2 chapters have not yet been independently peer reviewed.
+- Source strategies do not mean every source has been fully read; each chapter must state the precise evidence it used.
+- Website, CI automation and separate large-dataset storage are not yet implemented.
 - Final content licence remains undecided.
 
-## 4. Exact continuation point
+## 7. Exact recovery point
 
-Read `SESSION_RESUME.md`, then `WORK_STATE.md` and `NEXT_ACTION.md`.
+For a fresh session:
+1. Read `SESSION_RESUME.md`.
+2. Read this file, `NEXT_ACTION.md`, `ROADMAP.md`, `DECISION_LOG.md`.
+3. Inspect only this repository.
+4. Verify latest `main` commit.
+5. Continue from `NEXT_ACTION.md`.
 
-Continue **M1-TAX-03 — External prerequisite and conceptual dependency review**. Do not restart M0 or repeat completed M1-TAX-01/02 tasks unless a verifiable defect is found.
+The exact next task is **M2-FOUND-01 — complete and source-review the Money/Payment/Settlement chapter**, then update claim/source records, coverage statuses and QA.
 
-## 5. Checkpoint update contract
+## 8. Checkpoint discipline
 
-After each coherent work package:
-1. Commit topic or source changes.
-2. Update coverage and source/claim records.
-3. Update this file and NEXT_ACTION.
-4. Run applicable checks.
-5. Verify the resulting commit on `main`.
+After each coherent chapter:
+- Commit the chapter and diagrams.
+- Update source and claim registries.
+- Update matrix topic statuses and chapter paths.
+- Add source-to-claim locators.
+- Run citation, link, terminology, consistency and completeness checks.
+- Update this file, NEXT_ACTION and CHANGELOG.
+- Re-read committed files from the exact target repository.
