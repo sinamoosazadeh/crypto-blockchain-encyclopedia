@@ -104,6 +104,11 @@
 - [High-level dependency graph](01-architecture/DEPENDENCY_MAP.mmd)
 - [Prerequisite-aware research sequence](01-architecture/RESEARCH_SEQUENCE.md)
 - [M1-TAX-01 validation report](01-architecture/M1-TAX-01_QA.md)
+- [Foundation gap analysis](01-architecture/FOUNDATION_GAP_ANALYSIS.md)
+- [Topic-level dependency edges (CSV)](01-architecture/TOPIC_DEPENDENCIES.csv)
+- [Prerequisite assessment register](01-architecture/TOPIC_PREREQUISITE_REVIEW.csv)
+- [Dependency audit report](01-architecture/DEPENDENCY_AUDIT.md)
+- [Dependency type policy](00-project-control/DEPENDENCY_TYPE_POLICY.md)
 
 ## زبان و استاندارد نگارش
 
