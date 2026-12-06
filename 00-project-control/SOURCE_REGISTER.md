@@ -1039,3 +1039,22 @@ Identifiers are never reused. If a source is superseded, retain its record and u
 - **Topics:** A04.008, E01.002, E01.005, E04.001
 - **Locator:** Mainnet genesis block construction; timestamp field 1231006505; nonce 2083236893; target bits; timestamp text "The Times 03/Jan/2009 Chancellor on brink of second bailout for banks"; genesis hash assertion
 - **Limitations:** The code proves how Bitcoin Core constructs/anchors the genesis block. It does not by itself establish the social context, exact public launch date of software distribution, or the intent behind the timestamp message.
+
+
+---
+
+## Canonical source and mirror/alias index
+
+This index prevents multiple URLs or catalog records for one historical document from being counted as independent evidence. Existing IDs are retained for auditability.
+
+| Canonical record | Alternate / duplicate record | Relationship and use rule |
+|---|---|---|
+| SRC-HIST-0013 | SRC-HIST-0025 | Same Al-Kadi article/DOI. Use SRC-HIST-0013 as canonical; 0025 is a duplicate bibliographic record. |
+| SRC-HIST-0006 | SRC-HIST-0017 | Same Bitcoin mailing-list announcement. Use SRC-HIST-0006 as canonical; 0017 is a duplicate announcement record. |
+| SRC-HIST-0011 | SRC-HIST-0018 | Same Crypto Anarchist Manifesto; alternate archive/URL record. Use 0011 as canonical. |
+| SRC-HIST-0012 | SRC-HIST-0019 | Same A Cypherpunk's Manifesto; alternate copy record. Use 0012 as canonical. |
+| SRC-HIST-0016 | SRC-HIST-0003 | Same b-money proposal; 0016 is the direct author-hosted text, 0003 is an archival/curated mirror. Use 0016 as canonical for textual claims. |
+| SRC-HIST-0004 | SRC-HIST-0015 | Same Bit Gold proposal; 0004 is the preferred original-author page/archival capture record, 0015 is a third-party hosted PDF mirror. Use 0004 for canonical citation and 0015 only when discussing mirror provenance or page-level access. |
+| SRC-CRYPTO-0013 | SRC-CRYPTO-0001 | Same Diffie–Hellman paper; 0013 provides the publisher/society bibliographic record and DOI, 0001 is an author-hosted copy. Use 0013 as canonical citation; 0001 is an alternate access copy. |
+
+Do not sum canonical and alternate records as independent sources in source counts or claim-evidence diversity calculations. A mirror may still be useful for access, but it does not create independent corroboration.
