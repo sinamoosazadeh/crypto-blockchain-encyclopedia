@@ -91,7 +91,9 @@
 ### B05 Public-key cryptography and protocol primitives
 - **B05.001** Public/private key pairs and mathematical relationship.
 - **B05.002** Key agreement: Diffie–Hellman, ECDH and key confirmation.
-- **B05.003** Digital signatures: ECDSA, Schnorr, EdDSA and verification.
+- **B05.003** Digital-signature abstraction: signing, verification, unforgeability intuition and public-key authorization.
+- **B05.009** Signature-scheme families: ECDSA, Schnorr, EdDSA and comparative design properties.
+- **B05.010** Key-encapsulation mechanisms (KEM): interfaces, encapsulation/decapsulation and distinction from key agreement and signatures.
 - **B05.004** Signature malleability, deterministic nonces and nonce-reuse failure.
 - **B05.005** Threshold signatures, multisignatures and MPC distinctions.
 - **B05.006** Zero-knowledge proofs: completeness, soundness and zero knowledge.
@@ -366,6 +368,7 @@
 - **L02.005** Hardware security, secure elements, trusted execution and side-channel concepts.
 - **L02.006** Virtualization, sandboxing, interpreters and virtual-machine architecture.
 - **L02.007** Server, cloud and infrastructure operations: availability, backup, observability and deployment.
+- **L02.008** Digital logic, semiconductor fundamentals, integrated circuits, ASIC architecture and hardware acceleration.
 
 ### L03 Security engineering foundations
 - **L03.001** Security objectives: confidentiality, integrity, availability, authenticity and authorization.
