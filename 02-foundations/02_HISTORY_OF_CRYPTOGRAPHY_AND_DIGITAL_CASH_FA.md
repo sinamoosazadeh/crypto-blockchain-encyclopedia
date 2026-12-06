@@ -103,7 +103,7 @@
 3. الگوهای تکرار، دوتایی‌ها، سه‌تایی‌ها و ساختار واژه‌ها بررسی می‌شوند.
 4. فرضیهٔ نگاشت‌ها ساخته و با متن آزموده می‌شود.
 
-در تاریخ رمزتحلیل، رسالهٔ منسوب به الکندی دربارهٔ تحلیل رمز و فراوانی حروف، از نخستین گزارش‌های مکتوب شناخته‌شده در این زمینه به شمار می‌رود. تعبیر دقیق علمی، «یکی از نخستین گزارش‌های مکتوب شناخته‌شدهٔ باقی‌مانده» است؛ نه ادعای مطلق اینکه یک فرد در یک زمان واحد تمام روش‌های تحلیل رمز را اختراع کرده است. [SRC-HIST-0013; SRC-HIST-0025]
+در تاریخ رمزتحلیل، رسالهٔ منسوب به الکندی دربارهٔ تحلیل رمز و فراوانی حروف، از نخستین گزارش‌های مکتوب شناخته‌شده در این زمینه به شمار می‌رود. تعبیر دقیق علمی، «یکی از نخستین گزارش‌های مکتوب شناخته‌شدهٔ باقی‌مانده» است؛ نه ادعای مطلق اینکه یک فرد در یک زمان واحد تمام روش‌های تحلیل رمز را اختراع کرده است. [SRC-HIST-0013; SRC-HIST-0013]
 
 ### 3.3. رمزهای چندالفبایی و مسئلهٔ طول کلید
 
@@ -111,7 +111,7 @@
 
 البرتی، بلّاسو و سپس متون منسوب به نام ویژنر در توسعهٔ روش‌های چندالفبایی نقش تاریخی دارند. عبارت «رمز ویژنر را ویژنر به‌تنهایی اختراع کرد» ساده‌سازی نادرستی است: ایدهٔ جدول‌های چندالفبایی پیش‌تر نیز وجود داشت و نسبت‌دادن نام به یک نویسنده با اولویت تاریخی مطلق یکسان نیست.
 
-روش‌های چندالفبایی با کلید تکرارشونده می‌توانند در برابر تحلیل فراوانی ساده مقاوم‌تر باشند، اما اگر طول کلید محدود و تکرار آن آشکار شود، می‌توان متن را به چند زیرمسئله تقسیم کرد. روش Kasiski در سال ۱۸۶۳ یکی از روش‌های منتشرشده برای بهره‌برداری از تکرار الگوها و تخمین طول کلید است. [SRC-HIST-0025] [SRC-HIST-0024]
+روش‌های چندالفبایی با کلید تکرارشونده می‌توانند در برابر تحلیل فراوانی ساده مقاوم‌تر باشند، اما اگر طول کلید محدود و تکرار آن آشکار شود، می‌توان متن را به چند زیرمسئله تقسیم کرد. روش Kasiski در سال ۱۸۶۳ یکی از روش‌های منتشرشده برای بهره‌برداری از تکرار الگوها و تخمین طول کلید است. [SRC-HIST-0013] [SRC-HIST-0024]
 
 ### 3.4. Vernam و مفهوم کلید یک‌بارمصرف
 
@@ -273,13 +273,13 @@ Ronald Rivest، Adi Shamir و Leonard Adleman الگوریتم RSA را در ی�
 
 ### 7.2. The Crypto Anarchist Manifesto
 
-Timothy C. May متن «The Crypto Anarchist Manifesto» را حدود میانهٔ ۱۹۸۸ نوشت و در گردهمایی‌های مرتبط با رمزنگاری و هکرها توزیع کرد؛ نسخه‌ای از متن در نشست آغازین Cypherpunks در سپتامبر ۱۹۹۲ خوانده شد و نسخهٔ mailing-list در ۲۲ نوامبر ۱۹۹۲ منتشر شد. تاریخ نوشتن، خواندن در نشست و انتشار ایمیلی باید جدا نگه داشته شوند. [SRC-HIST-0018]
+Timothy C. May متن «The Crypto Anarchist Manifesto» را حدود میانهٔ ۱۹۸۸ نوشت و در گردهمایی‌های مرتبط با رمزنگاری و هکرها توزیع کرد؛ نسخه‌ای از متن در نشست آغازین Cypherpunks در سپتامبر ۱۹۹۲ خوانده شد و نسخهٔ mailing-list در ۲۲ نوامبر ۱۹۹۲ منتشر شد. تاریخ نوشتن، خواندن در نشست و انتشار ایمیلی باید جدا نگه داشته شوند. [SRC-HIST-0011]
 
 این متن یک سند ایدئولوژیک/تاریخی است، نه مشخصات فنی یک پروتکل. اهمیت آن در طرح پرسش‌هایی دربارهٔ نقش رمزنگاری در ایجاد تعاملات خصوصی، قراردادهای دیجیتال و کاهش وابستگی به واسطه‌های متمرکز است.
 
 ### 7.3. A Cypherpunk's Manifesto
 
-Eric Hughes در ۹ مارس ۱۹۹۳ متن «A Cypherpunk's Manifesto» را منتشر کرد. این متن بر این ایده تأکید دارد که حریم خصوصی با ساخت و استفاده از ابزارهای فنی حفظ می‌شود و صرفاً با بیان خواسته یا انتظار از دولت و شرکت‌ها حاصل نمی‌شود. [SRC-HIST-0019]
+Eric Hughes در ۹ مارس ۱۹۹۳ متن «A Cypherpunk's Manifesto» را منتشر کرد. این متن بر این ایده تأکید دارد که حریم خصوصی با ساخت و استفاده از ابزارهای فنی حفظ می‌شود و صرفاً با بیان خواسته یا انتظار از دولت و شرکت‌ها حاصل نمی‌شود. [SRC-HIST-0012]
 
 اهمیت تاریخی جنبش برای پول دیجیتال:
 - انتقال بحث از «آیا پول دیجیتال ممکن است؟» به «چگونه می‌توان حریم خصوصی پرداخت را در سامانهٔ دیجیتال طراحی کرد؟»
@@ -492,7 +492,7 @@ b-money یک **پیشنهاد نظری منتشرشده** بود. متن، دو 
 
 ### 12.1. ایدهٔ «بیت‌های پرهزینه و کمیاب»
 
-در متن Bit Gold، Nick Szabo مسئلهٔ وابستگی پول به شخص ثالث مورد اعتماد را مطرح می‌کند و پیشنهاد می‌دهد رشته‌هایی از بیت با هزینهٔ محاسباتی قابل‌اثبات ایجاد شوند. متن اصلی تاریخ ۲۹ دسامبر ۲۰۰۵ را دارد. [SRC-HIST-0015] [CLM-HIST-0016]
+در متن Bit Gold، Nick Szabo مسئلهٔ وابستگی پول به شخص ثالث مورد اعتماد را مطرح می‌کند و پیشنهاد می‌دهد رشته‌هایی از بیت با هزینهٔ محاسباتی قابل‌اثبات ایجاد شوند. متن اصلی تاریخ ۲۹ دسامبر ۲۰۰۵ را دارد. [SRC-HIST-0004] [CLM-HIST-0016]
 
 اجزای اصلی طرح:
 1. یک challenge string عمومی ایجاد می‌شود.
@@ -500,11 +500,11 @@ b-money یک **پیشنهاد نظری منتشرشده** بود. متن، دو 
 3. proof of work در یک یا چند سرویس timestamp توزیع‌شده ثبت می‌شود.
 4. challenge، proof و timestamp به distributed property title registry اضافه می‌شوند.
 5. رشتهٔ تازهٔ ایجادشده می‌تواند challenge بعدی را تأمین کند.
-6. مالکیت با زنجیرهٔ عنوان/امضا در registry بررسی می‌شود؛ نه فقط با نگه‌داشتن یک فایل منفرد. [SRC-HIST-0015]
+6. مالکیت با زنجیرهٔ عنوان/امضا در registry بررسی می‌شود؛ نه فقط با نگه‌داشتن یک فایل منفرد. [SRC-HIST-0004]
 
 ### 12.2. نقش timestamp و title registry
 
-در Bit Gold، اثبات کار به‌تنهایی دارایی قابل‌انتقال را تعریف نمی‌کند. برای تعیین اینکه چه کسی مالک رشتهٔ مشخصی از Bit Gold است، باید تاریخچهٔ title registry و زنجیرهٔ امضاها بررسی شود. ارزش/قابلیت assay نیز به challenge، proof of work و timestamp وابسته است. [SRC-HIST-0015]
+در Bit Gold، اثبات کار به‌تنهایی دارایی قابل‌انتقال را تعریف نمی‌کند. برای تعیین اینکه چه کسی مالک رشتهٔ مشخصی از Bit Gold است، باید تاریخچهٔ title registry و زنجیرهٔ امضاها بررسی شود. ارزش/قابلیت assay نیز به challenge، proof of work و timestamp وابسته است. [SRC-HIST-0004]
 
 بنابراین:
 - Proof of Work منشأ هزینهٔ محاسباتی را نشان می‌دهد.
@@ -516,7 +516,7 @@ b-money یک **پیشنهاد نظری منتشرشده** بود. متن، دو 
 
 ### 12.3. محدودیت‌های اقتصادی/سخت‌افزاری که خود Szabo مطرح کرد
 
-Szabo صریحاً می‌نویسد که proof of work به معماری ماشین وابسته است، نه فقط به یک «چرخهٔ محاسباتی» انتزاعی. ممکن است تولیدکننده‌ای با معماری بسیار ارزان‌تر، عرضه را به‌شدت افزایش دهد و بازار را متأثر کند. او همچنین توضیح می‌دهد که رشته‌های تولیدشده لزوماً fungible نیستند و ممکن است به‌دلیل تفاوت هزینهٔ تولید و زمان timestamp ارزش‌های متفاوتی داشته باشند؛ برای ایجاد واحدهای هم‌ارزش، ترکیب و بسته‌بندی دارایی‌ها مطرح می‌شود. [SRC-HIST-0015]
+Szabo صریحاً می‌نویسد که proof of work به معماری ماشین وابسته است، نه فقط به یک «چرخهٔ محاسباتی» انتزاعی. ممکن است تولیدکننده‌ای با معماری بسیار ارزان‌تر، عرضه را به‌شدت افزایش دهد و بازار را متأثر کند. او همچنین توضیح می‌دهد که رشته‌های تولیدشده لزوماً fungible نیستند و ممکن است به‌دلیل تفاوت هزینهٔ تولید و زمان timestamp ارزش‌های متفاوتی داشته باشند؛ برای ایجاد واحدهای هم‌ارزش، ترکیب و بسته‌بندی دارایی‌ها مطرح می‌شود. [SRC-HIST-0004]
 
 این بخش برای اقتصاد ماینینگ و طراحی پول دیجیتال بسیار مهم است:
 - سختی محاسباتی لزوماً همان هزینهٔ اقتصادی بازار نیست.
@@ -545,7 +545,7 @@ Hal Finney در ۱۵ اوت ۲۰۰۴، RPOW را به‌عنوان نمونهٔ 
 
 ### 13.2. معماری اعتماد
 
-در طرح RPOW، سرور mint روی سخت‌افزار مقاوم در برابر دست‌کاری (tamper-evident) اجرا می‌شد و از remote attestation استفاده می‌کرد تا کاربر بتواند کد اجراشده و وضعیت سخت‌افزار را بررسی کند. Nick Szabo در متن Bit Gold به RPOW به‌عنوان گونه‌ای پیاده‌سازی‌شده از ایدهٔ reusable proof of work اشاره می‌کند. [SRC-HIST-0009] [SRC-HIST-0015]
+در طرح RPOW، سرور mint روی سخت‌افزار مقاوم در برابر دست‌کاری (tamper-evident) اجرا می‌شد و از remote attestation استفاده می‌کرد تا کاربر بتواند کد اجراشده و وضعیت سخت‌افزار را بررسی کند. Nick Szabo در متن Bit Gold به RPOW به‌عنوان گونه‌ای پیاده‌سازی‌شده از ایدهٔ reusable proof of work اشاره می‌کند. [SRC-HIST-0009] [SRC-HIST-0004]
 
 این معماری یک تفاوت بنیادی دارد:
 - کاربر به صحت کد و سخت‌افزار امن سرور اعتماد می‌کند.
@@ -570,7 +570,7 @@ RPOW نشان داد که می‌توان proof-of-work را در یک سروی�
 
 ### 14.1. انتشار Whitepaper
 
-Satoshi Nakamoto در ۳۱ اکتبر ۲۰۰۸، پیام «Bitcoin P2P e-cash paper» را در فهرست ایمیل Cryptography منتشر کرد. عنوان Whitepaper «Bitcoin: A Peer-to-Peer Electronic Cash System» بود. در پیام اولیه، مسئلهٔ اصلی پرداخت آنلاین بدون عبور از یک مؤسسهٔ مالی و دشواری جلوگیری از double spending مطرح شده بود. [SRC-HIST-0017] [SRC-HIST-0005] [CLM-HIST-0018]
+Satoshi Nakamoto در ۳۱ اکتبر ۲۰۰۸، پیام «Bitcoin P2P e-cash paper» را در فهرست ایمیل Cryptography منتشر کرد. عنوان Whitepaper «Bitcoin: A Peer-to-Peer Electronic Cash System» بود. در پیام اولیه، مسئلهٔ اصلی پرداخت آنلاین بدون عبور از یک مؤسسهٔ مالی و دشواری جلوگیری از double spending مطرح شده بود. [SRC-HIST-0006] [SRC-HIST-0005] [CLM-HIST-0018]
 
 باید دو تاریخ را جدا کنیم:
 - **۳۱ اکتبر ۲۰۰۸:** اعلام/انتشار عمومی مقاله در فهرست ایمیل.
@@ -674,8 +674,8 @@ Whitepaper، یک مدل مفهومی و طراحی سیستم ارائه می�
 | تاریخ | رویداد | ماهیت تاریخی | منبع |
 |---|---|---|---|
 | سدهٔ ۹ میلادی | رسالهٔ الکندی در تحلیل رمز و فراوانی حروف | گزارش مکتوب تاریخی شناخته‌شده | SRC-HIST-0013 |
-| ۱۵۸۶ و پیش از آن | توسعهٔ روش‌های چندالفبایی و جدول‌های رمز | تکامل رمزهای کلاسیک؛ نسبت‌دادن نام‌ها باید دقیق باشد | SRC-HIST-0025 |
-| ۱۸۶۳ | انتشار روش Kasiski برای تحلیل رمزهای چندالفبایی | روش رمزتحلیل منتشرشده | SRC-HIST-0025 |
+| ۱۵۸۶ و پیش از آن | توسعهٔ روش‌های چندالفبایی و جدول‌های رمز | تکامل رمزهای کلاسیک؛ نسبت‌دادن نام‌ها باید دقیق باشد | SRC-HIST-0013 |
+| ۱۸۶۳ | انتشار روش Kasiski برای تحلیل رمزهای چندالفبایی | روش رمزتحلیل منتشرشده | SRC-HIST-0013 |
 | ۱۸۸۳ | انتشار La Cryptographie militaire و شش معیار Kerckhoffs | اصول طراحی رمزنگاری نظامی | SRC-CRYPTO-0017 |
 | ۱۹۱۷/۱۹۱۸ | کار Vernam روی تلگراف؛ ثبت پتنت در ۱۹۱۸ و صدور در ۱۹۱۹ | رمزنگاری تلگرافی/کلیدنواری | SRC-CRYPTO-0018 |
 | ۱۹۳۲–۱۹۳۹ | کار لهستانی‌ها روی Enigma و نشست Pyry | رمزتحلیل عملیاتی و انتقال دانش | SRC-HIST-0020; SRC-HIST-0022; SRC-HIST-0023 |
@@ -688,18 +688,18 @@ Whitepaper، یک مدل مفهومی و طراحی سیستم ارائه می�
 | آوریل ۱۹۷۷ | یادداشت فنی RSA در MIT | سند فنی اولیه | SRC-CRYPTO-0011 |
 | فوریهٔ ۱۹۷۸ | انتشار مقالهٔ RSA | پژوهش دانشگاهی عمومی | SRC-CRYPTO-0011 |
 | ۱۹۸۲ | مقالهٔ Chaum دربارهٔ Blind Signatures | مقالهٔ رمزنگاری و پول الکترونیکی خصوصی | SRC-HIST-0001 |
-| حدود ۱۹۸۸ | نوشتن اولیهٔ Crypto Anarchist Manifesto | متن فکری/اجتماعی | SRC-HIST-0018 |
-| ۱۹۹۲ | خواندن/گردش عمومی‌تر متن Crypto Anarchist | انتشار/گردش متن | SRC-HIST-0018 |
-| ۹ مارس ۱۹۹۳ | A Cypherpunk's Manifesto | سند جنبش Cypherpunk | SRC-HIST-0019 |
+| حدود ۱۹۸۸ | نوشتن اولیهٔ Crypto Anarchist Manifesto | متن فکری/اجتماعی | SRC-HIST-0011 |
+| ۱۹۹۲ | خواندن/گردش عمومی‌تر متن Crypto Anarchist | انتشار/گردش متن | SRC-HIST-0011 |
+| ۹ مارس ۱۹۹۳ | A Cypherpunk's Manifesto | سند جنبش Cypherpunk | SRC-HIST-0012 |
 | ۱۹۹۴ | آزمایش‌ها/پرداخت‌های نمایشی eCash در روایت Chaum | گزارش تاریخیِ بنیان‌گذار | SRC-HIST-0007 |
 | ۱۹۹۷ | Hashcash در قالب مقاله/شرح فنی عمومی | Proof of Work ضد سوءاستفاده | SRC-HIST-0002 |
 | ۱۹۹۷ | پایلوت Deutsche Bank/DigiCash | پایلوت تجاری/بانکی اعلام‌شده | SRC-HIST-0010 |
 | ۱۹۹۷ | اعلام عمومی کار محرمانهٔ GCHQ | افشای تاریخی | SRC-CRYPTO-0012; SRC-CRYPTO-0014 |
 | نوامبر ۱۹۹۸ | انتشار b-money | پیشنهاد نظری | SRC-HIST-0016 |
 | ۶ نوامبر ۱۹۹۸ | گزارش Chapter 11 DigiCash | رویداد تجاری گزارش‌شده | SRC-HIST-0021 |
-| ۲۹ دسامبر ۲۰۰۵ | انتشار Bit Gold | پیشنهاد فنی | SRC-HIST-0015 |
+| ۲۹ دسامبر ۲۰۰۵ | انتشار Bit Gold | پیشنهاد فنی | SRC-HIST-0004 |
 | ۱۵ اوت ۲۰۰۴ | اعلام RPOW | نمونهٔ اولیه/آزمایش | SRC-HIST-0009 |
-| ۳۱ اکتبر ۲۰۰۸ | انتشار پیام/مقالهٔ Bitcoin P2P e-cash | Whitepaper/اعلام عمومی | SRC-HIST-0017 |
+| ۳۱ اکتبر ۲۰۰۸ | انتشار پیام/مقالهٔ Bitcoin P2P e-cash | Whitepaper/اعلام عمومی | SRC-HIST-0006 |
 | ۳ ژانویهٔ ۲۰۰۹ | زمان Genesis Block در Bitcoin Mainnet | آغاز تاریخ زنجیرهٔ اصلی | SRC-BTC-0008 |
 
 **توجه:** جدول بر اساس سال/تاریخ ثبت‌شده در منابع مرتب شده، اما برخی سطرها «ایده»، برخی «انتشار عمومی»، برخی «پایلوت» و برخی «رویداد شبکه» هستند. مقایسهٔ آن‌ها باید با ستون ماهیت تاریخی انجام شود، نه صرفاً با ترتیب سال.
@@ -790,26 +790,36 @@ Whitepaper، یک مدل مفهومی و طراحی سیستم ارائه می�
 
 ## 21. منابع مورد استفاده
 
-منابع کامل، URL، تاریخ‌ها، وضعیت و محدودیت‌ها در [Source Register](../00-project-control/SOURCE_REGISTER.md) ثبت شده‌اند. ادعاهای تاریخی و فنی این فصل نیز در [Claims Register](../00-project-control/CLAIMS_REGISTER.md) با شناسه‌های CLM-HIST-0001 تا CLM-HIST-0019 ردیابی می‌شوند.
+منابع کامل، URL، تاریخ‌ها، وضعیت و محدودیت‌ها در [Source Register](../00-project-control/SOURCE_REGISTER.md) ثبت شده‌اند. ادعاهای تاریخی و فنی این فصل نیز در [Claims Register](../00-project-control/CLAIMS_REGISTER.md) با شناسه‌های CLM-HIST-0001 تا CLM-HIST-0019 ردیابی می‌شوند. شناسه‌های زیر منابع canonical یا اسناد مستقل مورد استفاده‌اند؛ نسخه‌های آینه‌ای در Source Register مشخص شده‌اند.
 
 ### نمودارهای مستقل فصل
-
 - [خط زمانی رمزنگاری و پول الکترونیکی](diagrams/CRYPTOGRAPHY_AND_ECASH_TIMELINE.mmd)
-- [تبار مفهومی سامانه‌های پول دیجیتال](diagrams/DIGITAL_CASH_LINEAGE.mmd) منابع اصلی این فصل عبارت‌اند از:
+- [تبار مفهومی سامانه‌های پول دیجیتال](diagrams/DIGITAL_CASH_LINEAGE.mmd)
 
-- [SRC-HIST-0013 / SRC-HIST-0025 — Origins of Cryptology: The Arab Contributions](../00-project-control/SOURCE_REGISTER.md)
+### منابع تاریخی و رمزنگاری
+- [SRC-HIST-0013 — Origins of Cryptology: The Arab Contributions](../00-project-control/SOURCE_REGISTER.md)
 - [SRC-CRYPTO-0017 — Kerckhoffs, La Cryptographie militaire](../00-project-control/SOURCE_REGISTER.md)
 - [SRC-CRYPTO-0018 — Vernam Secret Signaling System patent](../00-project-control/SOURCE_REGISTER.md)
+- [SRC-HIST-0020 — GCHQ: The Pyry Forest Meeting](../00-project-control/SOURCE_REGISTER.md)
+- [SRC-HIST-0022 / SRC-HIST-0023 / SRC-HIST-0026 — Polish, CIA and Australian institutional Enigma histories](../00-project-control/SOURCE_REGISTER.md)
+- [SRC-HIST-0014 / SRC-HIST-0024 — Turing-Welchman Bombe institutional histories](../00-project-control/SOURCE_REGISTER.md)
 - [SRC-CRYPTO-0010 — Shannon, Communication Theory of Secrecy Systems](../00-project-control/SOURCE_REGISTER.md)
-- [SRC-CRYPTO-0012 / SRC-CRYPTO-0014 — GCHQ and NSA historical accounts](../00-project-control/SOURCE_REGISTER.md)
-- [SRC-CRYPTO-0011 / SRC-CRYPTO-0013 — RSA and Diffie–Hellman papers](../00-project-control/SOURCE_REGISTER.md)
+- [SRC-CRYPTO-0012 / SRC-CRYPTO-0014 — GCHQ and NSA public-key history](../00-project-control/SOURCE_REGISTER.md)
+- [SRC-CRYPTO-0013 — Diffie–Hellman, New Directions in Cryptography](../00-project-control/SOURCE_REGISTER.md)
+- [SRC-CRYPTO-0011 — Rivest, Shamir and Adleman, RSA](../00-project-control/SOURCE_REGISTER.md)
+- [SRC-CRYPTO-0015 / SRC-CRYPTO-0016 — DES and AES standards](../00-project-control/SOURCE_REGISTER.md)
+- [SRC-HIST-0011 / SRC-HIST-0012 — Cypherpunk manifestos](../00-project-control/SOURCE_REGISTER.md)
+
+### Electronic cash and Bitcoin predecessors
 - [SRC-HIST-0001 — Chaum, Blind Signatures for Untraceable Payments](../00-project-control/SOURCE_REGISTER.md)
-- [SRC-HIST-0007 / SRC-HIST-0008 / SRC-HIST-0010 / SRC-HIST-0021 — DigiCash/eCash records](../00-project-control/SOURCE_REGISTER.md)
+- [SRC-HIST-0007 / SRC-HIST-0008 / SRC-HIST-0010 / SRC-HIST-0021 — eCash/DigiCash archive, releases, pilot and contemporary report](../00-project-control/SOURCE_REGISTER.md)
 - [SRC-HIST-0002 — Hashcash](../00-project-control/SOURCE_REGISTER.md)
-- [SRC-HIST-0016 — b-money](../00-project-control/SOURCE_REGISTER.md)
-- [SRC-HIST-0015 — Bit Gold](../00-project-control/SOURCE_REGISTER.md)
+- [SRC-HIST-0016 — b-money, direct author text](../00-project-control/SOURCE_REGISTER.md)
+- [SRC-HIST-0004 — Bit Gold, preferred original-author record](../00-project-control/SOURCE_REGISTER.md)
 - [SRC-HIST-0009 — RPOW](../00-project-control/SOURCE_REGISTER.md)
-- [SRC-HIST-0017 / SRC-BTC-0008 — Bitcoin announcement and Genesis block source](../00-project-control/SOURCE_REGISTER.md)
+- [SRC-HIST-0006 — Bitcoin P2P e-cash paper announcement](../00-project-control/SOURCE_REGISTER.md)
+- [SRC-HIST-0005 — Bitcoin Whitepaper](../00-project-control/SOURCE_REGISTER.md)
+- [SRC-BTC-0008 — Bitcoin Core mainnet Genesis block parameters](../00-project-control/SOURCE_REGISTER.md)
 
 ### Review record
 - **Drafted:** 2026-12-06
