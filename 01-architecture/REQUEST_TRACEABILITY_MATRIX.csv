@@ -1,0 +1,22 @@
+request_id,original_request_or_concept,topic_ids,coverage_state,notes
+REQ-001,What SegWit and Taproot are and how they work,"E05.001;E05.002;E05.003;E05.004;E05.005;E05.006;E06.001;E06.002;E06.003;E06.004;E06.005;E06.006;E06.007;E06.008",PLANNED,Separate witness transaction upgrade from Taproot/Schnorr/script-path architecture
+REQ-002,Their category and neighboring concepts,"B04.004;B05.003;D01.001;D02.001;D03.001;E03.001;E05.001;E06.001;E07.001",PLANNED,Explain primitive algorithm protocol data model and payment-layer distinctions
+REQ-003,Parallel protocols and alternative environments around Bitcoin,"E01.003;D03.004;H01.002;F01.001;F01.003;F01.004;F01.005",PLANNED,Distinguish test networks sidechains independent chains and L2 systems
+REQ-004,Cryptographic algorithms and architecture for protecting mined assets,"B03.002;B03.004;B05.001;B05.003;B05.005;I01.001;I01.005;I01.006;I01.007;I01.009;L03.004",PLANNED,Separate asset custody key generation signing encryption HSM multisig and MPC
+REQ-005,Difference between blockchain and related concepts,"D01.001;D01.002;D01.003;D01.004;D01.005;DOMAIN_BOUNDARIES",PLANNED,Clarify blockchain as ledger architecture versus protocol network consensus and asset
+REQ-006,Whether Lightning Network is Layer 2,"D03.003;E07.001;E07.002;E07.003;E07.004;E07.006;E07.010",PLANNED,Explain channel-based payment and base-layer funding/settlement assumptions
+REQ-007,Quantum extraction of private keys from public keys,"B02.003;B02.005;B05.003;J02.001;J02.002;J02.003;J02.004;J02.007",PLANNED,Distinguish Shor discrete-log threat from Grover generic search and map exposure by output/key lifecycle
+REQ-008,AI-assisted attacks and key compromise,"J03.001;J03.002;J03.003;J03.004;J03.005;J01.001;J01.002",PLANNED,Separate automation/social engineering from mathematical cryptanalysis
+REQ-009,Bitcoin mining and issuance,"E04.001;E04.002;E04.003;E04.004;E04.005;E04.006;E04.007;E04.008",PLANNED,Proof of Work mechanics hardware pools economics difficulty incentives and attacks
+REQ-010,Whitepaper and Bitcoin origins,"A04.003;A04.004;A04.005;A04.006;A04.007;E01.001",PLANNED,Use primary historical documents and contextualize the Whitepaper against current protocol behavior
+REQ-011,Roadmap and protocol evolution,"E01.006;K01.001;K01.002;K01.003;K01.004;A04.008",PLANNED,Distinguish proposal specification implementation activation deployment and adoption
+REQ-012,Protocol and system layers,"D01.001;D02.001;D03.001;D03.002;D03.003;D03.004;D03.005;D03.006",PLANNED,Layer labels are contextual rather than universal taxonomy
+REQ-013,Consensus and validation,"D02.001;D02.002;D02.003;D02.004;D02.005;D02.006;D02.007;D02.008",PLANNED,Distinguish validation consensus fork choice finality and governance
+REQ-014,Transfer exchange swap and atomic swap,"A02.002;G02.001;G02.002;H02.001;H02.002",PLANNED,Define operations and trust/settlement properties
+REQ-015,Cross-chain bridge and interoperability,"D03.006;H02.003;H02.004;H02.005;H02.006;H02.007",PLANNED,Compare light-client federation MPC validator and liquidity-based bridge models
+REQ-016,Cross-layer deposits withdrawals and transfer,"D03.003;H01.007;H02.008",PLANNED,Distinguish L1/L2 movement from cross-chain asset representation
+REQ-017,Wallet and custody protection,"I01.001;I01.005;I01.006;I01.007;I01.008;I01.009;J01.002",PLANNED,Compare hot cold hardware air-gapped multisig MPC HSM and recovery controls
+REQ-018,Seed private key and wallet derivation,"B03.002;B03.004;B05.001;I01.002;I01.003;I01.004",PLANNED,Entropy mnemonic HD derivation paths descriptors and addresses
+REQ-019,Privacy and exposure of public keys,"I02.001;I02.002;I02.003;I02.004;I02.005;E06.007;E06.008",PLANNED,Address/key exposure and transaction/network metadata
+REQ-020,Coin token and asset categories,"A03.002;G01.001;G01.002;G01.003;G01.004;G01.005;G01.006",PLANNED,Native coins issued tokens stablecoins wrapped representations and claims
+REQ-021,Other blockchain architectures and comparisons,"D01.003;D02.001;F01.001;F01.002;F01.003;F01.004;F01.005;F01.006",PLANNED,Compare architecture using explicit state consensus execution data availability and trust criteria
