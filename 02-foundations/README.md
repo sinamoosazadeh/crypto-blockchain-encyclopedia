@@ -9,7 +9,7 @@ This directory contains the foundation research track. Chapters are written in P
 - [QA report](M2-FOUND-01_QA.md)
 - [Payment lifecycle diagram](diagrams/PAYMENT_LIFECYCLE.mmd)
 - [Gross versus net settlement diagram](diagrams/GROSS_VS_NET_SETTLEMENT.mmd)
-- **Status:** DRAFTED; source references and structural QA passed; independent review pending.
+- **Status:** DRAFTED; source references, claim records and structural QA passed; independent review pending.
 - **Topic IDs:** A01.001–A01.007; A02.001–A02.006
 
 ## Planned M2 chapters
