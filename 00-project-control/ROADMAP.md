@@ -1,28 +1,28 @@
 # Project Roadmap
 
-Statuses use the controlled vocabulary in SESSION_RESUME.md. Roadmap dates are not delivery promises.
+Statuses use the controlled vocabulary in SESSION_RESUME.md. Dates are not delivery promises.
 
 | Milestone | Name | Status | Exit evidence |
 |---|---|---|---|
-| M0 | Repository foundation and continuity | IN_PROGRESS | Control docs, recovery protocol, bootstrap QA |
-| M1 | Taxonomy and prerequisite architecture | NOT_STARTED | Topic IDs, dependency map, coverage matrix |
+| M0 | Repository foundation and continuity | COMPLETE | Control documents, recovery protocol and BOOTSTRAP_QA.md |
+| M1 | Taxonomy and prerequisite architecture | IN_PROGRESS | Stable topic IDs, domain boundaries, dependency map, refined coverage matrix and QA report |
 | M2 | Foundations, history, mathematics, cryptography, distributed systems | NOT_STARTED | Reviewed foundational chapters and source maps |
 | M3 | Blockchain and protocol architecture | NOT_STARTED | Architecture models and comparison atlas |
 | M4 | Bitcoin, mining, SegWit, Taproot, Lightning | NOT_STARTED | Version-aware technical chapters and implementation references |
 | M5 | Other networks, smart contracts, tokens, scaling | NOT_STARTED | Cross-ecosystem coverage and trade-off analyses |
-| M6 | Wallets, custody, transfers, swaps, interoperability | NOT_STARTED | Trust models, flow diagrams, risk analysis |
-| M7 | Security, privacy, quantum computing, AI | NOT_STARTED | Threat models, security reviews, migration analysis |
-| M8 | Integration, independent review, release | NOT_STARTED | Full audit, release notes, known-gap register |
+| M6 | Wallets, custody, transfers, swaps, interoperability | NOT_STARTED | Trust models, flow diagrams and risk analysis |
+| M7 | Security, privacy, quantum computing, AI | NOT_STARTED | Threat models, security reviews and migration analysis |
+| M8 | Integration, independent review, release | NOT_STARTED | Full audit, release notes and known-gap register |
 
 ## Workstream dependencies
 
-- M1 precedes large-scale writing in M2–M7.
-- M2 foundations must be available before deep protocol chapters rely on them.
-- Bitcoin-specific work can be developed in parallel with general blockchain foundations only where prerequisites are already explained or explicitly cross-linked.
-- Security analysis is cross-cutting; it should not be deferred entirely to M7.
-- Standards and source tracking begin during M1 and continue throughout the project.
-- Website work is downstream of stable information architecture, not a substitute for research.
+- M1 precedes large-scale chapter writing.
+- M2 foundations must exist before dependent protocol chapters are marked complete.
+- Bitcoin-specific work may proceed alongside general foundations only where all prerequisites are explained or cross-linked.
+- Security analysis is cross-cutting and must also appear in each relevant chapter.
+- Standards/source tracking begins in M1 and continues throughout the project.
+- Website generation follows stable information architecture; it does not substitute for research.
 
 ## Release gates
 
-A milestone cannot be closed because its planned files exist. It closes only when its exit evidence has been reviewed and its outstanding gaps are documented. Blocked or unverified areas remain visible.
+A milestone closes only after its exit evidence is committed and reviewed. File existence, word count and diagram count are not evidence of substantive completion. All unresolved gaps remain visible.
