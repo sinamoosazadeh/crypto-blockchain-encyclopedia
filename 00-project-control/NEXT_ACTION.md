@@ -1,36 +1,50 @@
-# Next Action — Single Source of Immediate Work
+# Next Action — M1-TAX-01
 
-**Current phase:** M0 — Repository foundation  
-**Status:** `IN_PROGRESS`  
-**Next work package:** M0-QA-01 — Validate bootstrap and close M0
+**Milestone:** M1 — Dependency-aware taxonomy  
+**Work package:** M1-TAX-01 — Topic decomposition and prerequisite model  
+**Status:** `IN_PROGRESS`
 
-## Required sequence
+## Objective
 
-1. Verify all control files listed in README.md exist in this repository.
-2. Check internal relative Markdown links in README.md and control documents.
-3. Check that COVERAGE_MATRIX.csv has a consistent header and valid row shape.
-4. Check that all statuses use the controlled vocabulary in SESSION_RESUME.md.
-5. Check that ROADMAP, WORK_STATE, and this file agree on the current milestone.
-6. Confirm SESSION_RESUME explicitly restricts activity to this exact repository.
-7. Record actual validation results in `00-project-control/BOOTSTRAP_QA.md`.
-8. If all M0 exit conditions pass, set M0 to complete and queue M1; otherwise list each blocker and its exact remediation.
+Expand the current volume-level taxonomy into stable, granular topic IDs and a prerequisite-aware research map. This is an architecture task, not a long-form chapter-writing task.
 
-## After M0 closes
+## Required work
 
-Begin **M1-TAX-01 — Dependency-aware master taxonomy**:
-- Decompose each major volume into chapters and subtopics.
-- Identify prerequisite concepts for each chapter.
-- Build a directed dependency map (DAG where feasible; explicitly record cycles or mutually dependent subjects).
-- Distinguish shared foundations from domain-specific prerequisites.
-- Assign stable topic IDs.
-- Map every topic to a planned source strategy and acceptance criteria.
-- Update COVERAGE_MATRIX.csv with topic-level rows.
-- Do not begin long-form chapter drafting until the taxonomy is coherent enough to prevent major omissions and duplicated explanations.
+1. Define a canonical ID namespace for domains, concepts, chapters and subtopics.
+2. Decompose the master taxonomy into topic-level units with distinct boundaries.
+3. Identify shared prerequisites (mathematics, cryptography, networking, economics, systems concepts).
+4. Define dependency edges for topics that require prior knowledge.
+5. Distinguish conceptual dependency from chronological teaching order.
+6. Record cycles or mutual dependencies rather than silently forcing a false linear order.
+7. Separate concepts with commonly confused meanings: blockchain vs protocol, L1 vs L2 vs sidechain, coin vs token, exchange vs transfer vs swap, bridge vs atomic swap, custody vs wallet software, cryptographic key agreement vs digital signature.
+8. Place SegWit, Taproot, Schnorr, Tapscript and Lightning correctly in Bitcoin's architecture.
+9. Define source strategies and acceptance tests for each domain.
+10. Update COVERAGE_MATRIX.csv with stable IDs, prerequisites and status.
+11. Produce Mermaid source for a high-level dependency graph.
+12. Run identifier, CSV, link and graph sanity checks.
+13. Record outcomes in an M1 taxonomy QA report.
 
-## Done criteria for the immediate work package
+## Deliverables
 
-- QA file committed with truthful pass/fail results.
-- M0 exit decision documented.
-- WORK_STATE and ROADMAP updated.
-- NEXT_ACTION points to one exact next task.
-- A Git commit exists on `main` and the files have been re-read from the target repository.
+- `01-architecture/TOPIC_CATALOGUE.md`
+- `01-architecture/DEPENDENCY_MAP.mmd`
+- `01-architecture/DOMAIN_BOUNDARIES.md`
+- Updated `00-project-control/MASTER_TAXONOMY.md`
+- Updated `00-project-control/COVERAGE_MATRIX.csv`
+- Updated `00-project-control/WORK_STATE.md`
+- Updated `00-project-control/NEXT_ACTION.md`
+- M1 taxonomy QA report
+
+## Done criteria
+
+- Topic IDs are unique and consistently formatted.
+- Each top-level domain has a clear purpose and boundary.
+- Prerequisites are explicit for advanced concepts.
+- All initially requested topics are represented.
+- Common category errors are explicitly guarded against.
+- No chapter is falsely marked complete.
+- A new session can continue from the next exact task using repository records alone.
+
+## After completion
+
+Advance to M2 foundation research design. Begin with historical and conceptual prerequisites, then mathematics/cryptography and distributed systems. Do not start deep Bitcoin security conclusions until its cryptographic, transaction and consensus prerequisites have been explained.
