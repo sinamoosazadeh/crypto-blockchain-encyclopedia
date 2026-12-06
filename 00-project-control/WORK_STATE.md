@@ -4,7 +4,8 @@
 **Branch:** `main`  
 **Current milestone:** `M1 — DEPENDENCY-AWARE TAXONOMY`  
 **M0 status:** `COMPLETE`  
-**Overall encyclopedia status:** `IN_PROGRESS`  
+**M1-TAX-01 status:** `COMPLETE`  
+**M1 overall status:** `IN_PROGRESS`  
 **Last validated:** 2026-12-06  
 **Language:** Persian (fa-IR), canonical English terminology retained
 
@@ -12,89 +13,65 @@
 
 - Canonical repository: `https://github.com/sinamoosazadeh/crypto-blockchain-encyclopedia`
 - Canonical branch: `main`
-- Initial repository was empty.
 - First README commit: `077605dc1fb2f0482ffa135880e6004aafd87b0d`
-- M0 bootstrap QA report commit: `2423c3c343016f3b20add674d54c1011f2e2340b`
-- Write access is verified by successful create/update operations.
-- This repository is the only authorized GitHub scope. Do not inspect any other repository.
+- Write access is verified by successful file creation and updates.
+- This repository is the only authorized GitHub scope.
+- No other repository has been inspected or used for this work.
 
-## 2. Completed milestone — M0
+## 2. Completed milestones/work packages
 
-**M0 — Repository foundation and continuity system: COMPLETE.**
+### M0 — Repository foundation and continuity: COMPLETE
+- Project charter, README, recovery protocol and checkpoint model committed.
+- Source/claim policies, chapter template, QA policy and roadmap committed.
+- Bootstrap QA recorded in `00-project-control/BOOTSTRAP_QA.md`.
 
-Committed control artefacts:
-- README.md
-- SESSION_RESUME.md
-- PROJECT_CHARTER.md
-- WORK_STATE.md
-- NEXT_ACTION.md
-- ROADMAP.md
-- MASTER_TAXONOMY.md
-- RESEARCH_METHODOLOGY.md
-- SOURCE_POLICY.md
-- DECISION_LOG.md
-- CHAPTER_TEMPLATE.md
-- QUALITY_AND_RELEASE.md
-- COVERAGE_MATRIX.csv
-- SOURCE_REGISTER.md
-- CLAIMS_REGISTER.md
-- CHANGELOG.md
-- BOOTSTRAP_QA.md
+### M1-TAX-01 — Initial topic decomposition and architecture: COMPLETE
+Committed artefacts:
+- `01-architecture/TOPIC_CATALOGUE.md`
+- `01-architecture/DOMAIN_BOUNDARIES.md`
+- `01-architecture/DEPENDENCY_MAP.mmd`
+- `01-architecture/RESEARCH_SEQUENCE.md`
+- `01-architecture/README.md`
+- `01-architecture/M1-TAX-01_QA.md`
+- `00-project-control/ID_POLICY.md`
+- Updated master taxonomy and coverage matrix
 
-QA evidence:
-- Exact repository and branch confirmed.
-- All expected project-control paths present.
-- All 19 local Markdown links extracted from README.md resolve.
-- Coverage matrix has 34 lines (header + 33 topic records), with seven fields in every row.
-- Recovery rules and repository isolation verified.
-- Detailed limits of this QA are recorded in BOOTSTRAP_QA.md.
+Validation results in M1-TAX-01_QA.md:
+- 230 unique topic IDs across 35 parent/domain groups.
+- Coverage matrix has 230 matching topic records and 8 columns.
+- No orphaned parent-level prerequisite IDs.
+- High-level graph has 28 nodes and 56 edges; no undeclared edge endpoints and no cycle detected.
+- Inspected local Markdown links resolve.
+- Initial link issue was corrected before QA closure.
 
-## 3. Research content status
+## 3. Important limitations
 
-No long-form research chapter has been drafted or reviewed. The matrix contains initial topic records only. Do not mark any scientific topic as complete based on the bootstrap work.
+- The graph is high-level. Topic-level dependency edges are not complete.
+- Each child currently inherits a parent-domain prerequisite baseline. This is not sufficient to mark dependency architecture fully complete.
+- Primary source strategy exists at broad domain level; most source records remain to be collected.
+- No substantive long-form research chapter has been drafted or reviewed.
+- Mermaid rendering, a generated website and CI workflow are not yet implemented.
+- Final content licence remains undecided.
 
-## 4. Current milestone — M1
+## 4. Current work package — M1-TAX-02
 
-**M1 — Dependency-aware taxonomy, prerequisite graph and research architecture.**
+**Topic-level prerequisites and dependency model.**
 
-Objective:
-- Convert the broad top-level taxonomy into stable, uniquely identified topic units.
-- Define prerequisite edges and shared foundational concepts.
-- Separate concept families often confused with one another.
-- Define a coherent volume/chapter structure and avoid unnecessary repetition.
-- Create a dependency graph and refine the coverage matrix.
+Required outcome:
+- A separate edge list for topic-to-topic prerequisites.
+- Dependency type (mathematical, conceptual, protocol, implementation, historical or optional context).
+- A short rationale for each edge.
+- Required versus recommended dependency labels.
+- Orphan, duplicate, self-edge and cycle checks.
+- Updated coverage matrix with topic-level dependencies.
+- A report documenting any cycles that are legitimate conceptual mutual dependencies or any unresolved prerequisite questions.
 
-M1 acceptance:
-- Topic IDs are stable and unique.
-- Each advanced topic has explicit prerequisites or a documented reason for having none.
-- Dependencies are checked for missing concepts and cycles.
-- Bitcoin, Ethereum and other chains are described as distinct architectures, not assumed to share identical layer models.
-- Transfer, exchange, swap, atomic swap, bridge, cross-chain and cross-layer operations are separately modeled.
-- SegWit, Taproot, Schnorr, Lightning, blockchain, custody and post-quantum cryptography are placed in their correct conceptual categories.
-- Every topic has an indicative primary-source strategy and completion criteria.
-- M1 QA report is committed.
+## 5. Research content status
 
-## 5. Known limitations
-
-- The project is early-stage; content volume remains small.
-- M1 taxonomy is not yet decomposed to the final chapter/subtopic granularity.
-- External source discovery and research chapters have not yet begun.
-- Website, CI automation and binary dataset storage are not implemented.
-- Final project licence is undecided.
-- Claims about completeness are not made.
+All 230 topics are taxonomy records only and currently NOT_STARTED for research drafting. Do not interpret catalogue presence as chapter completion.
 
 ## 6. Exact continuation point
 
-Read `00-project-control/NEXT_ACTION.md`.
+Read `SESSION_RESUME.md`, then `00-project-control/WORK_STATE.md` and `00-project-control/NEXT_ACTION.md`.
 
-Immediate work package: **M1-TAX-01 — Decompose the master taxonomy into a dependency-aware topic catalogue**, then create a visual dependency map and update the coverage matrix.
-
-## 7. Checkpoint update contract
-
-After every coherent M1 work package:
-1. Commit topic catalogue and diagrams.
-2. Update coverage statuses and prerequisites.
-3. Record taxonomy decisions.
-4. Update this file and NEXT_ACTION.
-5. Run link, identifier, CSV and graph consistency checks.
-6. Verify the resulting commit on `main`.
+Continue with **M1-TAX-02 — Topic-level prerequisite edges and dependency audit**. Do not restart M0 or repeat M1-TAX-01 unless a concrete defect is found.
