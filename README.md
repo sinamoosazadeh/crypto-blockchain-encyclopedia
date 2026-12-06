@@ -96,6 +96,10 @@
 - [رجیستر ادعاها](00-project-control/CLAIMS_REGISTER.md)
 - [تاریخچهٔ تغییرات](00-project-control/CHANGELOG.md)
 
+## M2 foundation chapters
+
+- [M2-FOUND-01 — Money, payment and settlement](02-foundations/01_MONEY_PAYMENT_AND_SETTLEMENT_FA.md) (in progress)
+
 ## Architecture workstream
 
 - [Architecture workstream index](01-architecture/README.md)
@@ -104,6 +108,7 @@
 - [High-level dependency graph](01-architecture/DEPENDENCY_MAP.mmd)
 - [Prerequisite-aware research sequence](01-architecture/RESEARCH_SEQUENCE.md)
 - [M1-TAX-01 validation report](01-architecture/M1-TAX-01_QA.md)
+- [M1-TAX-03 conceptual dependency review](01-architecture/M1-TAX-03_REVIEW.md)
 - [Foundation gap analysis](01-architecture/FOUNDATION_GAP_ANALYSIS.md)
 - [External prerequisites and reader assumptions](01-architecture/EXTERNAL_PREREQUISITES.md)
 - [Topic-level dependency edges (CSV)](01-architecture/TOPIC_DEPENDENCIES.csv)
