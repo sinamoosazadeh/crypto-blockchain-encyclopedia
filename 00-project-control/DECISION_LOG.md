@@ -85,3 +85,17 @@ Decisions are immutable historical records. A superseding decision should be add
 - **Decision:** Close M1 as an initial dependency-aware architecture baseline and begin M2 source-backed chapter research.
 - **Rationale:** The structure is adequate to begin writing while remaining explicitly revisable as chapter research discovers missing prerequisites.
 - **Consequence:** No topic is considered researched merely because it is present in the taxonomy.
+
+## DEC-0013 — Preserve money/payment chapter as DRAFTED until independent review
+- **Status:** Accepted
+- **Date:** 2026-12-06
+- **Decision:** M2-FOUND-01 is marked DRAFTED after source-reference and structural QA, but not SOURCE_REVIEWED, AUDITED or COMPLETE.
+- **Rationale:** Structural integrity and registry traceability do not substitute for independent economic, legal and technical review.
+- **Consequence:** Revisit the chapter during M2 integration and record review evidence before changing status.
+
+## DEC-0014 — Use source and claim registries as separate provenance layers
+- **Status:** Accepted
+- **Date:** 2026-12-06
+- **Decision:** The Source Register records documents and their provenance; the Claims Register records individual factual/analytical statements supported by one or more source IDs.
+- **Rationale:** A bibliography alone does not demonstrate which source supports which claim.
+- **Consequence:** Each foundation chapter must cite source IDs and register material claims separately.
