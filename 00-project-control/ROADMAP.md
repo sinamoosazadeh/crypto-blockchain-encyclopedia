@@ -5,8 +5,8 @@ Statuses use the controlled vocabulary in SESSION_RESUME.md. Dates are not deliv
 | Milestone | Name | Status | Exit evidence |
 |---|---|---|---|
 | M0 | Repository foundation and continuity | COMPLETE | Control documents, recovery protocol and bootstrap QA |
-| M1 | Taxonomy and prerequisite architecture | IN_PROGRESS | 269-topic catalogue, explicit external prerequisites, reviewed dependency model, gap analysis and M1 QA |
-| M2 | Foundations, history, mathematics, cryptography, distributed systems | NOT_STARTED | Source-backed foundational research chapters and claim/source records |
+| M1 | Taxonomy and prerequisite architecture | COMPLETE (initial baseline) | 272-topic catalogue, external reader assumptions, 492 typed prerequisite edges, traceability and M1 review |
+| M2 | Foundations, history, mathematics, cryptography, distributed systems | IN_PROGRESS | Source-backed foundational chapters, claims/source records and chapter QA |
 | M3 | Blockchain and protocol architecture | NOT_STARTED | Architecture models and comparison atlas |
 | M4 | Bitcoin, mining, SegWit, Taproot, Lightning | NOT_STARTED | Version-aware technical chapters and implementation references |
 | M5 | Other networks, smart contracts, tokens, scaling | NOT_STARTED | Cross-ecosystem coverage and trade-off analyses |
@@ -16,13 +16,12 @@ Statuses use the controlled vocabulary in SESSION_RESUME.md. Dates are not deliv
 
 ## Workstream dependencies
 
-- M1 precedes large-scale chapter writing.
-- M2 foundations must exist before dependent protocol chapters are marked complete.
-- Bitcoin-specific work may proceed alongside general foundations only where all prerequisites are explained or cross-linked.
-- Security analysis is cross-cutting and must also appear in each relevant chapter.
-- Standards/source tracking begins in M1 and continues throughout the project.
-- Website generation follows stable information architecture; it does not substitute for research.
+- M1 is the initial information architecture baseline; chapter research may refine it with documented changes.
+- M2 foundations precede deep protocol chapters.
+- Security is cross-cutting and must appear in every relevant chapter.
+- Source/claim tracking continues throughout all milestones.
+- Website generation follows stable content architecture and is not a substitute for research.
 
 ## Release gates
 
-A milestone closes only after its exit evidence is committed and reviewed. File existence, word count and diagram count are not evidence of substantive completion. All unresolved gaps remain visible.
+A milestone closes only after exit evidence is committed and reviewed. File counts, word counts and diagram counts are not evidence of substantive completion. All unresolved gaps remain visible.
