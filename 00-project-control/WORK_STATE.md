@@ -13,7 +13,7 @@
 
 - Canonical repository: `https://github.com/sinamoosazadeh/crypto-blockchain-encyclopedia`
 - Canonical branch: `main`
-- GitHub read/write access verified.
+- GitHub read/write access has been tested by successful file creation and updates.
 - This is the only authorized repository for this project.
 - Do not list, search, inspect, compare, clone or modify any other repository.
 - Git history and these control documents are the durable source of project state.
@@ -33,48 +33,70 @@ Project charter, recovery protocol, work-state model, roadmap, research methodol
 
 ## 3. M2 — Foundations, history and core primitives: IN_PROGRESS
 
-### Completed work package — M2-FOUND-01
-**Money, payment, clearing and settlement.**
-- Main chapter: `02-foundations/01_MONEY_PAYMENT_AND_SETTLEMENT_FA.md`
-- Chapter index: `02-foundations/README.md`
+### M2-FOUND-01 — Money, payment, clearing and settlement
+- Chapter: `02-foundations/01_MONEY_PAYMENT_AND_SETTLEMENT_FA.md`
 - QA: `02-foundations/M2-FOUND-01_QA.md`
-- Diagrams:
-  - `02-foundations/diagrams/PAYMENT_LIFECYCLE.mmd`
-  - `02-foundations/diagrams/GROSS_VS_NET_SETTLEMENT.mmd`
-- Chapter length at latest QA: approximately 62,000 characters.
-- Covered topic IDs: A01.001–A01.007 and A02.001–A02.006 (13 topics).
-- Coverage matrix status for those topics: DRAFTED.
-- Source records: SRC-MONEY-0001, SRC-MONEY-0005–0018 and associated Bitcoin introductory references.
-- Claim records: CLM-MONEY-0001–0015.
-- QA confirms all cited source IDs exist, local links resolve, diagrams exist, main sections are present and the three-bank netting example balances.
-- Independent economics, legal and technical review is pending. Chapter is not SOURCE_REVIEWED, AUDITED or COMPLETE.
+- Two editable Mermaid diagrams.
+- 13 A01/A02 topic IDs marked DRAFTED.
+- 15 claim records and a version-aware IMF/BIS/ECB/Bank of England source pack.
+- Source-reference and structural QA passed; independent economic/legal/technical review pending.
 
-## 4. Current work package — M2-FOUND-02
+### M2-FOUND-02 — History of cryptography, electronic cash and Bitcoin precursors
+- Chapter: `02-foundations/02_HISTORY_OF_CRYPTOGRAPHY_AND_DIGITAL_CASH_FA.md`
+- QA: `02-foundations/M2-FOUND-02_QA.md`
+- Chronology and digital-cash lineage diagrams.
+- 19 historical claim records; canonical/alternate source relationships indexed in SOURCE_REGISTER.md.
+- 13 topic IDs marked DRAFTED: A04.001–A04.007, B03.006, B04.001–B04.002 and B05.001–B05.003.
+- A04.008 remains open because the chapter only gives limited Bitcoin announcement/Genesis context.
+- Initial structural/source-reference QA passed; independent historical/technical review pending.
 
-**History of cryptography, electronic cash and pre-Bitcoin digital-money systems.**
+### M2-FOUND-03 — Computer-science foundations for cryptographic and distributed protocols
+- Chapter: `02-foundations/03_COMPUTER_SCIENCE_FOUNDATIONS_FA.md`
+- QA: `02-foundations/M2-FOUND-03_QA.md`
+- Diagrams: computer system stack; data structures and Merkle tree.
+- Covers binary/hex, integer representation, endianness, character encoding, serialization/parsing, data structures, Big-O, CPU/memory, OS, concurrency, databases and software engineering.
+- 12 topic IDs marked DRAFTED: L01.001–L01.007, L02.001–L02.003, B01.003 and B01.005.
+- L02.004–L02.007 remain open; the chapter does not claim deep coverage of replicated databases, hardware security, virtualization or infrastructure operations.
+- Initial structural/source-reference QA recorded; independent technical review pending.
+
+## 4. Current work package — M2-FOUND-04
+
+**Mathematics, discrete structures, number theory and algebra for cryptography.**
+
+Target chapter:
+`02-foundations/04_MATHEMATICS_NUMBER_THEORY_AND_ALGEBRA_FA.md`
 
 Planned coverage:
-- Classical cryptology and the transition from manual ciphers to mathematical cryptanalysis.
-- Shannon's information-theoretic treatment of secrecy.
-- Public-key cryptography, Diffie–Hellman, RSA and the separation of encryption, key agreement and signatures.
-- Chaumian blind signatures, eCash and DigiCash.
-- Hashcash proof-of-work.
-- b-money, Bit Gold and RPOW.
-- Bitcoin Whitepaper: historical design goals, prior-art lineage and what the document does/does not specify.
-- Clear separation between idea, proposal, prototype, trial, commercial deployment and decentralized production network.
+- Sets, relations, functions, equivalence classes and logical predicates.
+- Proof methods, induction, contradiction, invariants and mathematical rigor.
+- Counting, combinatorics, graphs, trees and asymptotic reasoning.
+- Integers, divisibility, primes, greatest common divisor and factorization.
+- Modular arithmetic, congruences, modular inverse and repeated-squaring exponentiation.
+- Euclidean and extended Euclidean algorithms.
+- Euler's totient, Fermat's little theorem and Euler's theorem, with exact assumptions.
+- Groups, cyclic groups, generators, subgroups, rings, fields and finite fields.
+- Vectors, matrices, linear transformations and complex numbers at the level needed for cryptographic and quantum prerequisites.
+- Elliptic-curve group intuition, point addition, scalar multiplication and discrete logarithm, without prematurely replacing the dedicated cryptography chapter.
+- Worked examples that connect RSA, Diffie–Hellman, finite-field arithmetic and elliptic-curve cryptography to the underlying mathematics.
 
-Primary sources for these topics are in `00-project-control/SOURCE_REGISTER.md`; more records may be added when specific claims are written.
+## 5. Current M2 status and limitations
 
-## 5. Important limitations
+- M2-FOUND-01: DRAFTED; independent review pending.
+- M2-FOUND-02: DRAFTED; independent historical/technical review pending.
+- M2-FOUND-03: DRAFTED; independent technical review pending.
+- M2-FOUND-04: IN_PROGRESS (planning/source discovery).
+- No topic is COMPLETE merely because it has a catalogue entry or an existing file.
+- A source record is not proof that the entire source has been read; chapters must list exact evidence and locators.
+
+## 6. Important limitations
 
 - M1 is an initial architecture baseline and remains revisable as chapter research discovers missing topics or dependencies.
-- M2-FOUND-01 is drafted but not independently reviewed.
-- No M2 chapter should be marked complete merely because the file exists.
-- Source strategies do not mean every source has been fully read; each chapter must state the exact evidence and locators it uses.
-- Website, CI automation and separate large-dataset storage are not yet implemented.
+- Chapters M2-FOUND-01 through M2-FOUND-03 are drafts, not peer-reviewed or independently audited references.
+- The Mermaid files have structural inspection but no independent renderer validation yet.
+- Website, CI automation and separate large-dataset storage are not implemented.
 - Final content licence remains undecided.
 
-## 6. Exact recovery point
+## 7. Exact recovery point
 
 For a fresh session:
 1. Read `SESSION_RESUME.md`.
@@ -83,9 +105,9 @@ For a fresh session:
 4. Verify latest `main` commit.
 5. Continue from `NEXT_ACTION.md`.
 
-The exact next task is **M2-FOUND-02 — History of cryptography, electronic cash and pre-Bitcoin digital-money systems**.
+The exact next task is **M2-FOUND-04 — Mathematics, discrete structures, number theory and algebra for cryptography**.
 
-## 7. Checkpoint discipline
+## 8. Checkpoint discipline
 
 After each coherent chapter:
 - Commit the chapter and diagrams.
