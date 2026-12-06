@@ -678,3 +678,17 @@ Identifiers are never reused. If a source is superseded, retain its record and u
 - **Topics:** A02.005, A02.006, A05.006
 - **Locator:** Payment-versus-payment, pre-settlement netting and gross bilateral settlement categories; principal-risk explanation
 - **Limitations:** Survey-based aggregate estimates; do not generalize exact percentages to every currency pair, institution or transaction type.
+
+
+#### SRC-MONEY-0018 — Money creation in the modern economy
+- **Title:** Money creation in the modern economy
+- **Authors:** Michael McLeay, Amar Radia and Ryland Thomas, Bank of England Monetary Analysis Directorate
+- **Organization:** Bank of England
+- **URL:** https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy
+- **Publication:** Quarterly Bulletin 2014 Q1; published 2014-03-14
+- **Type / grade:** Central-bank research/explanatory paper / E2-E3
+- **Accessed:** 2026-12-06
+- **Status:** Published historical analysis; use as an explanatory account, not as a universal description of every country's institutional details
+- **Topics:** A01.003, A01.005, A01.006, A02.002
+- **Locator:** Commercial-bank lending and simultaneous deposit creation; limits on money creation; deposit destruction through loan repayment; interaction with monetary policy
+- **Limitations:** The paper describes modern banking mechanisms with a UK/Bank of England framing. The operational details and regulatory constraints differ across countries.
