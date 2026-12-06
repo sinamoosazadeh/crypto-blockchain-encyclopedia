@@ -109,6 +109,7 @@
 - [Topic-level dependency edges (CSV)](01-architecture/TOPIC_DEPENDENCIES.csv)
 - [Prerequisite assessment register](01-architecture/TOPIC_PREREQUISITE_REVIEW.csv)
 - [Dependency audit report](01-architecture/DEPENDENCY_AUDIT.md)
+- [Original-request traceability matrix](01-architecture/REQUEST_TRACEABILITY_MATRIX.csv)
 - [Dependency type policy](00-project-control/DEPENDENCY_TYPE_POLICY.md)
 
 ## زبان و استاندارد نگارش
