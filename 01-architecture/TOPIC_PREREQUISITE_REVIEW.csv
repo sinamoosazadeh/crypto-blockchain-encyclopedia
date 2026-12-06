@@ -203,7 +203,7 @@ I01.005,I01,"Hot, warm, cold, hardware and air-gapped signing.",INITIAL_MODEL,3,
 I01.006,I01,"Multisig, threshold signatures and MPC.",INITIAL_MODEL,2,Initial direct edges are typed and explained in TOPIC_DEPENDENCIES.csv; independent expert review remains pending.
 I01.007,I01,"HSM, secure elements and hardware threat models.",INITIAL_MODEL,2,Initial direct edges are typed and explained in TOPIC_DEPENDENCIES.csv; independent expert review remains pending.
 I01.008,I01,"Backup, recovery, inheritance and operational controls.",INITIAL_MODEL,2,Initial direct edges are typed and explained in TOPIC_DEPENDENCIES.csv; independent expert review remains pending.
-I01.009,I01,"Custodial, non-custodial and collaborative custody models.",INITIAL_MODEL,3,Initial direct edges are typed and explained in TOPIC_DEPENDENCIES.csv; independent expert review remains pending.
+I01.009,I01,"Custodial, non-custodial and collaborative custody models.",INITIAL_MODEL,2,Initial direct edges are typed and explained in TOPIC_DEPENDENCIES.csv; independent expert review remains pending.
 I02.001,I02,"Pseudonymity, linkability and address reuse.",INITIAL_MODEL,2,Initial direct edges are typed and explained in TOPIC_DEPENDENCIES.csv; independent expert review remains pending.
 I02.002,I02,Transaction graph analysis and heuristics.,INITIAL_MODEL,3,Initial direct edges are typed and explained in TOPIC_DEPENDENCIES.csv; independent expert review remains pending.
 I02.003,I02,"Coin selection, CoinJoin and collaborative transactions.",INITIAL_MODEL,2,Initial direct edges are typed and explained in TOPIC_DEPENDENCIES.csv; independent expert review remains pending.
