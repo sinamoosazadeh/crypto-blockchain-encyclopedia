@@ -99,3 +99,17 @@ Decisions are immutable historical records. A superseding decision should be add
 - **Decision:** The Source Register records documents and their provenance; the Claims Register records individual factual/analytical statements supported by one or more source IDs.
 - **Rationale:** A bibliography alone does not demonstrate which source supports which claim.
 - **Consequence:** Each foundation chapter must cite source IDs and register material claims separately.
+
+## DEC-0018 — Separate conceptual math from implementation-specific behavior
+- **Status:** Accepted
+- **Date:** 2026-12-06
+- **Decision:** Computer-science chapters explain general concepts and explicitly qualify platform/language/database-specific behavior.
+- **Rationale:** Serialization, integer overflow, concurrency and persistence semantics differ among languages, runtimes, operating systems and implementations.
+- **Consequence:** Claims about actual clients must be tied to a version/tag/commit; general textbook concepts must not be used as evidence for one implementation.
+
+## DEC-0019 — Coverage matrix is topic-scope evidence, not keyword occurrence
+- **Status:** Accepted
+- **Date:** 2026-12-06
+- **Decision:** Mark a topic DRAFTED only when the chapter provides meaningful coverage of its defined scope; a passing mention does not qualify.
+- **Rationale:** Prevent inflated completeness metrics.
+- **Consequence:** Partial contextual mentions such as A04.008 in the history chapter remain NOT_STARTED until a dedicated early-Bitcoin-history treatment exists.
