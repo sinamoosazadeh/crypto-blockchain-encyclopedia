@@ -1,0 +1,17 @@
+flowchart TB
+  subgraph Gross["Gross settlement"]
+    A1["A pays B: 100"] --> G1["Settle 100"]
+    B1["B pays C: 80"] --> G2["Settle 80"]
+    C1["C pays A: 30"] --> G3["Settle 30"]
+    G1 --> GT["Total gross settlement = 210"]
+    G2 --> GT
+    G3 --> GT
+  end
+  subgraph Net["Net settlement"]
+    A2["A: out 100 - in 30"] --> N1["A pays net 70"]
+    B2["B: in 100 - out 80"] --> N2["B receives net 20"]
+    C2["C: in 80 - out 30"] --> N3["C receives net 50"]
+    N1 --> NT["Net cash settlement = 70"]
+    N2 --> NT
+    N3 --> NT
+  end
