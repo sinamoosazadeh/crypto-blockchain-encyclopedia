@@ -49,6 +49,6 @@ Status progression is not necessarily linear. For example, a technically reviewe
 ## 7. Coverage matrix
 
 The canonical topic coverage file is `00-project-control/COVERAGE_MATRIX.csv`. Its columns are:
-`topic_id,parent_id,topic,status,parent_prerequisites,primary_source_strategy,chapter_path,notes`.
+`topic_id,parent_id,topic,status,direct_prerequisites,primary_source_strategy,chapter_path,prerequisite_model_status,notes`.
 
-Parent prerequisites provide a broad initial baseline. The fine-grained dependency graph must be maintained in `01-architecture/DEPENDENCY_MAP.mmd` and topic-specific prerequisite records. A topic is not considered fully dependency-mapped merely because it inherits a parent-level prerequisite list.
+Direct prerequisites are initially modeled in `01-architecture/TOPIC_DEPENDENCIES.csv`; every topic is assessed in `01-architecture/TOPIC_PREREQUISITE_REVIEW.csv`. The initial model is not independent subject-matter review and must be verified during chapter research. A topic with no direct catalogue prerequisite is explicitly labeled; do not invent a self-edge.
