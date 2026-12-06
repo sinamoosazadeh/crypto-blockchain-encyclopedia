@@ -59,39 +59,49 @@ Project charter, recovery protocol, work-state model, roadmap, research methodol
 - L02.004–L02.007 remain open; the chapter does not claim deep coverage of replicated databases, hardware security, virtualization or infrastructure operations.
 - Initial structural/source-reference QA recorded; independent technical review pending.
 
-## 4. Current work package — M2-FOUND-04
+### M2-FOUND-04 — Mathematics, number theory and algebra for cryptography
+- Chapter: `02-foundations/04_MATHEMATICS_NUMBER_THEORY_AND_ALGEBRA_FA.md`
+- QA: `02-foundations/M2-FOUND-04_QA.md`
+- Diagrams: modular arithmetic/groups; elliptic-curve group operation.
+- Covers discrete mathematics, proof methods, combinatorics, divisibility, primes, gcd, modular arithmetic, modular inverse, Euler/Fermat, RSA relationships, groups, finite fields, linear algebra and elliptic-curve group operations.
+- 14 topic IDs mapped as DRAFTED: B01.001–B01.008 and B02.001–B02.006.
+- Numerical checks: inverse 17 mod 43 = 38; toy RSA p=5/q=11 example returns plaintext 7; toy curve over GF(17) gives 2G=(6,3), 3G=(10,6), 4G=(3,1).
+- Examples are educational only; toy values are not secure.
+- Initial mathematical and source-reference QA recorded; independent review pending.
 
-**Mathematics, discrete structures, number theory and algebra for cryptography.**
+## 4. Current work package — M2-FOUND-05
+
+**Probability, entropy, randomness and key generation.**
 
 Target chapter:
-`02-foundations/04_MATHEMATICS_NUMBER_THEORY_AND_ALGEBRA_FA.md`
+`02-foundations/05_PROBABILITY_ENTROPY_RANDOMNESS_AND_KEY_GENERATION_FA.md`
 
 Planned coverage:
-- Sets, relations, functions, equivalence classes and logical predicates.
-- Proof methods, induction, contradiction, invariants and mathematical rigor.
-- Counting, combinatorics, graphs, trees and asymptotic reasoning.
-- Integers, divisibility, primes, greatest common divisor and factorization.
-- Modular arithmetic, congruences, modular inverse and repeated-squaring exponentiation.
-- Euclidean and extended Euclidean algorithms.
-- Euler's totient, Fermat's little theorem and Euler's theorem, with exact assumptions.
-- Groups, cyclic groups, generators, subgroups, rings, fields and finite fields.
-- Vectors, matrices, linear transformations and complex numbers at the level needed for cryptographic and quantum prerequisites.
-- Elliptic-curve group intuition, point addition, scalar multiplication and discrete logarithm, without prematurely replacing the dedicated cryptography chapter.
-- Worked examples that connect RSA, Diffie–Hellman, finite-field arithmetic and elliptic-curve cryptography to the underlying mathematics.
+- Probability spaces, events, conditional probability, independence and Bayes' theorem.
+- Discrete/continuous distributions, expectation, variance and tail probabilities.
+- Shannon entropy, min-entropy, conditional entropy and mutual information.
+- Random variables, sampling, uniformity, bias and distribution testing.
+- Physical entropy sources, entropy estimation, conditioning and DRBGs.
+- Cryptographically secure pseudorandom number generators and seed lifecycle.
+- Nonces, salts, IVs, counters and uniqueness/unpredictability distinctions.
+- Key generation, entropy requirements, deterministic derivation and seed safety.
+- Failure modes: weak RNG, seed reuse, biased sampling, low-entropy wallets, nonce reuse and entropy-source compromise.
+- Worked entropy calculations and examples relevant to wallet seeds and signature nonces.
 
 ## 5. Current M2 status and limitations
 
 - M2-FOUND-01: DRAFTED; independent review pending.
 - M2-FOUND-02: DRAFTED; independent historical/technical review pending.
 - M2-FOUND-03: DRAFTED; independent technical review pending.
-- M2-FOUND-04: IN_PROGRESS (planning/source discovery).
+- M2-FOUND-04: DRAFTED; independent mathematical/cryptographic review pending.
+- M2-FOUND-05: IN_PROGRESS (planning/source discovery).
 - No topic is COMPLETE merely because it has a catalogue entry or an existing file.
 - A source record is not proof that the entire source has been read; chapters must list exact evidence and locators.
 
 ## 6. Important limitations
 
 - M1 is an initial architecture baseline and remains revisable as chapter research discovers missing topics or dependencies.
-- Chapters M2-FOUND-01 through M2-FOUND-03 are drafts, not peer-reviewed or independently audited references.
+- Chapters M2-FOUND-01 through M2-FOUND-04 are drafts, not peer-reviewed or independently audited references.
 - The Mermaid files have structural inspection but no independent renderer validation yet.
 - Website, CI automation and separate large-dataset storage are not implemented.
 - Final content licence remains undecided.
@@ -105,7 +115,7 @@ For a fresh session:
 4. Verify latest `main` commit.
 5. Continue from `NEXT_ACTION.md`.
 
-The exact next task is **M2-FOUND-04 — Mathematics, discrete structures, number theory and algebra for cryptography**.
+The exact next task is **M2-FOUND-05 — Probability, entropy, randomness and key generation**.
 
 ## 8. Checkpoint discipline
 
