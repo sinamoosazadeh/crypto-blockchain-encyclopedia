@@ -3,7 +3,7 @@ REQ-001,What SegWit and Taproot are and how they work,"E05.001;E05.002;E05.003;E
 REQ-002,Their category and neighboring concepts,"B04.004;B05.003;D01.001;D02.001;D03.001;E03.001;E05.001;E06.001;E07.001",PLANNED,Explain primitive algorithm protocol data model and payment-layer distinctions
 REQ-003,Parallel protocols and alternative environments around Bitcoin,"E01.003;D03.004;H01.002;F01.001;F01.003;F01.004;F01.005",PLANNED,Distinguish test networks sidechains independent chains and L2 systems
 REQ-004,Cryptographic algorithms and architecture for protecting mined assets,"B03.002;B03.004;B05.001;B05.003;B05.005;I01.001;I01.005;I01.006;I01.007;I01.009;L03.004",PLANNED,Separate asset custody key generation signing encryption HSM multisig and MPC
-REQ-005,Difference between blockchain and related concepts,"D01.001;D01.002;D01.003;D01.004;D01.005;DOMAIN_BOUNDARIES",PLANNED,Clarify blockchain as ledger architecture versus protocol network consensus and asset
+REQ-005,Difference between blockchain and related concepts,"D01.001;D01.002;D01.003;D01.004;D01.005",PLANNED,Clarify blockchain as ledger architecture versus protocol network consensus and asset
 REQ-006,Whether Lightning Network is Layer 2,"D03.003;E07.001;E07.002;E07.003;E07.004;E07.006;E07.010",PLANNED,Explain channel-based payment and base-layer funding/settlement assumptions
 REQ-007,Quantum extraction of private keys from public keys,"B02.003;B02.005;B05.003;J02.001;J02.002;J02.003;J02.004;J02.007",PLANNED,Distinguish Shor discrete-log threat from Grover generic search and map exposure by output/key lifecycle
 REQ-008,AI-assisted attacks and key compromise,"J03.001;J03.002;J03.003;J03.004;J03.005;J01.001;J01.002",PLANNED,Separate automation/social engineering from mathematical cryptanalysis
