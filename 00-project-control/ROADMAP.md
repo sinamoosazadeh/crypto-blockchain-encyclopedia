@@ -6,7 +6,7 @@ Statuses use the controlled vocabulary in SESSION_RESUME.md. Dates are not deliv
 |---|---|---|---|
 | M0 | Repository foundation and continuity | COMPLETE | Control documents, recovery protocol and bootstrap QA |
 | M1 | Taxonomy and prerequisite architecture | COMPLETE (initial baseline) | 272-topic catalogue, external reader assumptions, 492 typed prerequisite edges, traceability and M1 review |
-| M2 | Foundations, history, mathematics, cryptography, distributed systems | IN_PROGRESS | Source-backed foundational chapters, claims/source records and chapter QA |
+| M2 | Foundations, history, mathematics, cryptography, distributed systems | IN_PROGRESS | Source-backed foundation chapters, claims/source records and chapter QA |
 | M3 | Blockchain and protocol architecture | NOT_STARTED | Architecture models and comparison atlas |
 | M4 | Bitcoin, mining, SegWit, Taproot, Lightning | NOT_STARTED | Version-aware technical chapters and implementation references |
 | M5 | Other networks, smart contracts, tokens, scaling | NOT_STARTED | Cross-ecosystem coverage and trade-off analyses |
@@ -14,13 +14,18 @@ Statuses use the controlled vocabulary in SESSION_RESUME.md. Dates are not deliv
 | M7 | Security, privacy, quantum computing, AI | NOT_STARTED | Threat models, security reviews and migration analysis |
 | M8 | Integration, independent review, release | NOT_STARTED | Full audit, release notes and known-gap register |
 
-## Workstream dependencies
+## M2 work packages
 
-- M1 is the initial information architecture baseline; chapter research may refine it with documented changes.
-- M2 foundations precede deep protocol chapters.
-- Security is cross-cutting and must appear in every relevant chapter.
-- Source/claim tracking continues throughout all milestones.
-- Website generation follows stable content architecture and is not a substitute for research.
+- **M2-FOUND-01:** Money, payment, clearing and settlement — DRAFTED; source/reference and structural QA passed; independent review pending.
+- **M2-FOUND-02:** History of cryptography, electronic cash and pre-Bitcoin digital money — IN_PROGRESS.
+- **M2-FOUND-03:** Computer-science foundations.
+- **M2-FOUND-04:** Mathematics, number theory and algebra.
+- **M2-FOUND-05:** Probability, entropy, randomness and key generation.
+- **M2-FOUND-06:** Cryptographic goals, threat models and security notions.
+- **M2-FOUND-07:** Hash functions, MACs, KDFs and commitments.
+- **M2-FOUND-08:** Public-key cryptography, key agreement and digital signatures.
+- **M2-FOUND-09:** Distributed systems and network fault models.
+- **M2-FOUND-10:** Research methods, evidence appraisal and reproducibility.
 
 ## Release gates
 
