@@ -860,7 +860,7 @@ RTGS هر پرداخت را به‌صورت ناخالص و در زمان پرد
 
 ## 17. منابع مورد استفاده
 
-منابع کامل، نسخه‌ها، تاریخ‌ها و محدودیت‌های هر منبع در [Source Register](../00-project-control/SOURCE_REGISTER.md) ثبت شده‌اند. شناسه‌های استفاده‌شده در این فصل:
+منابع کامل، نسخه‌ها، تاریخ‌ها و محدودیت‌های هر منبع در [Source Register](../00-project-control/SOURCE_REGISTER.md) ثبت شده‌اند. ادعاهای محوری این فصل نیز در [Claims Register](../00-project-control/CLAIMS_REGISTER.md) با شناسه‌های CLM-MONEY-0001 تا CLM-MONEY-0014 ردیابی می‌شوند. شناسه‌های استفاده‌شده در این فصل:
 
 - [SRC-MONEY-0001 — CPMI Glossary](../00-project-control/SOURCE_REGISTER.md)
 - [SRC-MONEY-0005 — IMF Monetary and Financial Statistics Manual, Chapter 6](../00-project-control/SOURCE_REGISTER.md)
