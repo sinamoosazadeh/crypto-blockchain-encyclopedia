@@ -749,3 +749,143 @@ Identifiers are never reused. If a source is superseded, retain its record and u
 - **Topics:** A04.002, B02.003, B05.001, B05.002
 - **Locator:** Public-key cryptography, public-key distribution and key-exchange problem
 - **Limitations:** The paper is foundational but does not itself constitute the complete deployed protocols used today; modern implementations require later specifications and security proofs.
+
+
+### Additional M2-FOUND-02 history sources
+
+#### SRC-CRYPTO-0014 — NSA historical account of GCHQ public-key work
+- **Title:** Clifford Cocks, James Ellis, and Malcolm Williamson
+- **Organization:** National Security Agency / Central Security Service (NSA/CSS)
+- **URL:** https://www.nsa.gov/History/Cryptologic-History/Historical-Figures/Historical-Figures-View/Article/3006218/clifford-cocks-james-ellis-and-malcolm-williamson/
+- **Type / grade:** Official government historical account / E3
+- **Published:** 2021 Hall of Honor inductee feature
+- **Accessed:** 2026-12-06
+- **Status:** Official retrospective account of previously classified work
+- **Topics:** A04.002, B05.001, B05.002, B05.009
+- **Locator:** Account of Ellis's idea by 1970, Cocks's factorization-based public-key scheme in 1973, Williamson's key-exchange work in 1974, and public disclosure in 1997
+- **Limitations:** Attribute chronology to the official retrospective account; classified work was not publicly available as a peer-reviewed paper at the time and must be distinguished from public academic publication and independent discovery.
+
+#### SRC-CRYPTO-0015 — FIPS 46-3 Data Encryption Standard
+- **Title:** Data Encryption Standard (DES)
+- **Organization:** NIST
+- **Identifier:** FIPS PUB 46-3
+- **URL:** https://csrc.nist.gov/pubs/fips/46-3/final
+- **Type / grade:** Federal cryptographic standard / E1
+- **Published:** 1999-10-25
+- **Accessed:** 2026-12-06
+- **Status:** Withdrawn standard; historical reference only
+- **Topics:** A04.001, B04.001, B04.002
+- **Locator:** DES specification and historical standardization context
+- **Limitations:** DES is obsolete for modern security; use only to explain cryptographic history and evolution, not as a current security recommendation.
+
+#### SRC-CRYPTO-0016 — FIPS 197 Advanced Encryption Standard
+- **Title:** Advanced Encryption Standard (AES)
+- **Organization:** NIST
+- **Identifier:** FIPS 197
+- **URL:** https://csrc.nist.gov/pubs/fips/197/final
+- **Type / grade:** Federal cryptographic standard / E1
+- **Originally published:** 2001-11-26; editorial update published 2023-05-09 without technical change to the algorithm
+- **Accessed:** 2026-12-06
+- **Status:** Final
+- **Topics:** A04.001, B04.001, B04.002
+- **Locator:** AES standard and update note
+- **Limitations:** Standardization history is not a full account of the competition or cryptanalysis; AES is not a public-key algorithm.
+
+#### SRC-HIST-0010 — Deutsche Bank DigiCash pilot, 1997
+- **Title:** Shopping with Secure Payments on the Internet — Deutsche Bank Starts ecash Pilot with 1500 Clients
+- **Organizations:** Deutsche Bank and DigiCash bv
+- **Date:** 1997-10-08 (English translation of press release)
+- **URL:** https://chaum.com/wp-content/uploads/2022/01/08-04-1997-Shopping-with-Secure-Payments-on-the-Internet-Deutsche-Bank-Starts-ecash-Pilot-with-1500-Clients.pdf
+- **Type / grade:** Original corporate/financial-institution press release / E3
+- **Accessed:** 2026-12-06
+- **Status:** Historical primary statement about a pilot programme
+- **Topics:** A04.004, A03.001, B05.003
+- **Locator:** Pilot launch, five merchants in Germany, planned expansion to approximately 1,500 bank customers and 35 shops, downloadable client-side purse, online payment workflow and privacy claims
+- **Limitations:** Company/bank-reported pilot data; do not treat as independent security assessment, universal adoption or proof of long-term commercial success.
+
+#### SRC-HIST-0011 — The Crypto Anarchist Manifesto
+- **Title:** The Crypto Anarchist Manifesto
+- **Author:** Timothy C. May
+- **Original conception/distribution:** Written around mid-1988 and distributed at Crypto '88 and Hackers conferences; read at a Cypherpunks founding meeting in September 1992; mailing-list post dated 1992-11-22
+- **URL:** https://21ideas.org/en/crypto-anarchist-manifesto/
+- **Archived original text:** https://www.paralelnipolis.cz/wp-content/uploads/2022/06/The-Crypto-Anarchist-Manifesto.pdf
+- **Type / grade:** Original movement manifesto / E3
+- **Accessed:** 2026-12-06
+- **Status:** Historical primary text, later electronic circulation
+- **Topics:** A04.003, A04.009
+- **Locator:** Header and author's own note distinguishing the earlier writing/distribution from the November 1992 mailing-list posting
+- **Limitations:** Manifesto is ideological/historical context, not a technical protocol or empirical statement about the behavior of cryptographic systems.
+
+#### SRC-HIST-0012 — A Cypherpunk's Manifesto
+- **Title:** A Cypherpunk's Manifesto
+- **Author:** Eric Hughes
+- **Date:** 1993-03-09
+- **URL:** https://cypherpunks.to/
+- **PDF copy:** https://cypherpunktools.com/cypherpunks-manifesto.pdf
+- **Type / grade:** Original movement text / E3
+- **Accessed:** 2026-12-06
+- **Status:** Historical primary text
+- **Topics:** A04.003, A04.009, I02.001
+- **Locator:** Privacy, anonymous transaction systems, cryptography and the movement's emphasis on writing and publishing code
+- **Limitations:** Normative/manifesto text; useful for intellectual context, not as an empirical description of every participant or project.
+
+#### SRC-HIST-0013 — Origins of Cryptology: The Arab Contributions
+- **Title:** Origins of Cryptology: The Arab Contributions
+- **Author:** Ibrahim A. Al-Kadi
+- **Publication:** Cryptologia, Vol. 16, Issue 2, pp. 97–126
+- **DOI:** https://doi.org/10.1080/0161-119291866801
+- **Type / grade:** Peer-reviewed historical research / E2
+- **Published:** 1992
+- **Accessed:** 2026-12-06
+- **Status:** Published historical study
+- **Topics:** A04.001, B01.008, B03.006
+- **Locator:** Historical evidence regarding Arabic contributions to cryptology and al-Kindi's treatise on cryptanalysis
+- **Limitations:** Specific claims about manuscript dating and priority should be read in the context of manuscript evidence and later historiography; avoid declaring absolute invention where evidence only supports the earliest known surviving written account.
+
+#### SRC-HIST-0014 — The Turing-Welchman Bombe
+- **Title:** The Turing-Welchman Bombe
+- **Organization:** The National Museum of Computing
+- **URL:** https://www.tnmoc.org/bombe
+- **Type / grade:** Museum historical/technical account / E3
+- **Accessed:** 2026-12-06
+- **Status:** Institutional historical explainer
+- **Topics:** A04.001, A04.002, L02.001, L01.005
+- **Locator:** Polish cryptanalysts' 1938 Bomba; later British Bombe; Enigma key-search/crib-based mechanized cryptanalysis context
+- **Limitations:** The page is an institutional overview; detailed wartime chronology and credit should be corroborated with specialist historical scholarship.
+
+#### SRC-HIST-0015 — Bit Gold original text mirror
+- **Title:** Bit Gold
+- **Author:** Nick Szabo
+- **Date printed on document:** 2005-12-29
+- **URL:** https://www.openverse.network/docs/Bitgold_whitepaper_tc_2.1.5.pdf
+- **Original author page:** https://unenumerated.blogspot.com/2005/12/bit-gold.html
+- **Type / grade:** Original proposal text in a third-party hosted copy / E1-E3
+- **Accessed:** 2026-12-06
+- **Status:** Historical proposal; the original author page is the preferred source, while the PDF is a readable mirror whose version/provenance should be noted
+- **Topics:** A04.006, E04.001, D01.001, B05.003
+- **Locator:** Challenge strings; proof-of-work; distributed timestamp services; distributed title registry; chain of title; machine architecture and valuation limitations
+- **Limitations:** Bit Gold is a proposal, not a demonstrated production cryptocurrency network. The PDF mirror has an apparent later-format/translation wrapper in places; cite it only for the original text portions and disclose mirror provenance.
+
+#### SRC-HIST-0016 — b-money original proposal, direct author source
+- **Title:** b-money
+- **Author:** Wei Dai
+- **Date:** 1998-11
+- **URL:** https://www.weidai.com/bmoney.txt
+- **Type / grade:** Original proposal / E1
+- **Accessed:** 2026-12-06
+- **Status:** Historical proposal
+- **Topics:** A04.006, A04.007, B04.004, B05.003, C02.001, D01.001
+- **Locator:** Two protocols; replicated account databases in the first; server subset, broadcast channel, bonds/penalties and published state commitments in the second; Appendix A on cost measurement and computational-technology change
+- **Limitations:** The text describes a proposal, not evidence of a deployed production network; identify the trusted-server, communication and economic assumptions explicitly.
+
+#### SRC-HIST-0017 — Original Bitcoin mailing-list announcement
+- **Title:** Bitcoin P2P e-cash paper
+- **Author:** Satoshi Nakamoto
+- **Date:** 2008-10-31 18:10 UTC
+- **URL:** https://satoshi.nakamotoinstitute.org/emails/cryptography/1/
+- **Type / grade:** Original mailing-list message / E1
+- **Accessed:** 2026-12-06
+- **Status:** Historical primary announcement
+- **Topics:** A04.007, A04.008, E01.001, E04.001
+- **Locator:** Message header and summary of P2P double-spend prevention, no mint/trusted party, pseudonymity and Hashcash-style proof of work
+- **Limitations:** The announcement is not a full technical specification; cite the whitepaper and later BIPs/implementation documents for rules and current system behavior.
