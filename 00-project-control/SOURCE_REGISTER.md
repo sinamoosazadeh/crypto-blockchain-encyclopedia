@@ -571,3 +571,62 @@ Identifiers are never reused. If a source is superseded, retain its record and u
 - **Topics:** A04.009, F01.001, F01.002, F02.001
 - **Locator:** Official page's warning that the 2014 paper predates launch and no longer reflects the system after more than a decade of development; original paper retained for historical context
 - **Limitations:** Use current specifications and execution/consensus documentation for present-day behavior.
+
+
+#### SRC-MONEY-0009 — CPMI Cross-border payments programme
+- **Title:** CPMI Cross-border payments programme — Overview
+- **Organization:** Bank for International Settlements / CPMI
+- **URL:** https://www.bis.org/committees/cpmi/cross-border-payments/overview
+- **Type / grade:** Official programme and policy overview / E3
+- **Accessed:** 2026-12-06
+- **Status:** Living programme page
+- **Topics:** A02.004, A02.006, C01.005, H02.006, K02.002
+- **Locator:** Three priority themes: payment system interoperability/extension, cross-border data exchange and message standards, legal/regulatory/supervisory frameworks
+- **Limitations:** Programme overview; individual reports should be cited for detailed requirements or measured results.
+
+#### SRC-MONEY-0010 — Correspondent banking network and statistics
+- **Title:** CPMI payment and financial market infrastructure statistics — correspondent banking data
+- **Organization:** Bank for International Settlements / CPMI
+- **URL:** https://www.bis.org/committees/cpmi/payment
+- **Type / grade:** Official statistical and explanatory portal / E3
+- **Accessed:** 2026-12-06
+- **Status:** Living portal
+- **Topics:** A02.004, A02.006
+- **Locator:** CPMI quantitative review; explanation that correspondent banks provide local account/payment services for banks abroad; payment chains may involve multiple intermediaries and SWIFT messages instructing account debits/credits
+- **Limitations:** Read the linked data methodology and country/period coverage before interpreting quantitative trends.
+
+#### SRC-MONEY-0011 — Cross-border payment technologies
+- **Title:** Cross-border payment technologies: innovations and challenges
+- **Organization:** Bank for International Settlements
+- **Identifier:** BIS Papers No. 167
+- **URL:** https://www.bis.org/publications/paper-167-cross-border-payment-technologies-innovations-and-challenges
+- **Published:** 2026-03-11
+- **Accessed:** 2026-12-06
+- **Type / grade:** Institutional research paper / E2-E3
+- **Status:** Published paper
+- **Topics:** A02.004, A02.006, C01.005, H02.006
+- **Locator:** Cross-border payment frictions, interoperability constraints, message standards, institutional differences and role of public-sector coordination
+- **Limitations:** Authors' views may not represent the official views of BIS or member central banks; distinguish analysis from formal standards.
+
+#### SRC-MONEY-0012 — Harmonised ISO 20022 data requirements
+- **Title:** Harmonised ISO 20022 data requirements for enhancing cross-border payments — Updated report
+- **Organization:** Bank for International Settlements / CPMI
+- **Published:** 2026-02-26
+- **URL:** https://www.bis.org/publications/harmonised-iso-20022-data-requirements-enhancing-cross-border-payments-updated-report
+- **Type / grade:** CPMI technical policy report / E3
+- **Accessed:** 2026-12-06
+- **Status:** Published updated report
+- **Topics:** A02.004, A02.006, C01.005
+- **Locator:** Harmonised structured-data requirements and ISO 20022 migration considerations
+- **Limitations:** ISO 20022 is a financial messaging standard; it is not itself a settlement asset, payment network, consensus protocol or guarantee of faster settlement.
+
+#### SRC-MONEY-0013 — Cross-border payment system interlinking
+- **Title:** Interlinking payment systems and the role of application programming interfaces: a framework for cross-border payments
+- **Organization:** CPMI / BIS and partner international bodies
+- **URL:** https://www.bis.org/publications/interlinking-payment-systems-and-role-application-programming-interfaces-framework-cross-border-payments.pdf
+- **Type / grade:** Official technical framework / E3
+- **Accessed:** 2026-12-06
+- **Status:** Published framework
+- **Topics:** A02.004, A02.006, C01.005, H02.006
+- **Locator:** Executive summary on interlinking payment systems, shortening payment chains and reducing reliance on correspondent intermediaries
+- **Limitations:** Framework-level analysis; actual interlinking arrangements have distinct technical, legal and settlement designs.
