@@ -5,7 +5,7 @@
 **Current milestone:** `M1 — DEPENDENCY-AWARE TAXONOMY`  
 **M0 status:** `COMPLETE`  
 **M1-TAX-01 status:** `COMPLETE`  
-**M1-TAX-02 status:** `COMPLETE_WITH_LIMITATIONS`  
+**M1-TAX-02 status:** `COMPLETE` (initial model; subject-matter review pending)  
 **M1 overall status:** `IN_PROGRESS`  
 **Last validated:** 2026-12-06  
 **Language:** Persian (fa-IR), canonical English terminology retained
