@@ -1,0 +1,25 @@
+flowchart TB
+  FIELD["Finite field GF(p)"]
+  CURVE["Elliptic curve<br/>y² = x³ + ax + b mod p<br/>non-singular parameters"]
+  POINTS["Valid curve points"]
+  ID["Point at infinity O<br/>group identity"]
+  INV["Inverse point<br/>P + (−P) = O"]
+  ADD["Point addition<br/>P + Q"]
+  DOUBLE["Point doubling<br/>P + P = 2P"]
+  SCALAR["Scalar multiplication<br/>Q = kG"]
+  DLOG["Elliptic-curve discrete log problem<br/>Given G and Q, recover k"]
+  KEYS["Public-key construction<br/>Private scalar k; public point Q"]
+
+  FIELD --> CURVE
+  CURVE --> POINTS
+  POINTS --> ID
+  POINTS --> INV
+  POINTS --> ADD
+  POINTS --> DOUBLE
+  ADD --> SCALAR
+  DOUBLE --> SCALAR
+  SCALAR --> KEYS
+  KEYS --> DLOG
+
+  NOTE["Security distinction:<br/>Point operations are efficient.<br/>Recovering the scalar from a public point is assumed difficult for suitable curves and parameters."]
+  DLOG --- NOTE
