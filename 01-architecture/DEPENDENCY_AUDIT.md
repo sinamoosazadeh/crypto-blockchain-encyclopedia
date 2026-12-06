@@ -21,7 +21,7 @@
 | Cycles in detailed directed graph | 0 |
 | Nodes covered by topological ordering | 269 |
 
-The eight topics with no direct in-catalogue prerequisite are: A04.001, B01.001, B04.001, C01.001, K01.001, L01.001, M01.001 and any future additions explicitly identified by the current prerequisite review register. Their lack of an internal predecessor does not remove the external baseline listed in EXTERNAL_PREREQUISITES.md.
+The eight topics with no direct in-catalogue prerequisite are: A04.001, B01.001, B04.001, C01.001, K01.001, L01.001, M01.001 as recorded in the current prerequisite review register. Their lack of an internal predecessor does not remove the external baseline listed in EXTERNAL_PREREQUISITES.md.
 
 ## 2. Dependency type distribution
 
