@@ -9,6 +9,7 @@ This directory contains the project's information architecture, stable topic dec
 - [DEPENDENCY_MAP.mmd](DEPENDENCY_MAP.mmd) — high-level Mermaid prerequisite graph.
 - [RESEARCH_SEQUENCE.md](RESEARCH_SEQUENCE.md) — prerequisite-aware learning and research sequence.
 - [FOUNDATION_GAP_ANALYSIS.md](FOUNDATION_GAP_ANALYSIS.md) — added computing, economics, security-engineering and research-method foundations.
+- [EXTERNAL_PREREQUISITES.md](EXTERNAL_PREREQUISITES.md) — explicit minimum reader assumptions.
 - [TOPIC_DEPENDENCIES.csv](TOPIC_DEPENDENCIES.csv) — 439 typed direct prerequisite edges.
 - [TOPIC_PREREQUISITE_REVIEW.csv](TOPIC_PREREQUISITE_REVIEW.csv) — assessment for all 261 topics.
 - [DEPENDENCY_AUDIT.md](DEPENDENCY_AUDIT.md) — structural audit and limitations.
@@ -16,7 +17,7 @@ This directory contains the project's information architecture, stable topic dec
 
 ## Status
 
-The catalogue now contains 261 topic units. The detailed CSV records 439 initial prerequisite edges. The model is structurally audited but still requires subject-matter review; it is not a substitute for research chapters. M1 continues with external prerequisite analysis and conceptual verification.
+The catalogue now contains 269 topic units. The detailed CSV records 439 initial prerequisite edges. The model is structurally audited but still requires subject-matter review; it is not a substitute for research chapters. M1 continues with external prerequisite analysis and conceptual verification.
 
 ## Next work package
 
