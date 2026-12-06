@@ -2,20 +2,28 @@
 
 All material project changes are recorded here. Dates use ISO 8601 calendar dates.
 
+## 2026-12-06 — M2-FOUND-04 drafted; M2-FOUND-05 started
+
+- Added the Persian mathematics foundation chapter covering sets/functions, proof methods, combinatorics, number theory, modular arithmetic, extended Euclid, Euler/Fermat, groups, rings, finite fields, linear algebra and elliptic-curve group operations.
+- Added modular arithmetic/groups and elliptic-curve group operation Mermaid diagrams.
+- Added NIST, IETF, SECG, MIT and academic mathematics/cryptography sources.
+- Added 15 mathematical/cryptographic claims to CLAIMS_REGISTER.md.
+- Added independently checked examples for inverse 17 mod 43, toy RSA and elliptic-curve point operations over GF(17); examples are explicitly non-secure.
+- Mapped 14 B01/B02 topic IDs as DRAFTED, with independent review pending.
+- Added M2-FOUND-04 QA; mathematical/source-reference checks recorded.
+- Next work package: M2-FOUND-05 — probability, entropy, randomness and key generation.
+
 ## 2026-12-06 — M2-FOUND-03 drafted; M2-FOUND-04 started
 
-- Added the Persian computer-science foundations chapter covering data representation, binary/hex, integer formats, endianness, character encoding, serialization, data structures, Big-O, CPU/memory, operating systems, concurrency, databases and software engineering.
-- Added computer-system-stack and data-structures/Merkle Mermaid diagrams.
-- Added 14 technical/source records covering IETF encoding/serialization RFCs, Open Data Structures, OSTEP, MIT algorithms course materials, PostgreSQL, SQLite, Bitcoin transaction serialization and Linux process/thread documentation.
-- Added 12 computer-science claims to CLAIMS_REGISTER.md.
-- Marked 12 relevant L01/L02/B01 topics DRAFTED; deeper replication, hardware security, virtualization and infrastructure topics remain open.
+- Added the Persian computer-science foundations chapter and two diagrams.
+- Added 14 technical/source records covering IETF encoding/serialization RFCs, open textbooks, database references and Linux process/thread documentation.
+- Added 12 claims and mapped 12 related topics as DRAFTED.
 - Added M2-FOUND-03 QA; independent technical review pending.
-- Next work package: M2-FOUND-04 — mathematics, number theory and algebra.
 
 ## 2026-12-06 — M2-FOUND-02 drafted; M2-FOUND-03 started
 
 - Added the Persian history chapter covering classical cryptology, Kerckhoffs, Vernam/OTP, Enigma, Shannon, public-key cryptography, Cypherpunks, Chaumian eCash, DigiCash, Hashcash, b-money, Bit Gold, RPOW and Bitcoin's initial publication/genesis chronology.
-- Added chronology and digital-cash lineage Mermaid diagrams.
+- Added chronology and digital-cash lineage diagrams.
 - Added canonical/alternate source mapping to prevent mirrors and duplicate bibliographic records from being counted as independent sources.
 - Added 19 historical claim records and linked them to the chapter.
 - Marked seven A04 history topics and six related foundation topics as DRAFTED; A04.008 remains open because the chapter only contains limited Bitcoin launch/genesis context.
