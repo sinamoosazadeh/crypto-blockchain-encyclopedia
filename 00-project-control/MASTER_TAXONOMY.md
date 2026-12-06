@@ -113,6 +113,17 @@ This is the top-level classification. Granular child topics and stable IDs are d
 - K04 Compliance vocabulary: KYC, AML, sanctions and travel rule
 - K05 Research ethics, reproducibility, source quality and claim provenance
 
+## L. General computer science and systems foundations
+- L01 Programming, data structures, algorithms, serialization and software engineering
+- L02 Computer architecture, operating systems, databases, virtualization and infrastructure
+- L03 Security engineering, threat modeling, key management and vulnerability lifecycle
+
+## M. Research methods and empirical reasoning
+- M01 Scientific method, statistics, experimental design, reproducibility, systematic review and uncertainty analysis
+
+## A05. Economic foundations
+- A05 Supply/demand, incentives, game theory, mechanism design, auctions, externalities and economic modeling
+
 ## Cross-cutting dimensions
 
 Every topic must consider, where applicable:
