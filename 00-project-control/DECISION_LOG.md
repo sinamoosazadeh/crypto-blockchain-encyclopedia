@@ -50,3 +50,17 @@ Decisions are immutable historical records. A superseding decision should be add
 - **Decision:** Proposal, Draft, Specification, Implementation, Activation, Deployment and Adoption must be distinguished.
 - **Rationale:** The same label is often incorrectly used for different maturity states.
 - **Consequence:** Every evolving standard or protocol status is dated and source-backed.
+
+## DEC-0008 — Add general computing, economic and research foundations
+- **Status:** Accepted
+- **Date:** 2026-12-06
+- **Decision:** Extend the taxonomy with A05, L01, L02, L03 and M01 to cover recurring prerequisites not adequately represented in the initial 230-topic draft.
+- **Rationale:** Blockchain research depends on computer science, operating systems, databases, software engineering, security engineering, economics and research-method literacy in addition to mathematics and cryptography.
+- **Consequence:** The catalogue and coverage matrix now contain 261 topic units across 40 parent/domain groups.
+
+## DEC-0009 — Label dependency relationships as an initial pedagogical model
+- **Status:** Accepted
+- **Date:** 2026-12-06
+- **Decision:** Store topic-level prerequisite edges with dependency type, necessity and rationale, while clearly marking the current model as initial and pending subject-matter verification.
+- **Rationale:** A structurally acyclic graph is useful for learning design but does not prove that each edge is pedagogically optimal or protocol-mandatory.
+- **Consequence:** Dependency audit results must separate structural validation from expert review.
