@@ -98,7 +98,10 @@
 
 ## M2 foundation chapters
 
-- [M2-FOUND-01 — Money, payment and settlement](02-foundations/01_MONEY_PAYMENT_AND_SETTLEMENT_FA.md) (in progress)
+- [M2 Foundations index](02-foundations/README.md)
+- [M2-FOUND-01 QA report](02-foundations/M2-FOUND-01_QA.md)
+
+- [M2-FOUND-01 — Money, payment and settlement](02-foundations/01_MONEY_PAYMENT_AND_SETTLEMENT_FA.md) (DRAFTED)
 
 ## Architecture workstream
 
