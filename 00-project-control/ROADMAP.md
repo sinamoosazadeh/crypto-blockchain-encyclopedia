@@ -16,10 +16,10 @@ Statuses use the controlled vocabulary in SESSION_RESUME.md. Dates are not deliv
 
 ## M2 work packages
 
-- **M2-FOUND-01:** Money, payment, clearing and settlement — DRAFTED; source/reference and structural QA passed; independent review pending.
-- **M2-FOUND-02:** History of cryptography, electronic cash and pre-Bitcoin digital money — IN_PROGRESS.
-- **M2-FOUND-03:** Computer-science foundations.
-- **M2-FOUND-04:** Mathematics, number theory and algebra.
+- **M2-FOUND-01:** Money, payment, clearing and settlement — DRAFTED; structural/source-reference QA passed; independent review pending.
+- **M2-FOUND-02:** History of cryptography and electronic cash — DRAFTED; historical source/claim and structural QA passed; independent review pending.
+- **M2-FOUND-03:** Computer-science foundations — DRAFTED; initial source/claim and structural QA recorded; independent review pending.
+- **M2-FOUND-04:** Mathematics, discrete structures, number theory and algebra — IN_PROGRESS.
 - **M2-FOUND-05:** Probability, entropy, randomness and key generation.
 - **M2-FOUND-06:** Cryptographic goals, threat models and security notions.
 - **M2-FOUND-07:** Hash functions, MACs, KDFs and commitments.
