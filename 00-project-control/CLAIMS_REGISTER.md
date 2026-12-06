@@ -174,3 +174,14 @@ related_topics:
 - **Last checked:** 2026-12-06
 - **Limitations:** Benefits depend on harmonized data requirements and implementation across participants and infrastructures.
 - **Related topics:** A02.001, A02.004, A02.006
+
+
+### CLM-MONEY-0015
+- **Claim:** In the Bank of England's explanatory account of modern banking, commercial-bank lending can create a matching deposit at the time the loan is made; deposit creation is constrained by profitability, solvency, prudential regulation, borrower demand and the monetary-policy environment.
+- **Type:** institutional economic explanation
+- **Scope:** Modern commercial banking as explained by the Bank of England in its 2014 Quarterly Bulletin article; national operating frameworks differ.
+- **Status:** supported
+- **Sources:** SRC-MONEY-0018
+- **Last checked:** 2026-12-06
+- **Limitations:** This is not a claim that banks can create unlimited money or that every loan in every institutional structure creates deposits in the same way.
+- **Related topics:** A01.003, A01.005, A01.006
