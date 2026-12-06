@@ -1,0 +1,50 @@
+flowchart TB
+  DATA["Data collections"]
+  SEQ["Sequential structures"]
+  ASSOC["Associative structures"]
+  TREE["Tree structures"]
+  GRAPH["Graph structures"]
+  AUTH["Authenticated data structures"]
+
+  DATA --> SEQ
+  DATA --> ASSOC
+  DATA --> TREE
+  DATA --> GRAPH
+  TREE --> AUTH
+
+  ARRAY["Array / dynamic array"]
+  LIST["Linked list"]
+  STACK["Stack / Queue"]
+  SEQ --> ARRAY
+  SEQ --> LIST
+  SEQ --> STACK
+
+  MAP["Map / Hash Table"]
+  SET["Set"]
+  ASSOC --> MAP
+  ASSOC --> SET
+
+  BST["Search Tree<br/>Ordered lookup"]
+  HEAP["Heap<br/>Priority queue"]
+  TRIE["Trie<br/>Prefix lookup"]
+  TREE --> BST
+  TREE --> HEAP
+  TREE --> TRIE
+
+  ADJ["Adjacency list / matrix"]
+  DAG["Directed Acyclic Graph"]
+  GRAPH --> ADJ
+  GRAPH --> DAG
+
+  MERKLE["Merkle Tree<br/>Hash-based commitment"]
+  AUTH --> MERKLE
+  LEAF["Leaf hashes"]
+  PARENT["Parent hashes"]
+  ROOT["Merkle root"]
+  MERKLE --> LEAF
+  LEAF --> PARENT
+  PARENT --> ROOT
+
+  CAUTION["A search tree, heap, graph and Merkle tree are not interchangeable.<br/>Their invariants, operations and security properties differ."]
+  BST --- CAUTION
+  MERKLE --- CAUTION
