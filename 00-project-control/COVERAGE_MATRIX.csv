@@ -31,4 +31,4 @@ J02,V15-Privacy and security,Threat modeling and blockchain attacks,NOT_STARTED,
 J03,V16-Quantum and AI,Quantum threats and post-quantum migration,NOT_STARTED,B02;B05;B06,"NIST standards; research papers; protocol proposals",
 J04,V16-Quantum and AI,AI-assisted security and threat analysis,NOT_STARTED,J02,"Peer-reviewed AI security work; documented incidents",
 K01,V17-Governance and regulation,Protocol governance and upgrade processes,NOT_STARTED,D02,"BIP/EIP/RFC process documentation",
-K02,V17-Governance and regulation,Regulation and compliance,NOT_STARTED,A01;G01,"Primary legislation and regulator materials by jurisdiction"
+K02,V17-Governance and regulation,Regulation and compliance,NOT_STARTED,A01;G01,"Primary legislation and regulator materials by jurisdiction",
