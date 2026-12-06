@@ -46,6 +46,7 @@
 
 ### M1-TAX-03 — External prerequisites and conceptual verification: IN_PROGRESS
 - Added `01-architecture/EXTERNAL_PREREQUISITES.md` to make reader assumptions explicit.
+- Added `01-architecture/REQUEST_TRACEABILITY_MATRIX.csv` to map 21 original requirements/concept groups to catalogue IDs.
 - This document states that prior crypto, blockchain, programming, advanced mathematics, economics, AI or quantum expertise is not assumed; relevant foundations are included in the curriculum.
 - Critical prerequisite paths and the eight no-direct-prerequisite topics still require conceptual review.
 
