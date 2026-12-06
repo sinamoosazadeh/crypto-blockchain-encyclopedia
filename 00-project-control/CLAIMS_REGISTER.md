@@ -185,3 +185,217 @@ related_topics:
 - **Last checked:** 2026-12-06
 - **Limitations:** This is not a claim that banks can create unlimited money or that every loan in every institutional structure creates deposits in the same way.
 - **Related topics:** A01.003, A01.005, A01.006
+
+
+---
+
+## M2-FOUND-02 claims — History of cryptography and electronic cash
+
+### CLM-HIST-0001
+- **Claim:** Al-Kindi's surviving treatise on cryptanalysis is among the earliest known written accounts of systematic frequency analysis; this is a qualified statement about surviving documentary evidence, not an absolute claim about the first human use of the method.
+- **Type:** historical_fact
+- **Scope:** History of cryptology in surviving written sources.
+- **Status:** qualified
+- **Sources:** SRC-HIST-0013, SRC-HIST-0025
+- **Last checked:** 2026-12-06
+- **Locator:** Al-Kadi historical study on Arabic contributions and the treatise attributed to al-Kindi.
+- **Limitations:** Manuscript dating, transmission and priority claims require careful historiographical treatment.
+- **Related topics:** A04.001, B01.008, B03.006
+
+### CLM-HIST-0002
+- **Claim:** Kerckhoffs's 1883 article states six desiderata for military cryptography; one is that the system should remain secure even if the enemy knows the system, provided the key remains secret.
+- **Type:** historical_fact
+- **Scope:** Kerckhoffs's La Cryptographie militaire, January/February 1883.
+- **Status:** supported
+- **Sources:** SRC-CRYPTO-0017
+- **Last checked:** 2026-12-06
+- **Locator:** Section "Desiderata de la cryptographie militaire", especially the requirement concerning enemy knowledge of the system.
+- **Limitations:** The modern "Kerckhoffs's principle" phrase is a condensed interpretation; the original article contains six requirements in a military context.
+- **Related topics:** A04.001, B04.001
+
+### CLM-HIST-0003
+- **Claim:** Vernam's Secret Signaling System patent application was filed on 1918-09-13 and patent US 1,310,719 was issued on 1919-07-22.
+- **Type:** historical_fact
+- **Scope:** US patent record for the telegraph secret-signaling system.
+- **Status:** supported
+- **Sources:** SRC-CRYPTO-0018
+- **Last checked:** 2026-12-06
+- **Locator:** Patent bibliographic record and filing/grant dates.
+- **Limitations:** These dates describe patent events; they should not be conflated with every later definition of the one-time pad.
+- **Related topics:** A04.001, B04.002, B03.004
+
+### CLM-HIST-0004
+- **Claim:** Perfect secrecy for a one-time pad requires a key that is uniformly random, independent of the plaintext, at least as long as the message, secret and never reused.
+- **Type:** theoretical_result
+- **Scope:** Information-theoretic one-time-pad construction.
+- **Status:** supported
+- **Sources:** SRC-CRYPTO-0010, SRC-CRYPTO-0018
+- **Last checked:** 2026-12-06
+- **Locator:** Shannon's treatment of perfect secrecy; compare with the Vernam telegraph patent's system description.
+- **Limitations:** A Vernam-style combination is not automatically a perfect one-time pad unless all key-generation and use conditions hold.
+- **Related topics:** A04.001, B03.002, B03.004, B03.006, B04.002
+
+### CLM-HIST-0005
+- **Claim:** Shannon's paper "Communication Theory of Secrecy Systems" was published in 1949 and drew on earlier classified wartime work reported in 1945.
+- **Type:** historical_fact
+- **Scope:** Publication history of Shannon's secrecy-system work.
+- **Status:** supported
+- **Sources:** SRC-CRYPTO-0010
+- **Last checked:** 2026-12-06
+- **Locator:** Paper front matter and its note concerning the earlier confidential report.
+- **Limitations:** The 1945 report and 1949 publication are separate events.
+- **Related topics:** A04.001, B03.006, B04.001
+
+### CLM-HIST-0006
+- **Claim:** Official GCHQ and NSA retrospective accounts describe Ellis, Cocks and Williamson as carrying out classified work on non-secret/public-key encryption and key exchange during approximately 1969–1974, with public disclosure in 1997.
+- **Type:** historical_fact
+- **Scope:** The UK GCHQ classified public-key work as described in official institutional histories.
+- **Status:** qualified
+- **Sources:** SRC-CRYPTO-0012, SRC-CRYPTO-0014
+- **Last checked:** 2026-12-06
+- **Locator:** Official biographies and historical account entries for Ellis, Cocks and Williamson.
+- **Limitations:** These are retrospective institutional accounts of classified work. Distinguish the secret work, public disclosure and independently published academic work.
+- **Related topics:** A04.002, B05.001, B05.002
+
+### CLM-HIST-0007
+- **Claim:** Diffie and Hellman's "New Directions in Cryptography" was published in 1976 and publicly developed the ideas of public-key cryptography and key exchange.
+- **Type:** historical_fact
+- **Scope:** IEEE Transactions on Information Theory, Vol. 22, No. 6.
+- **Status:** supported
+- **Sources:** SRC-CRYPTO-0013, SRC-CRYPTO-0001
+- **Last checked:** 2026-12-06
+- **Locator:** Paper abstract and sections on public-key cryptography and key distribution.
+- **Limitations:** The paper is foundational; it is not a complete specification of modern authenticated key-agreement protocols.
+- **Related topics:** A04.002, B02.003, B05.001, B05.002
+
+### CLM-HIST-0008
+- **Claim:** RSA was documented in an MIT technical memorandum in April 1977 and published in Communications of the ACM in February 1978.
+- **Type:** historical_fact
+- **Scope:** RSA original technical memorandum and journal paper.
+- **Status:** supported
+- **Sources:** SRC-CRYPTO-0011
+- **Last checked:** 2026-12-06
+- **Locator:** MIT repository bibliographic record, author-hosted paper and DOI record.
+- **Limitations:** Do not conflate first technical memorandum circulation with journal publication; the original paper is not a modern safe-implementation guide.
+- **Related topics:** A04.002, B02.001, B02.002, B05.001, B05.009
+
+### CLM-HIST-0009
+- **Claim:** Chaum's 1982 blind-signature construction allows a signer to sign a blinded message without learning the original message, enabling a later unblinded signature to be verified under the signer's public key.
+- **Type:** technical_design
+- **Scope:** Chaum's blind-signature construction as presented in "Blind Signatures for Untraceable Payments".
+- **Status:** supported
+- **Sources:** SRC-HIST-0001
+- **Last checked:** 2026-12-06
+- **Locator:** Blind-signature protocol description and untraceable-payment discussion.
+- **Limitations:** Privacy depends on the specific construction and side-channel environment; blind signatures do not by themselves solve every double-spending or identity problem.
+- **Related topics:** A04.004, B05.003, B05.009
+
+### CLM-HIST-0010
+- **Claim:** In Chaum's online eCash model, the issuer checks the serial number of a presented digital coin against a cleared/spent list to detect a duplicate presentation.
+- **Type:** technical_design
+- **Scope:** The online digital-cash scheme described in Chaum's 1982 paper.
+- **Status:** supported
+- **Sources:** SRC-HIST-0001
+- **Last checked:** 2026-12-06
+- **Locator:** Payment/clearing procedure where the bank adds a coin identifier to a list of cleared notes and rejects a repeated identifier.
+- **Limitations:** This issuer-maintained spent list is not decentralized blockchain consensus.
+- **Related topics:** A04.004, A02.002, D01.006
+
+### CLM-HIST-0011
+- **Claim:** DigiCash and Deutsche Bank issued public statements about eCash demonstrations/pilot arrangements in 1996 and a further pilot programme in 1997; these statements document announced pilots, not evidence of mass adoption.
+- **Type:** historical_fact
+- **Scope:** DigiCash/Deutsche Bank public press releases and company communications.
+- **Status:** qualified
+- **Sources:** SRC-HIST-0008, SRC-HIST-0010
+- **Last checked:** 2026-12-06
+- **Locator:** 1996 press release; 1997-10-08 pilot release and its stated planned participants/merchant footprint.
+- **Limitations:** Corporate press releases are primary evidence of what the organizations announced, not independent security evaluation or proof that all target users became active.
+- **Related topics:** A04.004, A03.001
+
+### CLM-HIST-0012
+- **Claim:** DigiCash filed for Chapter 11 protection in November 1998, according to contemporary reporting.
+- **Type:** historical_fact
+- **Scope:** DigiCash company status reported in November 1998.
+- **Status:** qualified
+- **Sources:** SRC-HIST-0021
+- **Last checked:** 2026-12-06
+- **Locator:** WIRED article dated 1998-11-06.
+- **Limitations:** The source is contemporary secondary journalism; the company's commercial outcome must not be presented as proof that the underlying blind-signature cryptography was broken.
+- **Related topics:** A04.004, A04.009
+
+### CLM-HIST-0013
+- **Claim:** Hashcash was designed as a proof-of-work mechanism to raise the cost of abuse such as spam/denial-of-service requests; Back's detailed paper was published in 2002, while the idea is commonly dated to 1997.
+- **Type:** technical_design / historical_fact
+- **Scope:** Adam Back's Hashcash proposal and paper.
+- **Status:** supported
+- **Sources:** SRC-HIST-0002
+- **Last checked:** 2026-12-06
+- **Locator:** Original paper's date and sections describing cost-function construction and verification.
+- **Limitations:** Hashcash's anti-abuse design is not itself a decentralized cryptocurrency consensus protocol.
+- **Related topics:** A04.005, E04.001, B04.004
+
+### CLM-HIST-0014
+- **Claim:** Wei Dai's b-money proposal, dated November 1998, describes two different protocol designs: a replicated participant ledger in the first and a server-subset/bonded-server arrangement in the second.
+- **Type:** proposal_description
+- **Scope:** The original b-money proposal.
+- **Status:** supported
+- **Sources:** SRC-HIST-0003, SRC-HIST-0016
+- **Last checked:** 2026-12-06
+- **Locator:** Sections "The first protocol" and "The second protocol".
+- **Limitations:** b-money is a proposal, not evidence of a deployed production network.
+- **Related topics:** A04.006, D01.001, C02.001
+
+### CLM-HIST-0015
+- **Claim:** b-money's author explicitly identified the difficulty of agreeing on the cost of computational work as hardware capabilities changed.
+- **Type:** proposal_limitation
+- **Scope:** Appendix A of the b-money proposal.
+- **Status:** supported
+- **Sources:** SRC-HIST-0016
+- **Last checked:** 2026-12-06
+- **Locator:** Appendix A, "Cost of computation".
+- **Limitations:** This is the author's stated design concern; it should not be generalized into proof that every PoW system necessarily fails to price computation.
+- **Related topics:** A04.006, E04.001, A05.006
+
+### CLM-HIST-0016
+- **Claim:** Bit Gold's 2005 proposal combines costly proof-of-work strings, distributed timestamp services and a distributed title registry/chain of title; these components have different roles.
+- **Type:** proposal_description
+- **Scope:** Nick Szabo's Bit Gold text dated 2005-12-29.
+- **Status:** qualified
+- **Sources:** SRC-HIST-0004, SRC-HIST-0015
+- **Last checked:** 2026-12-06
+- **Locator:** Sections on challenge strings, proof-of-work, timestamping, distributed title registry and chain of title.
+- **Limitations:** The text is a proposal; the hosted PDF is a third-party mirror and its provenance must be disclosed. Do not equate its architecture automatically with Bitcoin's block-chain consensus.
+- **Related topics:** A04.006, E04.001, D01.001, B05.003
+
+### CLM-HIST-0017
+- **Claim:** RPOW was announced by Hal Finney in August 2004 as a reusable proof-of-work prototype relying on a mint/server and trusted-hardware/remote-attestation assumptions.
+- **Type:** prototype_description
+- **Scope:** RPOW announcement and contemporaneous project description.
+- **Status:** qualified
+- **Sources:** SRC-HIST-0009
+- **Last checked:** 2026-12-06
+- **Locator:** Announcement dated 2004-08-15 and description of reusable proof-of-work service.
+- **Limitations:** RPOW was a prototype with hardware trust assumptions, not an open decentralized PoW consensus network.
+- **Related topics:** A04.005, A04.006, L02.005, E04.001
+
+### CLM-HIST-0018
+- **Claim:** Satoshi Nakamoto publicly announced the Bitcoin P2P e-cash paper on 2008-10-31; the Bitcoin Core mainnet genesis block uses a timestamp corresponding to 2009-01-03.
+- **Type:** historical_fact
+- **Scope:** Original mailing-list announcement and Bitcoin Core mainnet chain parameters.
+- **Status:** supported
+- **Sources:** SRC-HIST-0005, SRC-HIST-0006, SRC-BTC-0008
+- **Last checked:** 2026-12-06
+- **Locator:** Mailing-list message header; `src/kernel/chainparams.cpp` genesis block timestamp and hash assertion.
+- **Limitations:** Whitepaper announcement and genesis block are separate events. The whitepaper is not the complete specification of current Bitcoin.
+- **Related topics:** A04.007, A04.008, E01.001
+
+### CLM-HIST-0019
+- **Claim:** The Bitcoin Whitepaper cites Hashcash and b-money as references, establishing that those documents are cited in the paper; it does not by itself prove a direct causal relationship between every feature of those proposals and Bitcoin.
+- **Type:** documentary_fact / interpretation_boundary
+- **Scope:** Bitcoin Whitepaper reference list and historical lineage.
+- **Status:** qualified
+- **Sources:** SRC-HIST-0005, SRC-HIST-0002, SRC-HIST-0016
+- **Last checked:** 2026-12-06
+- **Locator:** Whitepaper references to Hashcash and b-money.
+- **Limitations:** A citation is evidence of reference, not a complete account of technical influence or implementation reuse.
+- **Related topics:** A04.005, A04.006, A04.007
