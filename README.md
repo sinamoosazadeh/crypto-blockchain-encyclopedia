@@ -104,6 +104,8 @@
 - [M2-FOUND-02 QA report](02-foundations/M2-FOUND-02_QA.md)
 - [M2-FOUND-03 — Computer-science foundations](02-foundations/03_COMPUTER_SCIENCE_FOUNDATIONS_FA.md)
 - [M2-FOUND-03 QA report](02-foundations/M2-FOUND-03_QA.md)
+- [M2-FOUND-04 — Mathematics, number theory and algebra](02-foundations/04_MATHEMATICS_NUMBER_THEORY_AND_ALGEBRA_FA.md)
+- [M2-FOUND-04 QA report](02-foundations/M2-FOUND-04_QA.md)
 
 - [M2-FOUND-01 — Money, payment and settlement](02-foundations/01_MONEY_PAYMENT_AND_SETTLEMENT_FA.md) (DRAFTED)
 
