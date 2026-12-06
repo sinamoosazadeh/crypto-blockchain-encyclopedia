@@ -388,3 +388,186 @@ Identifiers are never reused. If a source is superseded, retain its record and u
 - **Topics:** B04.004, B05.009, J02.005, J02.006
 - **Locator:** SLH-DSA stateless hash-based signature scheme
 - **Limitations:** Signature size, computation, statefulness distinction and application interface must be evaluated for each target protocol; this is not a drop-in legacy Bitcoin script change.
+
+
+## Additional M2 foundation sources
+
+### Monetary concepts and financial-market infrastructure
+
+#### SRC-MONEY-0005 — IMF Monetary and Financial Statistics Manual and Compilation Guide, Chapter 6
+- **Title:** Monetary and Financial Statistics Manual and Compilation Guide — Chapter 6: Money, Liquidity, Credit, and Debt
+- **Organization:** International Monetary Fund
+- **URL:** https://www.imf.org/external/pubs/ft/mfsmcg/eng/pdf/mfsmcg_ch6.pdf
+- **Type / grade:** Official statistical manual / E1-E3
+- **Published:** 2016
+- **Accessed:** 2026-12-06
+- **Status:** Official manual; verify against later IMF statistical revisions before country-specific aggregate claims
+- **Topics:** A01.001–A01.007, A02.002, A02.003
+- **Locator:** Section A, basic functions of money; sections on broad money, monetary base, liquidity, issuers and holders
+- **Limitations:** Statistical framework and compilation guidance; national definitions of monetary aggregates can differ.
+
+#### SRC-MONEY-0006 — Principles for Financial Market Infrastructures (PFMI)
+- **Title:** Principles for Financial Market Infrastructures
+- **Organizations:** Committee on Payment and Settlement Systems (now CPMI), and IOSCO
+- **URL:** https://www.bis.org/cpmi/publ/d101a.pdf
+- **Type / grade:** International standards / E1
+- **Published:** 2012-04
+- **Accessed:** 2026-12-06
+- **Status:** Foundational international standard; check subsequent guidance and implementation assessments for current application
+- **Topics:** A02.002–A02.006, A01.005, I01.009
+- **Locator:** Principle 8 (Settlement finality), Principle 9 (Money settlements), Principle 17 (Operational risk), and relevant key considerations
+- **Limitations:** Applies to financial market infrastructures within its scope; it is not a universal payment law and does not directly define blockchain consensus finality.
+
+#### SRC-MONEY-0007 — What is T2?
+- **Title:** What is T2?
+- **Organization:** European Central Bank / Eurosystem
+- **URL:** https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me/html/what-is-t2.en.html
+- **Type / grade:** Official system explainer / E3
+- **Published:** 2025-07-24
+- **Accessed:** 2026-12-06
+- **Status:** Official explanatory page
+- **Topics:** A02.002, A02.003, A02.005
+- **Locator:** T2 ownership/operation; RTGS description; bank A debit and bank B credit in central-bank accounts
+- **Limitations:** High-level explainer; not the detailed TARGET service rulebook. For exact implementation and message behavior, cite the dated T2 User Handbook.
+
+#### SRC-MONEY-0008 — T2 User Handbook R2026.JUN, RTGS
+- **Title:** T2 User Handbook R2026.JUN — Real-Time Gross Settlement (RTGS)
+- **Organization:** European Central Bank / Eurosystem
+- **URL:** https://www.ecb.europa.eu/paym/target/t2/prouse/shared/pdf/uhb-r2026-jun-rtgs.pdf
+- **Type / grade:** Official operational handbook / E1-E3
+- **Version:** R2026.JUN
+- **Accessed:** 2026-12-06
+- **Status:** Versioned handbook
+- **Topics:** A02.002, A02.003, A02.005, A02.006
+- **Locator:** Introduction to RTGS; cash accounts; liquidity management; message interactions
+- **Limitations:** Operational details are version-specific and should not be generalized to all RTGS systems.
+
+### Historical electronic cash and reusable proof of work
+
+#### SRC-HIST-0007 — eCash historical record
+- **Title:** eCash — historical chronology and technical descriptions
+- **Author/organization:** David Chaum / Chaum.com
+- **URL:** https://chaum.com/ecash/
+- **Type / grade:** Author/company historical archive / E3
+- **Accessed:** 2026-12-06
+- **Status:** Historical archive maintained by the founder; some statements are retrospective/self-authored
+- **Topics:** A04.003, A04.004, I02.001
+- **Locator:** 1982 blind-signature publication; 1994 digital cash payment chronology; 1995 trial references
+- **Limitations:** Treat historical "first" claims as attributed claims unless independently corroborated; this is not a neutral peer-reviewed history.
+
+#### SRC-HIST-0008 — DigiCash and Deutsche Bank eCash press release
+- **Title:** DigiCash's Ecash to be Issued by Deutsche Bank
+- **Organization:** DigiCash bv
+- **Date:** 1996-05-07
+- **URL:** https://chaum.com/wp-content/uploads/2022/01/05-07-96-DigiCash_s-Ecash%E2%84%A2-to-be-Issued-by-Deutsche-Bank.pdf
+- **Type / grade:** Original company press release / E3
+- **Accessed:** 2026-12-06
+- **Status:** Historical primary corporate statement
+- **Topics:** A04.004, A03.001, B05.003, I02.001
+- **Locator:** Pilot project with Deutsche Bank; user software and downloadable coins; blinded serial-number envelopes; double-spend checking; company description of the system
+- **Limitations:** Company-reported product and performance claims must be attributed and not treated as independent security evaluation or proof of wide adoption.
+
+#### SRC-HIST-0009 — RPOW announcement
+- **Title:** RPOW — Reusable Proofs of Work
+- **Author:** Hal Finney
+- **Date:** 2004-08-15
+- **URL:** https://nakamotoinstitute.org/library/rpow/
+- **Original forwarded mailing-list archive:** https://www.metzdowd.com/pipermail/cryptography/2004-August/007362.html
+- **Type / grade:** Original technical announcement / E1-E3
+- **Accessed:** 2026-12-06
+- **Status:** Historical prototype announcement
+- **Topics:** A04.005, A04.006, E04.001, B05.003, L02.005
+- **Locator:** Hashcash-based server; reusable proofs; secure coprocessor/attestation approach
+- **Limitations:** RPOW relied on a trusted server and secure hardware assumptions; it was not a decentralized consensus network or Bitcoin-like blockchain.
+
+### Bitcoin protocol and wallet specifications
+
+#### SRC-BTC-0004 — BIP-141 Segregated Witness
+- **Title:** Segregated Witness (Consensus layer)
+- **Identifier:** BIP-141
+- **Authors:** Eric Lombrozo, Johnson Lau and Pieter Wuille
+- **URL:** https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki
+- **Type / grade:** Primary consensus specification / E1
+- **Assigned:** 2015-12-21
+- **Status:** Deployed (as reported by the BIP document at access)
+- **Accessed:** 2026-12-06
+- **Topics:** E05.001–E05.006, E02.003
+- **Locator:** Abstract; witness structure; witness commitment; transaction weight; backwards-compatible deployment
+- **Limitations:** BIP-141 is a consensus specification; relay policy, wallet support and service adoption require separate evidence.
+
+#### SRC-BTC-0005 — BIP-340 Schnorr signatures
+- **Title:** Schnorr Signatures for secp256k1
+- **Identifier:** BIP-340
+- **Authors:** Pieter Wuille, Jonas Nick and Tim Ruffing
+- **URL:** https://github.com/bitcoin/bips/blob/master/bip-0340.mediawiki
+- **Type / grade:** Primary cryptographic/protocol specification / E1
+- **Assigned:** 2020-01-19
+- **Status:** Deployed (per BIP repository at access)
+- **Accessed:** 2026-12-06
+- **Topics:** B05.003, B05.009, E06.001, E06.006
+- **Locator:** Signature encoding, tagged hashes, key prefixing, nonce generation and verification
+- **Limitations:** Schnorr signatures are not post-quantum; they use secp256k1 and rely on elliptic-curve discrete-log assumptions.
+
+#### SRC-BTC-0006 — BIP-341 Taproot
+- **Title:** Taproot: SegWit version 1 spending rules
+- **Identifier:** BIP-341
+- **Authors:** Pieter Wuille, Jonas Nick and Anthony Towns
+- **URL:** https://github.com/bitcoin/bips/blob/master/bip-0341.mediawiki
+- **Type / grade:** Primary consensus specification / E1
+- **Assigned:** 2020-01-19
+- **Status:** Deployed (per BIP repository at access)
+- **Accessed:** 2026-12-06
+- **Topics:** E06.002, E06.003, E06.005, E06.007, E06.008
+- **Locator:** Output type; key-path and script-path spending; Merkle branches; signature validation; security and deployment
+- **Limitations:** Taproot is a deployed consensus upgrade, not a new independent blockchain or a post-quantum signature system.
+
+#### SRC-BTC-0007 — BIP-342 Tapscript
+- **Title:** Validation of Taproot Scripts
+- **Identifier:** BIP-342
+- **Authors:** Pieter Wuille, Jonas Nick and Anthony Towns
+- **URL:** https://github.com/bitcoin/bips/blob/master/bip-0342.mediawiki
+- **Type / grade:** Primary consensus specification / E1
+- **Assigned:** 2020-01-19
+- **Status:** Deployed; requires BIP-340 and BIP-341 (per BIP document at access)
+- **Accessed:** 2026-12-06
+- **Topics:** E06.004, E06.003
+- **Locator:** Tapscript semantics and script-path validation conditions
+- **Limitations:** BIP-342 does not define the entire Taproot output/commitment mechanism; it specifies the initial scripting system under BIP-341.
+
+#### SRC-WALLET-0001 — BIP-32 Hierarchical Deterministic Wallets
+- **Title:** Hierarchical Deterministic Wallets
+- **Identifier:** BIP-32
+- **Author:** Pieter Wuille
+- **URL:** https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki
+- **Type / grade:** Wallet specification / E1
+- **Assigned:** 2012-02-11
+- **Status:** Deployed (per BIP document at access)
+- **Accessed:** 2026-12-06
+- **Topics:** I01.002, I01.003, I01.008
+- **Locator:** Master key generation, child key derivation, extended public/private keys and test vectors
+- **Limitations:** BIP-32 defines deterministic key hierarchies; it does not define every wallet backup, mnemonic or address policy.
+
+#### SRC-WALLET-0002 — BIP-39 Mnemonic code
+- **Title:** Mnemonic code for generating deterministic keys
+- **Identifier:** BIP-39
+- **Authors:** Marek Palatinus, Pavol Rusnak, Aaron Voisine and Sean Bowe
+- **URL:** https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki
+- **Type / grade:** Wallet specification / E1
+- **Assigned:** 2013-09-10
+- **Status:** Deployed in the BIP repository at access
+- **Accessed:** 2026-12-06
+- **Topics:** I01.002, I01.008
+- **Locator:** Entropy-to-mnemonic conversion, checksum, wordlists, mnemonic-to-seed PBKDF2 and test vectors
+- **Limitations:** BIP-39 is a mnemonic-to-seed convention, not a complete wallet standard; compatibility is not guaranteed by the phrase alone without passphrase and derivation-path context.
+
+#### SRC-ETH-0001 — Ethereum Whitepaper and present-day caveat
+- **Title:** Ethereum Whitepaper — A Next-Generation Smart Contract and Decentralized Application Platform
+- **Author:** Vitalik Buterin
+- **Original publication:** 2014
+- **URL:** https://ethereum.org/whitepaper/
+- **Type / grade:** Original platform whitepaper / E1
+- **Accessed:** 2026-12-06
+- **Status:** Historical primary design document, explicitly not a complete description of present-day Ethereum
+- **Topics:** A04.009, F01.001, F01.002, F02.001
+- **Locator:** Official page's warning that the 2014 paper predates launch and no longer reflects the system after more than a decade of development; original paper retained for historical context
+- **Limitations:** Use current specifications and execution/consensus documentation for present-day behavior.
