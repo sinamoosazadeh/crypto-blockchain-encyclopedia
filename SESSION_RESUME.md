@@ -27,6 +27,10 @@ At the beginning of every new session:
    - `00-project-control/ROADMAP.md`
    - `00-project-control/DECISION_LOG.md`
    - `00-project-control/PROJECT_CHARTER.md`
+   - `00-project-control/ID_POLICY.md`
+   - `00-project-control/DEPENDENCY_TYPE_POLICY.md`
+   - `01-architecture/README.md`
+   - `01-architecture/DEPENDENCY_AUDIT.md`
    - `00-project-control/RESEARCH_METHODOLOGY.md`
    - `00-project-control/SOURCE_POLICY.md`
 4. Read the latest commit on `main`; compare it with the checkpoint recorded in WORK_STATE. A newer HEAD is normal if it consists of later project work. Never reset or overwrite newer work.
@@ -93,8 +97,8 @@ As of the initial repository bootstrap:
 - Branch is `main`.
 - The repository was empty at discovery.
 - README.md was committed first.
-- The current task is to establish the project-control system and validate this bootstrap.
-- The next research milestone after bootstrap is M1: dependency-aware taxonomy and foundations planning.
+- The current task after bootstrap is dependency-aware taxonomy refinement.
+- M0 is complete. M1-TAX-01 and the initial model for M1-TAX-02 are complete with documented limitations. M1 overall remains in progress.
 - No other repository is authorized for inspection.
 
 **Next exact step:** read `00-project-control/NEXT_ACTION.md` and proceed from its current instruction.
