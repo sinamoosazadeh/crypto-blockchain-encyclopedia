@@ -103,6 +103,7 @@
 - [Domain boundaries and category-error guardrails](01-architecture/DOMAIN_BOUNDARIES.md)
 - [High-level dependency graph](01-architecture/DEPENDENCY_MAP.mmd)
 - [Prerequisite-aware research sequence](01-architecture/RESEARCH_SEQUENCE.md)
+- [M1-TAX-01 validation report](01-architecture/M1-TAX-01_QA.md)
 
 ## زبان و استاندارد نگارش
 
