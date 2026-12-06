@@ -1,0 +1,14 @@
+flowchart LR
+  P["Payer / customer"] --> I["Payment instruction"]
+  I --> A["Authentication & authorization"]
+  A --> V["Validation / risk controls"]
+  V --> R["Acceptance, rejection or queue"]
+  R --> M["Message routing"]
+  M --> C["Clearing / matching"]
+  C --> N["Gross obligation or net position"]
+  N --> S["Settlement in settlement asset"]
+  S --> L["Ledger updates"]
+  L --> Q["Reconciliation and reporting"]
+  Q --> B["Beneficiary / payee"]
+  A -. "not the same as settlement" .-> X["Approval / reservation"]
+  X -. "may precede settlement" .-> B
