@@ -1226,3 +1226,141 @@ Do not sum canonical and alternate records as independent sources in source coun
 - **Topics:** L01.007, L02.002
 - **Locator:** POSIX threads creation and start-routine semantics
 - **Limitations:** POSIX/Linux threading documentation; concurrency fundamentals must be separated from platform-specific APIs.
+
+
+## M2-FOUND-04 — Mathematics, number theory and algebra sources
+
+#### SRC-MATH-0001 — Mathematics for Computer Science
+- **Title:** Mathematics for Computer Science
+- **Authors:** Eric Lehman, F. Thomson Leighton and Albert R. Meyer
+- **Organization:** MIT OpenCourseWare / MIT course 6.042J
+- **URL:** https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/
+- **Type / grade:** University course materials / E3
+- **Accessed:** 2026-12-06
+- **Status:** Archived course edition
+- **Topics:** B01.001, B01.002, B01.004, B01.008
+- **Locator:** Logic, proofs, induction, sets, relations, functions, counting, graphs and discrete probability
+- **Limitations:** Course edition is historical; cite exact lecture/notes and do not treat it as a cryptographic standard.
+
+#### SRC-MATH-0002 — OpenStax Precalculus / Algebra foundations
+- **Title:** Precalculus
+- **Organization:** OpenStax, Rice University
+- **URL:** https://openstax.org/details/books/precalculus-2e
+- **Type / grade:** Open educational textbook / E3
+- **Accessed:** 2026-12-06
+- **Status:** Published textbook
+- **Topics:** B01.006, B01.009
+- **Locator:** Algebraic expressions, exponents, logarithms, functions and introductory trigonometric foundations
+- **Limitations:** Use for foundational mathematics; cryptographic algebra and finite fields require specialized sources.
+
+#### SRC-MATH-0003 — Open Data Structures: Mathematical and algorithmic foundations
+- **Title:** Open Data Structures: An Introduction
+- **Author:** Pat Morin
+- **URL:** https://opendatastructures.org/
+- **Type / grade:** Open academic textbook / E2-E3
+- **Accessed:** 2026-12-06
+- **Status:** Public textbook
+- **Topics:** B01.003, B01.005, L01.002, L01.005
+- **Locator:** Graphs, trees, algorithm analysis and complexity
+- **Limitations:** The text is a data-structures reference, not a number-theory or cryptographic security standard.
+
+#### SRC-MATH-0004 — Recommendations for Discrete Logarithm-Based Cryptography: Elliptic Curve Domain Parameters
+- **Title:** Recommendations for Discrete Logarithm-Based Cryptography: Elliptic Curve Domain Parameters
+- **Organization:** NIST
+- **Identifier:** NIST SP 800-186
+- **URL:** https://csrc.nist.gov/pubs/sp/800/186/final
+- **Published:** 2023-02
+- **Type / grade:** Federal cryptographic guidance / E1
+- **Accessed:** 2026-12-06
+- **Status:** Final
+- **Topics:** B02.003, B02.004, B02.005, B02.006, B05.002, B05.003
+- **Locator:** Finite fields, elliptic-curve domain parameters and approved curve definitions
+- **Limitations:** NIST parameter recommendations are not the same as Bitcoin's secp256k1 domain parameters; specify the curve and protocol context.
+
+#### SRC-MATH-0005 — Digital Signature Standard
+- **Title:** Digital Signature Standard (DSS)
+- **Organization:** NIST
+- **Identifier:** FIPS PUB 186-5
+- **URL:** https://csrc.nist.gov/pubs/fips/186-5/final
+- **Published:** 2023-02-03
+- **Type / grade:** Federal cryptographic standard / E1
+- **Accessed:** 2026-12-06
+- **Status:** Final
+- **Topics:** B02.003, B02.005, B05.003, B05.009
+- **Locator:** Digital signature algorithms and domain/parameter requirements
+- **Limitations:** FIPS 186-5 does not define Bitcoin's Schnorr scheme; do not treat NIST-approved curves or signatures as automatically interchangeable with Bitcoin consensus rules.
+
+#### SRC-MATH-0006 — PKCS #1: RSA Cryptography Specifications Version 2.2
+- **Title:** PKCS #1: RSA Cryptography Specifications Version 2.2
+- **Organization:** IETF
+- **Identifier:** RFC 8017
+- **URL:** https://www.rfc-editor.org/rfc/rfc8017
+- **Published:** 2016-11
+- **Type / grade:** Standards-track RFC / E1
+- **Accessed:** 2026-12-06
+- **Status:** Published RFC
+- **Topics:** B02.001, B02.002, B02.006, B05.001, B05.003
+- **Locator:** RSA primitives, key representations, OAEP encryption scheme and PSS signature scheme
+- **Limitations:** RSA's mathematical construction and standardized encodings are distinct from a general proof that every RSA deployment is secure.
+
+#### SRC-MATH-0007 — Elliptic Curves for Security
+- **Title:** Elliptic Curves for Security
+- **Organization:** IETF
+- **Identifier:** RFC 6090
+- **URL:** https://www.rfc-editor.org/rfc/rfc6090
+- **Published:** 2011-02
+- **Type / grade:** Informational RFC / E3
+- **Accessed:** 2026-12-06
+- **Status:** Published informational RFC
+- **Topics:** B02.003, B02.004, B02.005, B02.006, B05.002, B05.003
+- **Locator:** Elliptic-curve groups, point operations and discrete-log-based cryptographic mechanisms
+- **Limitations:** Informational guidance; exact algorithm and domain parameters are defined by the relevant standard/protocol.
+
+#### SRC-MATH-0008 — Elliptic Curve Cryptography
+- **Title:** Elliptic Curve Cryptography
+- **Organization:** Standards for Efficient Cryptography Group (SECG)
+- **Identifier:** SEC 1, Version 2.0
+- **URL:** https://www.secg.org/sec1-v2.pdf
+- **Published:** 2009-05-21
+- **Type / grade:** Industry cryptographic standard / E1
+- **Accessed:** 2026-12-06
+- **Status:** Published standard
+- **Topics:** B02.003, B02.005, B02.006, B05.002, B05.003
+- **Locator:** Elliptic-curve domain parameters, point arithmetic, key generation, ECDH and ECDSA
+- **Limitations:** SEC 1 defines mechanisms and conventions; implementations must still validate curve points, encodings and protocol-specific requirements.
+
+#### SRC-MATH-0009 — Handbook of Applied Cryptography
+- **Title:** Handbook of Applied Cryptography
+- **Authors:** Alfred J. Menezes, Paul C. van Oorschot and Scott A. Vanstone
+- **URL:** https://cacr.uwaterloo.ca/hac/
+- **Type / grade:** Foundational academic reference / E2
+- **Accessed:** 2026-12-06
+- **Status:** Public author-hosted textbook; edition is dated and should be used with current standards
+- **Topics:** B02.001–B02.006, B04.004, B05.001–B05.008
+- **Locator:** Number theory, finite groups, finite fields, public-key cryptography and elliptic-curve cryptography
+- **Limitations:** Excellent mathematical foundation but predates modern standards and post-quantum developments; pair with current standards.
+
+#### SRC-MATH-0010 — Linear Algebra
+- **Title:** Introduction to Linear Algebra / MIT OpenCourseWare 18.06
+- **Author/Instructor:** Gilbert Strang
+- **Organization:** MIT OpenCourseWare
+- **URL:** https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/
+- **Type / grade:** University course materials / E3
+- **Accessed:** 2026-12-06
+- **Status:** Archived course edition
+- **Topics:** B01.007, B01.009
+- **Locator:** Vectors, matrices, linear transformations, eigenvalues and vector spaces
+- **Limitations:** Archived edition; use as a teaching reference, not as evidence for cryptographic protocol rules.
+
+#### SRC-MATH-0011 — Montgomery Curves and the Montgomery Ladder
+- **Title:** Elliptic Curves and the Montgomery Ladder
+- **Organization:** IETF
+- **Identifier:** RFC 7748
+- **URL:** https://www.rfc-editor.org/rfc/rfc7748
+- **Published:** 2016-01
+- **Type / grade:** Standards-track RFC / E1
+- **Accessed:** 2026-12-06
+- **Status:** Published RFC
+- **Topics:** B02.005, B02.006, B05.002
+- **Locator:** X25519 and X448, scalar multiplication and Montgomery ladder
+- **Limitations:** Defines specific ECDH functions; it is not a generic description of all elliptic-curve systems or Bitcoin's secp256k1.
