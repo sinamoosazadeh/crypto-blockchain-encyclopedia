@@ -1,4 +1,11 @@
 flowchart TD
+  CS["Computer science & programming<br/>L01"]
+  OS["Operating systems & computer architecture<br/>L02"]
+  DB["Databases & storage systems<br/>L02"]
+  ECON["Economic theory & game theory<br/>A05"]
+  STATS["Statistics & measurement<br/>M01"]
+  METHOD["Scientific method & evidence appraisal<br/>M01"]
+  SECENG["Security engineering foundations<br/>L03"]
   MNY["Money & payment systems<br/>A01–A03"]
   HIST["Digital cash & crypto history<br/>A04"]
   MATH["Discrete math & number theory<br/>B01–B02"]
@@ -84,3 +91,21 @@ flowchart TD
   SEC --> GOV
   CONS --> GOV
   MARKETS --> GOV
+
+  CS --> NET
+  CS --> DIST
+  CS --> LEDGER
+  OS --> NET
+  OS --> WALLET
+  DB --> LEDGER
+  ECON --> MNY
+  ECON --> CONS
+  ECON --> MARKETS
+  ECON --> GOV
+  STATS --> SEC
+  STATS --> AI
+  METHOD --> SEC
+  METHOD --> PQC
+  SECENG --> SEC
+  SECENG --> WALLET
+  MATH --> STATS
