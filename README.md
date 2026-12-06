@@ -96,6 +96,14 @@
 - [رجیستر ادعاها](00-project-control/CLAIMS_REGISTER.md)
 - [تاریخچهٔ تغییرات](00-project-control/CHANGELOG.md)
 
+## Architecture workstream
+
+- [Architecture workstream index](01-architecture/README.md)
+- [230-topic catalogue](01-architecture/TOPIC_CATALOGUE.md)
+- [Domain boundaries and category-error guardrails](01-architecture/DOMAIN_BOUNDARIES.md)
+- [High-level dependency graph](01-architecture/DEPENDENCY_MAP.mmd)
+- [Prerequisite-aware research sequence](01-architecture/RESEARCH_SEQUENCE.md)
+
 ## زبان و استاندارد نگارش
 
 زبان توضیحات فارسی معیار است. در نخستین کاربرد، اصطلاح canonical انگلیسی و مخفف آن حفظ می‌شود. نام استانداردها، الگوریتم‌ها، توابع، فیلدها، opcodeها، ساختارهای داده و شناسه‌های پروتکل نباید به شکلی ترجمه شوند که معنای فنی تغییر کند.
