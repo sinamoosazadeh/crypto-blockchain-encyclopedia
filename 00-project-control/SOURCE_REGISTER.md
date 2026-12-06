@@ -889,3 +889,113 @@ Identifiers are never reused. If a source is superseded, retain its record and u
 - **Topics:** A04.007, A04.008, E01.001, E04.001
 - **Locator:** Message header and summary of P2P double-spend prevention, no mint/trusted party, pseudonymity and Hashcash-style proof of work
 - **Limitations:** The announcement is not a full technical specification; cite the whitepaper and later BIPs/implementation documents for rules and current system behavior.
+
+
+#### SRC-HIST-0018 — The Crypto Anarchist Manifesto
+- **Title:** The Crypto Anarchist Manifesto
+- **Author:** Timothy C. May
+- **Original writing/distribution:** Written around mid-1988; read at a Cypherpunks founding meeting in September 1992; mailing-list version dated 1992-11-22
+- **URL:** https://21ideas.org/en/crypto-anarchist-manifesto/
+- **Text copy:** https://www.paralelnipolis.cz/wp-content/uploads/2022/06/The-Crypto-Anarchist-Manifesto.pdf
+- **Type / grade:** Original manifesto reproduced in a later archive / E3
+- **Accessed:** 2026-12-06
+- **Status:** Historical primary text with later electronic circulation
+- **Topics:** A04.003, A04.009
+- **Locator:** Author's note describing original writing/distribution and subsequent November 1992 mailing-list circulation
+- **Limitations:** The 1988 composition date, September 1992 reading and November 1992 posting are different events. Do not treat the later archive date as the date the manifesto was first written.
+
+#### SRC-HIST-0019 — A Cypherpunk's Manifesto
+- **Title:** A Cypherpunk's Manifesto
+- **Author:** Eric Hughes
+- **Date:** 1993-03-09
+- **URL:** https://cypherpunks.to/
+- **PDF copy:** https://cypherpunktools.com/cypherpunks-manifesto.pdf
+- **Type / grade:** Original movement text / E3
+- **Accessed:** 2026-12-06
+- **Status:** Historical primary text
+- **Topics:** A04.003, A04.009, I02.001
+- **Locator:** Privacy, anonymous transaction systems, cryptography and the movement's emphasis on writing/publishing code
+- **Limitations:** A manifesto is ideological context; it is not a technical protocol or empirical statement about every participant/project.
+
+#### SRC-HIST-0020 — The Pyry Forest Meeting
+- **Title:** The Pyry Forest Meeting
+- **Organization:** UK Government Communications Headquarters (GCHQ)
+- **Published:** 2020-07-21
+- **URL:** https://www.gchq.gov.uk/information/the-pyry-forest-meeting
+- **PDF:** https://www.gchq.gov.uk/sites/default/files/pdfs/publication/the-pyry-forest-meeting.pdf
+- **Type / grade:** Official historical account / E3
+- **Accessed:** 2026-12-06
+- **Status:** Official institutional retrospective
+- **Topics:** A04.001, A04.002, L02.001, L01.005
+- **Locator:** Polish, French and British meeting on 1939-07-25/26; Polish bomba; knowledge transfer to British/French cryptanalysts; later British Bombe work
+- **Limitations:** Use alongside Polish and independent historical scholarship to preserve attribution and technical chronology; an institutional page is not the whole Enigma history.
+
+#### SRC-HIST-0021 — DigiCash files for bankruptcy
+- **Title:** DigiCash Outta Cash
+- **Organization:** WIRED
+- **Published:** 1998-11-06
+- **URL:** https://www.wired.com/1998/11/digicash-outta-cash/
+- **Type / grade:** Contemporary journalism / E4
+- **Accessed:** 2026-12-06
+- **Status:** Contemporary secondary report
+- **Topics:** A04.004, A04.009
+- **Locator:** Report that DigiCash filed for Chapter 11 protection in November 1998; article identifies consumer adoption and payment preferences as reported factors
+- **Limitations:** Attribute the reported explanation to the article; do not reduce DigiCash's outcome to one cause without broader business/market evidence.
+
+#### SRC-HIST-0022 — Enigma decryption and Polish cryptanalysis
+- **Title:** Enigma decryption
+- **Organization:** Polish Intelligence Agency (Agencja Wywiadu)
+- **URL:** https://aw.gov.pl/en/history/enigma-decryption/183,Enigma-decryption.html
+- **Type / grade:** Official Polish institutional historical account / E3
+- **Accessed:** 2026-12-06
+- **Status:** Institutional retrospective
+- **Topics:** A04.001, L01.005, L02.001
+- **Locator:** Enigma rotor-machine operation; 1930s Polish analysis; cyclometer and 1938 bomba; Zygalski sheets
+- **Limitations:** Read as an institutional overview and triangulate with other national archives and scholarship.
+
+#### SRC-HIST-0023 — Who First Cracked the ENIGMA Cipher?
+- **Title:** Who First Cracked the ENIGMA Cipher?
+- **Organization:** Central Intelligence Agency (CIA)
+- **URL:** https://www.cia.gov/stories/story/who-first-cracked-the-enigma-cipher
+- **Type / grade:** Official historical explainer / E3
+- **Accessed:** 2026-12-06
+- **Status:** Official institutional historical account
+- **Topics:** A04.001, L01.005, L02.001
+- **Locator:** Polish mathematicians' work from 1932, replica machine, July 1939 transfer and the role of Polish methods in later Allied effort
+- **Limitations:** A short institutional explainer; do not use as a complete wartime chronology.
+
+#### SRC-HIST-0024 — A history of breaking Enigma
+- **Title:** A history of breaking Enigma
+- **Organization:** The British Bombe project
+- **URL:** https://bombe.ww2.design/history
+- **Type / grade:** Curated historical/technical reconstruction with source notes / E3-E4
+- **Accessed:** 2026-12-06
+- **Status:** Research/educational project; source notes should be followed to original institutional and academic records
+- **Topics:** A04.001, L01.005, L02.001
+- **Locator:** Timeline of Polish Cipher Bureau work, intelligence transfer and later British Bombe development
+- **Limitations:** Curated secondary resource; cite underlying primary/institutional references for high-impact dates.
+
+#### SRC-HIST-0025 — Origins of Cryptology: The Arab Contributions
+- **Title:** Origins of Cryptology: The Arab Contributions
+- **Author:** Ibrahim A. Al-Kadi
+- **Publication:** Cryptologia, Vol. 16, Issue 2, pp. 97–126
+- **DOI:** https://doi.org/10.1080/0161-119291866801
+- **Type / grade:** Peer-reviewed historical research / E2
+- **Published:** 1992
+- **Accessed:** 2026-12-06
+- **Status:** Published historical study
+- **Topics:** A04.001, B01.008, B03.006
+- **Locator:** Arabic cryptologic manuscripts, al-Kindi's cryptanalysis treatise and frequency-analysis history
+- **Limitations:** Specific manuscript dating and priority statements should be read against manuscript evidence and later historiography; prefer "earliest known surviving written account" over an absolute invention claim.
+
+#### SRC-HIST-0026 — Enigma cipher machine
+- **Title:** Enigma cipher machine
+- **Organization:** Australian Signals Directorate
+- **URL:** https://www.asd.gov.au/about/history/asd-stories/2022-04-01-enigma-cipher-machine
+- **Published:** 2022-04-01
+- **Type / grade:** Government cryptologic history / E3
+- **Accessed:** 2026-12-06
+- **Status:** Official institutional explainer
+- **Topics:** A04.001, L01.005, L02.001
+- **Locator:** Rotor/plugboard operation, Polish Bomba 1938 and British Turing-Welchman Bombe
+- **Limitations:** Concise overview; use the Pyry Forest and Polish Cipher Bureau sources for more detailed attribution.
