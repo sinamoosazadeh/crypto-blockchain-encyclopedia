@@ -1,0 +1,32 @@
+flowchart TD
+  A["Classical cryptology<br/>Substitution, transposition, cryptanalysis"]
+  B["1883 — Kerckhoffs<br/>Published military cryptography principles"]
+  C["1917–1919 — Vernam system<br/>Telegraph cipher patent and key tape"]
+  D["1930s — Polish Enigma cryptanalysis<br/>Bomba and Zygalski methods"]
+  E["1939 — Pyry meeting<br/>Polish knowledge transferred to Allied partners"]
+  F["1945 / 1949 — Shannon<br/>Classified report; public information-theoretic paper"]
+  G["1969–1974 — GCHQ work<br/>Ellis, Cocks and Williamson (classified at the time)"]
+  H["1976 — Diffie–Hellman<br/>Public-key cryptography and key agreement published"]
+  I["1977 / 1978 — RSA<br/>MIT technical memo; journal publication"]
+  J["1982 — Chaum<br/>Blind signatures for untraceable payments"]
+  K["1988–1993 — Cypherpunk texts<br/>Privacy, code and cryptographic tools"]
+  L["1994–1997 — eCash / DigiCash<br/>Electronic cash implementations and bank pilots"]
+  M["1997 / 2002 — Hashcash<br/>Anti-abuse PoW idea; later paper"]
+  N["1998 — b-money<br/>Two digital-money protocol proposals"]
+  O["2004 — RPOW<br/>Reusable PoW prototype with trusted hardware"]
+  P["2005 — Bit Gold<br/>PoW, timestamping and title-registry proposal"]
+  Q["2008-10-31 — Bitcoin Whitepaper<br/>Public announcement"]
+  R["2009-01-03 — Bitcoin Genesis Block<br/>Mainnet chain history begins"]
+
+  A --> B --> C --> D --> E --> F
+  F --> G --> H --> I --> J
+  J --> K --> L
+  K --> M
+  M --> N --> O --> P --> Q --> R
+
+  classDef historical fill:#eaf2ff,stroke:#4269a6,color:#152b4d;
+  classDef proposal fill:#fff4df,stroke:#b47a18,color:#4b3100;
+  classDef deployment fill:#e8f6ec,stroke:#3d8b57,color:#143b20;
+  class A,B,C,D,E,F,G,H,I,J,K historical;
+  class M,N,O,P proposal;
+  class L,Q,R deployment;
