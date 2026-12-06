@@ -4,9 +4,9 @@ Statuses use the controlled vocabulary in SESSION_RESUME.md. Dates are not deliv
 
 | Milestone | Name | Status | Exit evidence |
 |---|---|---|---|
-| M0 | Repository foundation and continuity | COMPLETE | Control documents, recovery protocol and BOOTSTRAP_QA.md |
-| M1 | Taxonomy and prerequisite architecture | IN_PROGRESS | Stable topic IDs, domain boundaries, dependency map, refined coverage matrix and QA report |
-| M2 | Foundations, history, mathematics, cryptography, distributed systems | NOT_STARTED | Reviewed foundational chapters and source maps |
+| M0 | Repository foundation and continuity | COMPLETE | Control documents, recovery protocol and bootstrap QA |
+| M1 | Taxonomy and prerequisite architecture | IN_PROGRESS | 261-topic catalogue, explicit external prerequisites, reviewed dependency model, gap analysis and M1 QA |
+| M2 | Foundations, history, mathematics, cryptography, distributed systems | NOT_STARTED | Source-backed foundational research chapters and claim/source records |
 | M3 | Blockchain and protocol architecture | NOT_STARTED | Architecture models and comparison atlas |
 | M4 | Bitcoin, mining, SegWit, Taproot, Lightning | NOT_STARTED | Version-aware technical chapters and implementation references |
 | M5 | Other networks, smart contracts, tokens, scaling | NOT_STARTED | Cross-ecosystem coverage and trade-off analyses |
