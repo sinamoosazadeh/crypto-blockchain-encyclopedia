@@ -1,0 +1,86 @@
+flowchart TD
+  MNY["Money & payment systems<br/>A01–A03"]
+  HIST["Digital cash & crypto history<br/>A04"]
+  MATH["Discrete math & number theory<br/>B01–B02"]
+  ENT["Probability & entropy<br/>B03"]
+  CRYPTO["Cryptographic primitives<br/>B04–B05"]
+  NET["Computer networks & P2P<br/>C01"]
+  DIST["Distributed systems & fault models<br/>C02"]
+  LEDGER["Ledger & state models<br/>D01"]
+  CONS["Consensus & chain selection<br/>D02"]
+  LAYERS["Layered / modular architecture<br/>D03"]
+  BTC["Bitcoin protocol foundations<br/>E01"]
+  UTXO["Transactions, UTXO & Script<br/>E02–E03"]
+  MINING["PoW & mining<br/>E04"]
+  SEG["SegWit<br/>E05"]
+  TAP["Schnorr, Taproot & Tapscript<br/>E06"]
+  LN["Lightning Network<br/>E07"]
+  CHAINS["Other chain architectures<br/>F01"]
+  CONTRACT["Smart contracts & VMs<br/>F02"]
+  ASSETS["Tokens & asset models<br/>G01"]
+  MARKETS["Markets & DeFi<br/>G02–G03"]
+  SCALE["Rollups, sidechains & scaling<br/>H01"]
+  INTEROP["Swaps, bridges & cross-chain<br/>H02"]
+  WALLET["Wallets, keys & custody<br/>I01"]
+  PRIV["Privacy & chain analysis<br/>I02"]
+  SEC["Threat modeling & security<br/>J01"]
+  PQC["Quantum & post-quantum security<br/>J02"]
+  AI["AI-assisted security<br/>J03"]
+  GOV["Governance & regulation<br/>K01–K02"]
+
+  MNY --> HIST
+  HIST --> CRYPTO
+  MATH --> CRYPTO
+  ENT --> CRYPTO
+  NET --> DIST
+  CRYPTO --> DIST
+  DIST --> LEDGER
+  CRYPTO --> LEDGER
+  LEDGER --> CONS
+  DIST --> CONS
+  LEDGER --> LAYERS
+  CONS --> LAYERS
+  HIST --> BTC
+  CRYPTO --> BTC
+  NET --> BTC
+  DIST --> BTC
+  BTC --> UTXO
+  CONS --> MINING
+  BTC --> MINING
+  UTXO --> SEG
+  CRYPTO --> SEG
+  SEG --> TAP
+  UTXO --> TAP
+  SEG --> LN
+  UTXO --> LN
+  TAP --> LN
+  LEDGER --> CHAINS
+  CONS --> CHAINS
+  CHAINS --> CONTRACT
+  CRYPTO --> CONTRACT
+  CONTRACT --> ASSETS
+  LEDGER --> ASSETS
+  ASSETS --> MARKETS
+  CONTRACT --> MARKETS
+  LAYERS --> SCALE
+  CONTRACT --> SCALE
+  CRYPTO --> INTEROP
+  LAYERS --> INTEROP
+  WALLET --> INTEROP
+  CRYPTO --> WALLET
+  BTC --> WALLET
+  CHAINS --> WALLET
+  LEDGER --> PRIV
+  NET --> PRIV
+  CRYPTO --> SEC
+  DIST --> SEC
+  CONS --> SEC
+  WALLET --> SEC
+  CONTRACT --> SEC
+  INTEROP --> SEC
+  MATH --> PQC
+  CRYPTO --> PQC
+  SEC --> AI
+  SEC --> GOV
+  CONS --> GOV
+  MARKETS --> GOV
