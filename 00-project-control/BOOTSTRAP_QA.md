@@ -1,6 +1,7 @@
-# Bootstrap QA Report
+# Bootstrap QA Report — Historical M0 Snapshot
 
 **Date:** 2026-12-06  
+**Snapshot note:** This report validates the original M0 bootstrap state. The coverage matrix has since been expanded from 33 parent-level records to 261 granular topic rows; consult the current WORK_STATE.md and DEPENDENCY_AUDIT.md for current coverage.  
 **Repository:** `sinamoosazadeh/crypto-blockchain-encyclopedia`  
 **Branch:** `main`  
 **Scope:** M0 repository foundation and session-continuity system
