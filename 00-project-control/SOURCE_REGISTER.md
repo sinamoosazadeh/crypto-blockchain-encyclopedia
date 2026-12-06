@@ -397,7 +397,7 @@ Identifiers are never reused. If a source is superseded, retain its record and u
 #### SRC-MONEY-0005 — IMF Monetary and Financial Statistics Manual and Compilation Guide, Chapter 6
 - **Title:** Monetary and Financial Statistics Manual and Compilation Guide — Chapter 6: Money, Liquidity, Credit, and Debt
 - **Organization:** International Monetary Fund
-- **URL:** https://www.imf.org/external/pubs/ft/mfsmcg/eng/pdf/mfsmcg_ch6.pdf
+- **URL:** https://www.elibrary.imf.org/display/book/9781513579191/ch06.xml
 - **Type / grade:** Official statistical manual / E1-E3
 - **Published:** 2016
 - **Accessed:** 2026-12-06
