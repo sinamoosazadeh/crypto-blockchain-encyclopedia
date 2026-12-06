@@ -692,3 +692,60 @@ Identifiers are never reused. If a source is superseded, retain its record and u
 - **Topics:** A01.003, A01.005, A01.006, A02.002
 - **Locator:** Commercial-bank lending and simultaneous deposit creation; limits on money creation; deposit destruction through loan repayment; interaction with monetary policy
 - **Limitations:** The paper describes modern banking mechanisms with a UK/Bank of England framing. The operational details and regulatory constraints differ across countries.
+
+
+### Additional history-of-cryptography sources
+
+#### SRC-CRYPTO-0010 — Communication Theory of Secrecy Systems
+- **Title:** Communication Theory of Secrecy Systems
+- **Author:** Claude E. Shannon
+- **Publication:** Bell System Technical Journal, Vol. 28, Issue 4, pp. 656–715
+- **Publication date:** 1949-10
+- **DOI:** https://doi.org/10.1002/j.1538-7305.1949.tb00928.x
+- **Publisher page:** https://onlinelibrary.wiley.com/doi/10.1002/j.1538-7305.1949.tb00928.x
+- **Type / grade:** Foundational peer-reviewed paper / E2
+- **Accessed:** 2026-12-06
+- **Status:** Historical primary research; paper notes that material originally appeared in a confidential 1945 report later declassified
+- **Topics:** A04.001, B04.001, B03.006, B04.004
+- **Locator:** Introduction and mathematical treatment of secrecy systems, perfect secrecy and information-theoretic properties
+- **Limitations:** Shannon's 1949 paper is a theoretical foundation, not a practical protocol specification or a complete history of cryptography.
+
+#### SRC-CRYPTO-0011 — RSA: A Method for Obtaining Digital Signatures and Public-Key Cryptosystems
+- **Title:** A Method for Obtaining Digital Signatures and Public-Key Cryptosystems
+- **Authors:** Ronald L. Rivest, Adi Shamir and Leonard M. Adleman
+- **Technical report:** MIT-LCS-TM-082, issued 1977-04
+- **Journal publication:** Communications of the ACM, Vol. 21, No. 2, pp. 120–126, 1978-02
+- **MIT repository record:** https://dspace.mit.edu/entities/publication/a2e09fea-6f05-48a5-9ce9-5073dfcde567
+- **Author-hosted paper:** https://people.csail.mit.edu/rivest/pubs/RSA78.pdf
+- **DOI:** https://doi.org/10.1145/359340.359342
+- **Type / grade:** Original public-key cryptography paper / E2
+- **Accessed:** 2026-12-06
+- **Status:** Historical primary research
+- **Topics:** A04.002, B02.001, B02.002, B05.001, B05.003, B05.009
+- **Locator:** Public-key cryptosystem definition; trapdoor one-way functions; RSA construction; signature and encryption discussion
+- **Limitations:** RSA's historical role must not obscure the separate conceptual roles of encryption, key agreement and signatures. The original paper is not a modern safe-parameter or implementation guide.
+
+#### SRC-CRYPTO-0012 — GCHQ historical account of James Ellis
+- **Title:** James Ellis
+- **Organization:** UK Government Communications Headquarters (GCHQ)
+- **URL:** https://www.gchq.gov.uk/person/james-ellis
+- **Type / grade:** Official institutional historical account / E3
+- **Accessed:** 2026-12-06
+- **Status:** Official retrospective account of previously classified work
+- **Topics:** A04.001, A04.002, B05.001, B05.002
+- **Locator:** GCHQ account of Ellis's non-secret encryption idea, work with Clifford Cocks and Malcolm Williamson, and the later public release of the discovery
+- **Limitations:** Attribute chronology and priority statements to GCHQ. Distinguish classified institutional work from public academic publication and independent development by Diffie and Hellman.
+
+#### SRC-CRYPTO-0013 — New Directions in Cryptography (publisher/society record)
+- **Title:** New Directions in Cryptography
+- **Authors:** Whitfield Diffie and Martin E. Hellman
+- **Publication:** IEEE Transactions on Information Theory, Vol. 22, No. 6, pp. 644–654
+- **Published:** 1976-11
+- **DOI:** https://doi.org/10.1109/TIT.1976.1055638
+- **IEEE Information Theory Society page:** https://www.itsoc.org/publications/papers/new-directions-in-cryptography
+- **Type / grade:** Foundational peer-reviewed paper / E2
+- **Accessed:** 2026-12-06
+- **Status:** Historical primary research
+- **Topics:** A04.002, B02.003, B05.001, B05.002
+- **Locator:** Public-key cryptography, public-key distribution and key-exchange problem
+- **Limitations:** The paper is foundational but does not itself constitute the complete deployed protocols used today; modern implementations require later specifications and security proofs.
