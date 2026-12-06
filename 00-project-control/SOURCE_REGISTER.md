@@ -999,3 +999,43 @@ Identifiers are never reused. If a source is superseded, retain its record and u
 - **Topics:** A04.001, L01.005, L02.001
 - **Locator:** Rotor/plugboard operation, Polish Bomba 1938 and British Turing-Welchman Bombe
 - **Limitations:** Concise overview; use the Pyry Forest and Polish Cipher Bureau sources for more detailed attribution.
+
+
+#### SRC-CRYPTO-0017 — La Cryptographie militaire
+- **Title:** La Cryptographie militaire, ou des chiffres usités en temps de guerre
+- **Author:** Auguste Kerckhoffs
+- **Publication:** Journal des sciences militaires, Vol. IX, two parts in January and February 1883; book-form extract issued Paris, L. Baudoin, 1883
+- **Bibliographic record:** https://catalogue.bnf.fr/ark:/12148/cb306784497
+- **Digitized original text (both parts):** https://www.petitcolas.net/kerckhoffs/
+- **Type / grade:** Original historical treatise and national-library catalogue record / E1-E3
+- **Accessed:** 2026-12-06
+- **Status:** Historical primary source
+- **Topics:** A04.001, B04.001, B05.001
+- **Locator:** Section "Desiderata de la cryptographie militaire", especially the requirement that a cipher system should remain secure even if the system itself falls into enemy hands and the key is exposed/changed.
+- **Limitations:** The often-quoted "Kerckhoffs's principle" is a modern shorthand for one of six requirements in a specific military context; do not reduce the entire paper to one slogan or imply it anticipated every modern security definition.
+
+#### SRC-CRYPTO-0018 — Vernam Secret Signaling System patent
+- **Title:** Secret Signaling System
+- **Inventor:** Gilbert S. Vernam
+- **Patent:** US 1,310,719
+- **Application filed:** 1918-09-13
+- **Granted/published:** 1919-07-22
+- **URL:** https://patents.google.com/patent/US1310719A/en
+- **Patent PDF:** https://patentimages.storage.googleapis.com/5d/ae/f5/1256151a84830e/US1310719.pdf
+- **Type / grade:** Original patent / E1
+- **Accessed:** 2026-12-06
+- **Status:** Historical primary patent
+- **Topics:** A04.001, B04.002, B03.004
+- **Locator:** Telegraph secret-signaling system; message-code combinations combined with key-tape code combinations
+- **Limitations:** The patent documents a telegraph ciphering system. The modern one-time-pad perfect-secrecy condition requires an independent, uniformly random key at least as long as the message and never reused; do not assume all Vernam tape/key implementations automatically satisfy that condition.
+
+#### SRC-BTC-0008 — Bitcoin Core mainnet genesis block parameters
+- **Title:** Bitcoin Core — mainnet genesis block construction and chain parameters
+- **Organization:** Bitcoin Core contributors
+- **URL:** https://github.com/bitcoin/bitcoin/blob/master/src/kernel/chainparams.cpp
+- **Type / grade:** Primary implementation source / E1-E3
+- **Accessed:** 2026-12-06
+- **Status:** Living source file on a moving branch; use a release tag or commit permalink for reproducible publication
+- **Topics:** A04.008, E01.002, E01.005, E04.001
+- **Locator:** Mainnet genesis block construction; timestamp field 1231006505; nonce 2083236893; target bits; timestamp text "The Times 03/Jan/2009 Chancellor on brink of second bailout for banks"; genesis hash assertion
+- **Limitations:** The code proves how Bitcoin Core constructs/anchors the genesis block. It does not by itself establish the social context, exact public launch date of software distribution, or the intent behind the timestamp message.
