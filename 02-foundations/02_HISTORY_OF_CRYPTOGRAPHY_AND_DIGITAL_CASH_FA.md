@@ -790,7 +790,12 @@ Whitepaper، یک مدل مفهومی و طراحی سیستم ارائه می�
 
 ## 21. منابع مورد استفاده
 
-منابع کامل، URL، تاریخ‌ها، وضعیت و محدودیت‌ها در [Source Register](../00-project-control/SOURCE_REGISTER.md) ثبت شده‌اند. منابع اصلی این فصل عبارت‌اند از:
+منابع کامل، URL، تاریخ‌ها، وضعیت و محدودیت‌ها در [Source Register](../00-project-control/SOURCE_REGISTER.md) ثبت شده‌اند. ادعاهای تاریخی و فنی این فصل نیز در [Claims Register](../00-project-control/CLAIMS_REGISTER.md) با شناسه‌های CLM-HIST-0001 تا CLM-HIST-0019 ردیابی می‌شوند.
+
+### نمودارهای مستقل فصل
+
+- [خط زمانی رمزنگاری و پول الکترونیکی](diagrams/CRYPTOGRAPHY_AND_ECASH_TIMELINE.mmd)
+- [تبار مفهومی سامانه‌های پول دیجیتال](diagrams/DIGITAL_CASH_LINEAGE.mmd) منابع اصلی این فصل عبارت‌اند از:
 
 - [SRC-HIST-0013 / SRC-HIST-0025 — Origins of Cryptology: The Arab Contributions](../00-project-control/SOURCE_REGISTER.md)
 - [SRC-CRYPTO-0017 — Kerckhoffs, La Cryptographie militaire](../00-project-control/SOURCE_REGISTER.md)
