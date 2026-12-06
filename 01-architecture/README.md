@@ -13,6 +13,7 @@ This directory contains the project's information architecture, stable topic dec
 - [TOPIC_DEPENDENCIES.csv](TOPIC_DEPENDENCIES.csv) — 439 typed direct prerequisite edges.
 - [TOPIC_PREREQUISITE_REVIEW.csv](TOPIC_PREREQUISITE_REVIEW.csv) — assessment for all 261 topics.
 - [DEPENDENCY_AUDIT.md](DEPENDENCY_AUDIT.md) — structural audit and limitations.
+- [REQUEST_TRACEABILITY_MATRIX.csv](REQUEST_TRACEABILITY_MATRIX.csv) — mapping from the initial user requirements to topic IDs.
 - [M1-TAX-01_QA.md](M1-TAX-01_QA.md) — initial 230-topic snapshot QA.
 
 ## Status
