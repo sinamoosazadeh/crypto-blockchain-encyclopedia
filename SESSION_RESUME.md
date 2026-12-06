@@ -30,6 +30,7 @@ At the beginning of every new session:
    - `00-project-control/ID_POLICY.md`
    - `00-project-control/DEPENDENCY_TYPE_POLICY.md`
    - `01-architecture/README.md`
+   - `01-architecture/EXTERNAL_PREREQUISITES.md`
    - `01-architecture/DEPENDENCY_AUDIT.md`
    - `00-project-control/RESEARCH_METHODOLOGY.md`
    - `00-project-control/SOURCE_POLICY.md`
