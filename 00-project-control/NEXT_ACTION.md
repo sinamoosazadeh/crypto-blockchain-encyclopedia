@@ -1,56 +1,44 @@
-# Next Action — M1-TAX-02
+# Next Action — M1-TAX-03
 
 **Milestone:** M1 — Dependency-aware taxonomy  
-**Work package:** M1-TAX-02 — Topic-level prerequisites and dependency audit  
+**Work package:** M1-TAX-03 — External prerequisites and conceptual dependency review  
 **Status:** `IN_PROGRESS`
 
 ## Objective
 
-Turn the high-level domain dependency graph into an explainable, topic-level prerequisite model for the 230 catalogue units.
+Verify that the 261-topic model does not hide prerequisite knowledge outside the catalogue and that its most important dependency paths are pedagogically sound.
 
 ## Required work
 
-1. Read the 230 topic records and the prerequisite baseline currently recorded in COVERAGE_MATRIX.csv.
-2. For every topic, determine whether it has required prerequisites, recommended context, or no prerequisite.
-3. Use dependency types consistently:
-   - `MATHEMATICAL`
-   - `CRYPTOGRAPHIC`
-   - `CONCEPTUAL`
-   - `NETWORK_PROTOCOL`
-   - `CONSENSUS_STATE`
-   - `IMPLEMENTATION`
-   - `ECONOMIC`
-   - `HISTORICAL_CONTEXT`
-   - `OPTIONAL_CONTEXT`
-4. Explain each dependency in one precise sentence; do not add edges merely because subjects are related.
-5. Distinguish direct prerequisites from transitive prerequisites.
-6. Detect missing topic IDs, self-edges, duplicate edges and cycles.
-7. Do not force a DAG where a genuine mutual dependency exists; document such cycles and choose an appropriate joint-learning cluster.
-8. Create `01-architecture/TOPIC_DEPENDENCIES.csv`.
-9. Create `01-architecture/DEPENDENCY_AUDIT.md` with counts, checks, unresolved edges and cluster notes.
-10. Update DEPENDENCY_MAP.mmd where the topic-level model can be represented clearly without making the graph unreadable.
-11. Update COVERAGE_MATRIX.csv to use the refined direct prerequisites and keep the column schema consistent.
-12. Update WORK_STATE, this file and CHANGELOG.
-13. Re-fetch committed files and run identifier, CSV, reference and graph checks.
+1. Read `FOUNDATION_GAP_ANALYSIS.md`, `TOPIC_CATALOGUE.md`, `TOPIC_DEPENDENCIES.csv` and `DEPENDENCY_AUDIT.md`.
+2. Create `01-architecture/EXTERNAL_PREREQUISITES.md` for knowledge that is useful or required but intentionally outside the crypto/blockchain topic IDs (for example elementary algebra, general computing literacy, basic programming comfort, technical reading and introductory economics).
+3. Classify each external item as required, recommended or optional and map it to the internal topics that rely on it.
+4. Review the critical dependency chains for cryptography, distributed systems, Bitcoin, mining, SegWit, Taproot, Lightning, smart contracts, bridges, custody and post-quantum security.
+5. Check whether edges are truly direct prerequisites or merely broad topical relationships.
+6. Downgrade weak edges to RECOMMENDED or remove them with a documented reason.
+7. Add missing prerequisite topics or dependencies where a real gap is found.
+8. Review the 14 topics currently marked with no direct in-catalogue prerequisite.
+9. Check category boundaries: blockchain vs protocol vs network; consensus vs validation vs fork choice; coin vs token; wallet vs signer vs custody; transfer vs exchange vs swap vs atomic swap vs bridge; L1/L2 vs sidechain; KEM vs signature; Shor vs Grover.
+10. Update the dependency audit and coverage matrix.
+11. Re-run orphan, duplicate, self-edge, DAG, ID, CSV, link and scope checks.
+12. Record M1-TAX-03 outcome and queue the next exact step.
 
-## Required deliverable schema
+## Deliverables
 
-`topic_id,prerequisite_topic_id,dependency_type,necessity,rationale`
-
-- `necessity` must be `REQUIRED` or `RECOMMENDED`.
-- A topic with no dependencies is represented in the coverage matrix, not by a fake self-edge.
-- Every ID must exist in TOPIC_CATALOGUE.
-- No duplicate (topic_id, prerequisite_topic_id) pair is allowed.
+- `01-architecture/EXTERNAL_PREREQUISITES.md`
+- Updated `TOPIC_DEPENDENCIES.csv` and/or `TOPIC_PREREQUISITE_REVIEW.csv`
+- Updated `DEPENDENCY_AUDIT.md`
+- Updated coverage matrix and checkpoint documents
 
 ## Done criteria
 
-- All 230 topics have been considered, including explicit no-prerequisite cases.
-- Every edge has a dependency type, necessity and rationale.
-- No unknown, self or duplicate edge remains.
-- Cycles are either resolved or transparently documented.
-- The model supports a sensible learning sequence.
-- QA report committed and M1-TAX-02 reviewed.
+- External prerequisites are explicit and mapped.
+- Critical learning paths have been reviewed.
+- Required and recommended dependencies are distinguished meaningfully.
+- The 14 no-direct-prerequisite records are explained.
+- Any remaining uncertain relationships are documented rather than guessed.
+- All structural checks pass and the results are committed.
 
-## After M1
+## After M1 closes
 
-Proceed to M2 foundation research design, including a source-backed writing plan for money/payment history, cryptographic history, mathematics, cryptographic primitives and distributed systems.
+Proceed to M2: source-backed foundation research. Start with money and payment systems, digital-cash history, cryptographic history, computer-science foundations, mathematics and core cryptographic primitives. Establish claim/source records before drafting high-impact security conclusions.
