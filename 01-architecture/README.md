@@ -4,7 +4,7 @@ This directory contains the project's information architecture, stable topic dec
 
 ## Files
 
-- [TOPIC_CATALOGUE.md](TOPIC_CATALOGUE.md) — 230 initial research units grouped under stable parent IDs.
+- [TOPIC_CATALOGUE.md](TOPIC_CATALOGUE.md) — 261 initial research units grouped under stable parent IDs.
 - [DOMAIN_BOUNDARIES.md](DOMAIN_BOUNDARIES.md) — category-error guardrails for commonly confused concepts.
 - [DEPENDENCY_MAP.mmd](DEPENDENCY_MAP.mmd) — high-level Mermaid prerequisite graph.
 - [RESEARCH_SEQUENCE.md](RESEARCH_SEQUENCE.md) — prerequisite-aware learning and research sequence.
