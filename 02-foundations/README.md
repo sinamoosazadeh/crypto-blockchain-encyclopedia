@@ -12,6 +12,14 @@ This directory contains the foundation research track. Chapters are written in P
 - **Status:** DRAFTED; source references, claim records and structural QA passed; independent review pending.
 - **Topic IDs:** A01.001–A01.007; A02.001–A02.006
 
+### M2-FOUND-03 — Computer-Science Foundations for Cryptographic and Distributed Protocols
+- [Chapter](03_COMPUTER_SCIENCE_FOUNDATIONS_FA.md)
+- [QA report](M2-FOUND-03_QA.md)
+- [Computer system stack diagram](diagrams/COMPUTER_SYSTEM_STACK.mmd)
+- [Data structures and Merkle tree diagram](diagrams/DATA_STRUCTURES_AND_MERKLE.mmd)
+- **Status:** DRAFTED; initial source/claim and structural checks recorded; independent technical review pending.
+- **Topic IDs:** L01.001–L01.007; L02.001–L02.003; B01.003; B01.005.
+
 ## Planned M2 chapters
 
 - M2-FOUND-02 — History of Cryptography, Electronic Cash and Pre-Bitcoin Digital Money
