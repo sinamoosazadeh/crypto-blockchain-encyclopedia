@@ -196,7 +196,7 @@ related_topics:
 - **Type:** historical_fact
 - **Scope:** History of cryptology in surviving written sources.
 - **Status:** qualified
-- **Sources:** SRC-HIST-0013, SRC-HIST-0025
+- **Sources:** SRC-HIST-0013
 - **Last checked:** 2026-12-06
 - **Locator:** Al-Kadi historical study on Arabic contributions and the treatise attributed to al-Kindi.
 - **Limitations:** Manuscript dating, transmission and priority claims require careful historiographical treatment.
@@ -262,7 +262,7 @@ related_topics:
 - **Type:** historical_fact
 - **Scope:** IEEE Transactions on Information Theory, Vol. 22, No. 6.
 - **Status:** supported
-- **Sources:** SRC-CRYPTO-0013, SRC-CRYPTO-0001
+- **Sources:** SRC-CRYPTO-0013
 - **Last checked:** 2026-12-06
 - **Locator:** Paper abstract and sections on public-key cryptography and key distribution.
 - **Limitations:** The paper is foundational; it is not a complete specification of modern authenticated key-agreement protocols.
@@ -339,7 +339,7 @@ related_topics:
 - **Type:** proposal_description
 - **Scope:** The original b-money proposal.
 - **Status:** supported
-- **Sources:** SRC-HIST-0003, SRC-HIST-0016
+- **Sources:** SRC-HIST-0016
 - **Last checked:** 2026-12-06
 - **Locator:** Sections "The first protocol" and "The second protocol".
 - **Limitations:** b-money is a proposal, not evidence of a deployed production network.
@@ -361,7 +361,7 @@ related_topics:
 - **Type:** proposal_description
 - **Scope:** Nick Szabo's Bit Gold text dated 2005-12-29.
 - **Status:** qualified
-- **Sources:** SRC-HIST-0004, SRC-HIST-0015
+- **Sources:** SRC-HIST-0004
 - **Last checked:** 2026-12-06
 - **Locator:** Sections on challenge strings, proof-of-work, timestamping, distributed title registry and chain of title.
 - **Limitations:** The text is a proposal; the hosted PDF is a third-party mirror and its provenance must be disclosed. Do not equate its architecture automatically with Bitcoin's block-chain consensus.
