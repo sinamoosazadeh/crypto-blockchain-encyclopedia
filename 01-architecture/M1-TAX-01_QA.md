@@ -1,6 +1,7 @@
-# M1-TAX-01 QA — Topic Catalogue and Initial Architecture
+# M1-TAX-01 QA — Initial 230-Topic Snapshot
 
 **Date:** 2026-12-06  
+**Snapshot note:** This QA records the original 230-topic catalogue before the later addition of economic, computing, security-engineering and research-method foundations. Current coverage is 261 topics; see DEPENDENCY_AUDIT.md for the latest structural audit.  
 **Repository:** `sinamoosazadeh/crypto-blockchain-encyclopedia`  
 **Branch:** `main`  
 **Work package:** M1-TAX-01  
@@ -62,4 +63,4 @@
 
 **M1 overall: IN_PROGRESS.**
 
-The next required work package is M1-TAX-02: topic-level prerequisite edges, dependency types, rationale, cycle/orphan analysis and detailed dependency QA.
+The next required work package at the time of this snapshot was M1-TAX-02. That work package has since been completed as an initial dependency model; current continuation is M1-TAX-03 as recorded in WORK_STATE.md and NEXT_ACTION.md.
