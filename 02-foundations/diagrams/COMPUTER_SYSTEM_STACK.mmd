@@ -1,0 +1,33 @@
+flowchart TB
+  USER["User / Application"]
+  CLIENT["Protocol client<br/>Node, wallet, indexer"]
+  LOGIC["Application logic<br/>Validation, state transition, policy"]
+  DATA["Data structures and algorithms<br/>Maps, trees, queues, graph traversal"]
+  SERIAL["Serialization / parsing<br/>Bytes, fields, canonical encodings"]
+  CRYPTO["Cryptographic operations<br/>Hash, signature, key derivation"]
+  RUNTIME["Language runtime / libraries<br/>Types, memory, errors, concurrency"]
+  OS["Operating system<br/>Processes, threads, virtual memory, files"]
+  CPU["CPU / execution units<br/>Instructions, registers, caches"]
+  RAM["Main memory (RAM)<br/>Volatile working state"]
+  STORAGE["Persistent storage<br/>Database, logs, indexes, files"]
+  NETWORK["Network interface / transport<br/>Packets, sockets, protocol messages"]
+
+  USER --> CLIENT
+  CLIENT --> LOGIC
+  LOGIC --> DATA
+  LOGIC --> SERIAL
+  LOGIC --> CRYPTO
+  DATA --> RUNTIME
+  SERIAL --> RUNTIME
+  CRYPTO --> RUNTIME
+  RUNTIME --> OS
+  OS --> CPU
+  OS --> RAM
+  OS --> STORAGE
+  OS --> NETWORK
+  CPU <--> RAM
+  RAM <--> STORAGE
+  NETWORK <--> OS
+
+  NOTE["Conceptual stack only:<br/>real implementations cross these boundaries;<br/>not every call traverses every layer."]
+  CLIENT --- NOTE
