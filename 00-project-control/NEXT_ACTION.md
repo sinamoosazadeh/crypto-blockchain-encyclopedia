@@ -24,7 +24,7 @@ Verify that the 269-topic model does not hide prerequisite knowledge outside the
 3. Review the eight topics marked `NO_DIRECT_CATALOGUED_PREREQUISITE`: A04.001, B01.001, B04.001, C01.001, K01.001, L01.001, M01.001 and any current additions reflected in the latest register.
 4. Distinguish strict prerequisites from recommended context; remove or downgrade an edge when it is merely a topical association.
 5. Verify the directness of dependencies and prevent unnecessary transitive edges.
-6. Map every originally requested concept to catalogue IDs, including SegWit, Taproot, Lightning, Bitcoin mining, Whitepaper/Roadmap, Layer 0/1/2, UTXO/account models, custody, key algorithms, transfer, exchange, swap, atomic swap, bridge and cross-layer/cross-chain operation.
+6. Validate and maintain `01-architecture/REQUEST_TRACEABILITY_MATRIX.csv`; every original requirement must map only to valid topic IDs. Map every originally requested concept to catalogue IDs, including SegWit, Taproot, Lightning, Bitcoin mining, Whitepaper/Roadmap, Layer 0/1/2, UTXO/account models, custody, key algorithms, transfer, exchange, swap, atomic swap, bridge and cross-layer/cross-chain operation.
 7. Add missing foundations where recurring requirements cannot be explained cleanly in dependent chapters.
 8. Update TOPIC_DEPENDENCIES.csv, TOPIC_PREREQUISITE_REVIEW.csv, COVERAGE_MATRIX.csv and DEPENDENCY_AUDIT.md as justified.
 9. Run ID, CSV, orphan, duplicate, self-edge, DAG, local-link and repository-scope checks.
