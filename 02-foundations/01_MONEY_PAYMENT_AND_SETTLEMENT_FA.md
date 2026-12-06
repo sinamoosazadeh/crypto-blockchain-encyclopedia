@@ -803,15 +803,25 @@ RTGS هر پرداخت را به‌صورت ناخالص و در زمان پرد
 
 ## 17. منابع مورد استفاده
 
-منابع کامل، نسخه‌ها، تاریخ‌ها و محدودیت‌های هر منبع در [Source Register](../00-project-control/SOURCE_REGISTER.md) ثبت شده‌اند.
+منابع کامل، نسخه‌ها، تاریخ‌ها و محدودیت‌های هر منبع در [Source Register](../00-project-control/SOURCE_REGISTER.md) ثبت شده‌اند. شناسه‌های استفاده‌شده در این فصل:
 
 - [SRC-MONEY-0001 — CPMI Glossary](../00-project-control/SOURCE_REGISTER.md)
 - [SRC-MONEY-0005 — IMF Monetary and Financial Statistics Manual, Chapter 6](../00-project-control/SOURCE_REGISTER.md)
 - [SRC-MONEY-0006 — Principles for Financial Market Infrastructures](../00-project-control/SOURCE_REGISTER.md)
 - [SRC-MONEY-0007 — ECB: What is T2?](../00-project-control/SOURCE_REGISTER.md)
 - [SRC-MONEY-0008 — T2 User Handbook R2026.JUN](../00-project-control/SOURCE_REGISTER.md)
+- [SRC-MONEY-0009 — CPMI Cross-border payments programme](../00-project-control/SOURCE_REGISTER.md)
+- [SRC-MONEY-0010 — Correspondent banking data and explanation](../00-project-control/SOURCE_REGISTER.md)
+- [SRC-MONEY-0011 — BIS Paper 167: Cross-border payment technologies](../00-project-control/SOURCE_REGISTER.md)
+- [SRC-MONEY-0012 — Harmonised ISO 20022 data requirements](../00-project-control/SOURCE_REGISTER.md)
+- [SRC-MONEY-0013 — Interlinking payment systems and APIs](../00-project-control/SOURCE_REGISTER.md)
 - [SRC-BTC-0001 — Bitcoin Developer Guides](../00-project-control/SOURCE_REGISTER.md)
 - [SRC-BTC-0004 — BIP-141](../00-project-control/SOURCE_REGISTER.md)
+
+### نمودارهای مستقل فصل
+
+- [Payment lifecycle](diagrams/PAYMENT_LIFECYCLE.mmd)
+- [Gross versus net settlement](diagrams/GROSS_VS_NET_SETTLEMENT.mmd)
 
 ### Review record
 - **Drafted:** 2026-12-06
